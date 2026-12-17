@@ -1,0 +1,4285 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17T21:19:34.575Z",
+  "repo": "haardikmiglani/role-based-agent-skills",
+  "website_base_url": "https://www.haardik.in/tools/agent-skills",
+  "stats": {
+    "total_skills": 57,
+    "curated_upstream_skills": 18,
+    "official_vendor_skills": 15,
+    "role_native_skills": 24,
+    "total_roles": 25,
+    "total_departments": 7,
+    "total_creators": 28
+  },
+  "departments": [
+    {
+      "slug": "executive",
+      "name": "Executive",
+      "short_name": "Executive",
+      "description": "Board narratives, quarterly OKR alignment, technology strategy, operational SOPs, and executive briefing automation.",
+      "order": 1,
+      "role_count": 4,
+      "skill_count": 33,
+      "role_slugs": [
+        "ceo",
+        "cto",
+        "coo",
+        "executive-assistant"
+      ]
+    },
+    {
+      "slug": "finance-legal",
+      "name": "Finance & Legal",
+      "short_name": "Finance",
+      "description": "General ledger reconciliation, month-end close checks, SaaS runway modeling, contract redlines, and compliance gap audits.",
+      "order": 2,
+      "role_count": 3,
+      "skill_count": 19,
+      "role_slugs": [
+        "accountant",
+        "cfo-fpa",
+        "legal-counsel"
+      ]
+    },
+    {
+      "slug": "product-design",
+      "name": "Product & Design",
+      "short_name": "Product",
+      "description": "PRD specification drafting, user interview synthesis, accessibility audits, and design token governance.",
+      "order": 3,
+      "role_count": 2,
+      "skill_count": 19,
+      "role_slugs": [
+        "product-manager",
+        "product-designer"
+      ]
+    },
+    {
+      "slug": "engineering-data",
+      "name": "Engineering & Data",
+      "short_name": "Engineering",
+      "description": "Architecture decision records, performance profiling, API contract safety, incident postmortems, QA matrices, and SQL audits.",
+      "order": 4,
+      "role_count": 5,
+      "skill_count": 25,
+      "role_slugs": [
+        "frontend-engineer",
+        "backend-engineer",
+        "devops-sre",
+        "qa-engineer",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "marketing-growth",
+      "name": "Marketing",
+      "short_name": "Marketing",
+      "description": "Go-to-market launch playbooks, social content creation, technical SEO briefs, paid acquisition ROAS diagnostics, and multi-channel repurposing.",
+      "order": 5,
+      "role_count": 5,
+      "skill_count": 21,
+      "role_slugs": [
+        "marketing-executive",
+        "social-media-creator",
+        "product-marketer",
+        "seo-content-marketer",
+        "performance-marketer"
+      ]
+    },
+    {
+      "slug": "sales-cs",
+      "name": "Sales & CS",
+      "short_name": "Sales & CS",
+      "description": "Enterprise MEDDPICC deal qualification, pitch decks, call analysis, buyer intent scoring, QBRs, and renewal risk detection.",
+      "order": 6,
+      "role_count": 4,
+      "skill_count": 23,
+      "role_slugs": [
+        "sales-ae",
+        "sdr-bdr",
+        "revops-sales-ops",
+        "customer-success"
+      ]
+    },
+    {
+      "slug": "people-ops",
+      "name": "People & Ops",
+      "short_name": "People & Ops",
+      "description": "Structured hiring rubrics, 30-60-90 onboarding plans, SaaS vendor procurement evaluations, and cross-functional process playbooks.",
+      "order": 7,
+      "role_count": 2,
+      "skill_count": 16,
+      "role_slugs": [
+        "hr-recruiter",
+        "business-ops"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "slug": "ceo",
+      "name": "CEO / Founder",
+      "department": "executive",
+      "short_title": "CEO",
+      "description": "Run YC-grade product taste reviews, generate formula-verified .xlsx runway models, ship native .pptx board decks, and stress-test pricing & strategy.",
+      "seo_title": "AI Agent Skills for CEOs & Founders — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for CEOs & founders combining gstack, grill-me, Anthropic XLSX & PPTX, sales forecasts, and pricing simulators.",
+      "starter_pack": [
+        "gstack-ceo-office",
+        "anthropic-pptx-boardroom",
+        "anthropic-xlsx-finance",
+        "grill-me"
+      ],
+      "skill_count": 12,
+      "skill_slugs": [
+        "agency-agents-org",
+        "alireza-exec-org-skills",
+        "anthropic-pptx-boardroom",
+        "anthropic-sales-forecast",
+        "anthropic-xlsx-finance",
+        "caveman",
+        "grill-me",
+        "gstack-ceo-office",
+        "humanizer",
+        "pricing-packaging-simulator",
+        "sales-pitch-deck-builder",
+        "social-media-content-engine"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/ceo"
+    },
+    {
+      "slug": "cto",
+      "name": "Chief Technology Officer",
+      "department": "executive",
+      "short_title": "CTO",
+      "description": "Map codebases with Graphify AST graphs, cut abstraction bloat with Ponytail, enforce TDD with Superpowers, and run Trail of Bits security audits.",
+      "seo_title": "AI Agent Skills for CTOs — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Open-source AI agent skills for CTOs featuring Graphify AST maps, Ponytail YAGNI reviews, Superpowers TDD, and Trail of Bits security audits.",
+      "starter_pack": [
+        "graphify",
+        "ponytail",
+        "superpowers",
+        "trailofbits-security-audit"
+      ],
+      "skill_count": 16,
+      "skill_slugs": [
+        "api-contract-migration-guard",
+        "cloudflare-security-audit",
+        "everything-claude-code",
+        "graphify",
+        "grill-me",
+        "gstack-ceo-office",
+        "huggingface-ml-skills",
+        "incident-postmortem-writer",
+        "karpathy-coding-guidelines",
+        "ponytail",
+        "privacy-compliance-gap-audit",
+        "structured-interview-rubric",
+        "superpowers",
+        "trailofbits-security-audit",
+        "vercel-react-best-practices",
+        "wshobson-multi-agent-plugins"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/cto"
+    },
+    {
+      "slug": "coo",
+      "name": "Chief Operating Officer",
+      "department": "executive",
+      "short_title": "COO",
+      "description": "Orchestrate /autoplan execution, maintain linked Obsidian company wikis, review native .pptx board packs, and standardize team onboarding.",
+      "seo_title": "AI Agent Skills for COOs — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Production AI agent skills for COOs uniting gstack /autoplan, Obsidian Vault Ops, Anthropic PPTX & DOCX redlines, and 30-60-90 onboarding plans.",
+      "starter_pack": [
+        "gstack-ceo-office",
+        "obsidian-vault-ops",
+        "anthropic-pptx-boardroom",
+        "employee-onboarding-plan"
+      ],
+      "skill_count": 11,
+      "skill_slugs": [
+        "agency-agents-org",
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-legal-ops",
+        "anthropic-pptx-boardroom",
+        "caveman",
+        "contract-redline-reviewer",
+        "employee-onboarding-plan",
+        "grill-me",
+        "gstack-ceo-office",
+        "obsidian-vault-ops",
+        "structured-interview-rubric"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/coo"
+    },
+    {
+      "slug": "executive-assistant",
+      "name": "Executive Assistant",
+      "department": "executive",
+      "short_title": "EA",
+      "description": "Compress leadership briefings by 70% with Caveman, polish founder emails with Humanizer, organize Obsidian vaults, and assemble board decks.",
+      "seo_title": "AI Agent Skills for Executive Assistants — Claude Code & Gemini CLI",
+      "seo_description": "Role-tested AI agent skills for Executive Assistants featuring Caveman token compression, Humanizer, Obsidian Vault Ops, and Anthropic PPTX.",
+      "starter_pack": [
+        "obsidian-vault-ops",
+        "caveman",
+        "humanizer",
+        "anthropic-pptx-boardroom"
+      ],
+      "skill_count": 7,
+      "skill_slugs": [
+        "anthropic-knowledge-support-ops",
+        "anthropic-pdf-workflows",
+        "anthropic-pptx-boardroom",
+        "caveman",
+        "employee-onboarding-plan",
+        "humanizer",
+        "obsidian-vault-ops"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/executive-assistant"
+    },
+    {
+      "slug": "accountant",
+      "name": "Accountant",
+      "department": "finance-legal",
+      "short_title": "CPA",
+      "description": "Build formula-verified .xlsx schedules with Anthropic XLSX, reconcile bank and general ledger CSVs, and execute month-end close checks.",
+      "seo_title": "AI Agent Skills for Accountants — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for accountants combining Anthropic XLSX formula models, bank ledger reconciliation, and month-end close audits.",
+      "starter_pack": [
+        "anthropic-xlsx-finance",
+        "ledger-reconciliation-auditor",
+        "month-end-close-checklist"
+      ],
+      "skill_count": 6,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "anthropic-pdf-workflows",
+        "anthropic-xlsx-finance",
+        "ledger-reconciliation-auditor",
+        "month-end-close-checklist",
+        "qbr-renewal-risk-brief"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/accountant"
+    },
+    {
+      "slug": "cfo-fpa",
+      "name": "CFO & FP&A",
+      "department": "finance-legal",
+      "short_title": "CFO",
+      "description": "Engineer dynamic .xlsx operating plans, audit weighted sales forecasts, simulate pricing changes, and benchmark SaaS vendor renewals.",
+      "seo_title": "AI Agent Skills for CFOs & FP&A Teams — Claude Code & Gemini CLI",
+      "seo_description": "Open-source AI agent skills for CFOs & FP&A covering Anthropic XLSX models, native PPTX decks, sales forecasts, pricing, and vendor reviews.",
+      "starter_pack": [
+        "anthropic-xlsx-finance",
+        "anthropic-pptx-boardroom",
+        "anthropic-sales-forecast",
+        "pricing-packaging-simulator"
+      ],
+      "skill_count": 15,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-legal-ops",
+        "anthropic-pdf-workflows",
+        "anthropic-pptx-boardroom",
+        "anthropic-sales-forecast",
+        "anthropic-xlsx-finance",
+        "contract-redline-reviewer",
+        "crm-pipeline-hygiene-auditor",
+        "ledger-reconciliation-auditor",
+        "month-end-close-checklist",
+        "paid-media-mcp-audit",
+        "pricing-packaging-simulator",
+        "sql-metric-definition-auditor",
+        "vendor-procurement-evaluator"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/cfo-fpa"
+    },
+    {
+      "slug": "legal-counsel",
+      "name": "Legal Counsel",
+      "department": "finance-legal",
+      "short_title": "Legal",
+      "description": "Insert real Word Tracked Changes (<w:ins>/<w:del>) with Anthropic DOCX, redline MSAs against fallback playbooks, and audit privacy & AppSec gaps.",
+      "seo_title": "AI Agent Skills for Legal Counsel — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for in-house legal teams featuring Anthropic DOCX Tracked Changes, MSA redlining, GDPR/SOC 2, and Trail of Bits.",
+      "starter_pack": [
+        "anthropic-docx-redlines",
+        "contract-redline-reviewer",
+        "privacy-compliance-gap-audit",
+        "trailofbits-security-audit"
+      ],
+      "skill_count": 8,
+      "skill_slugs": [
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-legal-ops",
+        "anthropic-pdf-workflows",
+        "cloudflare-security-audit",
+        "contract-redline-reviewer",
+        "privacy-compliance-gap-audit",
+        "trailofbits-security-audit",
+        "vendor-procurement-evaluator"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/legal-counsel"
+    },
+    {
+      "slug": "product-manager",
+      "name": "Product Manager",
+      "department": "product-design",
+      "short_title": "PM",
+      "description": "Interrogate specs branch-by-branch with Grill Me, run gstack CEO wedge reviews, synthesize customer feedback, and simulate packaging changes.",
+      "seo_title": "AI Agent Skills for Product Managers — Claude Code, Cursor & Codex",
+      "seo_description": "Practical AI agent skills for Product Managers featuring Matt Pocock's grill-me, gstack reviews, pricing simulators, and interview synthesis.",
+      "starter_pack": [
+        "grill-me",
+        "gstack-ceo-office",
+        "user-interview-synthesizer",
+        "pricing-packaging-simulator"
+      ],
+      "skill_count": 16,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "competitive-battlecard-builder",
+        "customer-support-ticket-triager",
+        "e2e-test-plan-generator",
+        "grill-me",
+        "gstack-ceo-office",
+        "huggingface-ml-skills",
+        "marketingskills-cro",
+        "obsidian-vault-ops",
+        "pricing-packaging-simulator",
+        "privacy-compliance-gap-audit",
+        "structured-interview-rubric",
+        "superpowers",
+        "ui-ux-pro-max",
+        "user-interview-synthesizer",
+        "wshobson-multi-agent-plugins"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/product-manager"
+    },
+    {
+      "slug": "product-designer",
+      "name": "Product Designer",
+      "department": "product-design",
+      "short_title": "Design",
+      "description": "Eradicate AI-slop interfaces with Impeccable (/critique, /polish, /quieter), craft Remotion product motion, and synthesize usability interviews.",
+      "seo_title": "AI Agent Skills for Product Designers — Claude Code, Cursor & Windsurf",
+      "seo_description": "Open-source AI agent skills for Product Designers uniting Impeccable anti-slop critiques, Remotion motion, grill-me reviews, and UX synthesis.",
+      "starter_pack": [
+        "impeccable-design",
+        "user-interview-synthesizer",
+        "grill-me",
+        "remotion-social-video"
+      ],
+      "skill_count": 7,
+      "skill_slugs": [
+        "grill-me",
+        "gstack-ceo-office",
+        "impeccable-design",
+        "remotion-social-video",
+        "ui-ux-pro-max",
+        "user-interview-synthesizer",
+        "vercel-react-best-practices"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/product-designer"
+    },
+    {
+      "slug": "frontend-engineer",
+      "name": "Frontend Engineer",
+      "department": "engineering-data",
+      "short_title": "FE",
+      "description": "Cut speculative code with Ponytail, enforce Vercel React & Karpathy surgical diffs, polish UI craft with Impeccable, and map React graphs.",
+      "seo_title": "AI Agent Skills for Frontend Engineers — Claude Code, Cursor & Codex",
+      "seo_description": "Token-audited AI agent skills for Frontend Engineers featuring Ponytail, Vercel React best practices, Karpathy rules, and Impeccable polish.",
+      "starter_pack": [
+        "ponytail",
+        "vercel-react-best-practices",
+        "karpathy-coding-guidelines",
+        "impeccable-design"
+      ],
+      "skill_count": 14,
+      "skill_slugs": [
+        "api-contract-migration-guard",
+        "claude-code-templates",
+        "e2e-test-plan-generator",
+        "everything-claude-code",
+        "graphify",
+        "impeccable-design",
+        "karpathy-coding-guidelines",
+        "playwright-e2e-automation",
+        "ponytail",
+        "remotion-social-video",
+        "supabase-postgres-skills",
+        "superpowers",
+        "ui-ux-pro-max",
+        "vercel-react-best-practices"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/frontend-engineer"
+    },
+    {
+      "slug": "backend-engineer",
+      "name": "Backend Engineer",
+      "department": "engineering-data",
+      "short_title": "BE",
+      "description": "Apply Ponytail YAGNI discipline, query Graphify AST call paths, ship spec-driven TDD with Superpowers, and guard zero-downtime migrations.",
+      "seo_title": "AI Agent Skills for Backend Engineers — Claude Code, Cursor & Codex",
+      "seo_description": "Production AI agent skills for Backend Engineers uniting Ponytail, Graphify AST graphs, Superpowers TDD, Trail of Bits, and migration guards.",
+      "starter_pack": [
+        "ponytail",
+        "graphify",
+        "superpowers",
+        "api-contract-migration-guard"
+      ],
+      "skill_count": 16,
+      "skill_slugs": [
+        "api-contract-migration-guard",
+        "caveman",
+        "claude-code-templates",
+        "cloudflare-security-audit",
+        "e2e-test-plan-generator",
+        "everything-claude-code",
+        "graphify",
+        "huggingface-ml-skills",
+        "incident-postmortem-writer",
+        "karpathy-coding-guidelines",
+        "playwright-e2e-automation",
+        "ponytail",
+        "supabase-postgres-skills",
+        "superpowers",
+        "trailofbits-security-audit",
+        "wshobson-multi-agent-plugins"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/backend-engineer"
+    },
+    {
+      "slug": "devops-sre",
+      "name": "DevOps & SRE",
+      "department": "engineering-data",
+      "short_title": "SRE",
+      "description": "Hunt fail-open security defaults with Trail of Bits, trace blast radius via Graphify, write blameless postmortems, and verify SOC 2 controls.",
+      "seo_title": "AI Agent Skills for DevOps & SRE — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for DevOps and SRE teams combining Trail of Bits AppSec, Graphify blast-radius graphs, and blameless postmortems.",
+      "starter_pack": [
+        "trailofbits-security-audit",
+        "graphify",
+        "incident-postmortem-writer",
+        "privacy-compliance-gap-audit"
+      ],
+      "skill_count": 11,
+      "skill_slugs": [
+        "caveman",
+        "claude-code-templates",
+        "cloudflare-security-audit",
+        "everything-claude-code",
+        "graphify",
+        "incident-postmortem-writer",
+        "playwright-e2e-automation",
+        "privacy-compliance-gap-audit",
+        "supabase-postgres-skills",
+        "trailofbits-security-audit",
+        "wshobson-multi-agent-plugins"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/devops-sre"
+    },
+    {
+      "slug": "qa-engineer",
+      "name": "QA Engineer",
+      "department": "engineering-data",
+      "short_title": "QA",
+      "description": "Write flake-free Playwright E2E suites, build risk-based test matrices, enforce TDD with Superpowers, and audit security regressions.",
+      "seo_title": "AI Agent Skills for QA Engineers — Claude Code, Cursor & Windsurf",
+      "seo_description": "Open-source AI agent skills for QA Engineers featuring Playwright E2E automation, risk-based test plans, Superpowers TDD, and security checks.",
+      "starter_pack": [
+        "playwright-e2e-automation",
+        "e2e-test-plan-generator",
+        "superpowers",
+        "trailofbits-security-audit"
+      ],
+      "skill_count": 11,
+      "skill_slugs": [
+        "api-contract-migration-guard",
+        "cloudflare-security-audit",
+        "customer-support-ticket-triager",
+        "e2e-test-plan-generator",
+        "everything-claude-code",
+        "karpathy-coding-guidelines",
+        "playwright-e2e-automation",
+        "ponytail",
+        "superpowers",
+        "trailofbits-security-audit",
+        "vercel-react-best-practices"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/qa-engineer"
+    },
+    {
+      "slug": "data-analyst",
+      "name": "Data Analyst",
+      "department": "engineering-data",
+      "short_title": "Data",
+      "description": "Audit SQL metric definitions for fan-out traps, build formula-verified .xlsx models, map warehouse lineage with Graphify, and audit ad ROAS.",
+      "seo_title": "AI Agent Skills for Data Analysts — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for Data Analysts featuring SQL metric audits, Anthropic XLSX models, Graphify lineage maps, and paid ROAS audits.",
+      "starter_pack": [
+        "sql-metric-definition-auditor",
+        "anthropic-xlsx-finance",
+        "graphify",
+        "paid-media-mcp-audit"
+      ],
+      "skill_count": 8,
+      "skill_slugs": [
+        "anthropic-xlsx-finance",
+        "claude-code-templates",
+        "graphify",
+        "huggingface-ml-skills",
+        "paid-media-mcp-audit",
+        "sql-metric-definition-auditor",
+        "supabase-postgres-skills",
+        "wshobson-multi-agent-plugins"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/data-analyst"
+    },
+    {
+      "slug": "marketing-executive",
+      "name": "Marketing Executive",
+      "department": "marketing-growth",
+      "short_title": "CMO",
+      "description": "Run Corey Haines's SaaS CRO playbooks, orchestrate social content engines, audit Google/Meta spend with MCP diagnostics, and scrub AI clichés.",
+      "seo_title": "AI Agent Skills for Marketing Executives — Claude Code & Gemini CLI",
+      "seo_description": "Open-source AI agent skills for Marketing Executives uniting MarketingSkills CRO, social content engines, Paid Media MCP, and Humanizer prose.",
+      "starter_pack": [
+        "marketingskills-cro",
+        "social-media-content-engine",
+        "paid-media-mcp-audit",
+        "humanizer"
+      ],
+      "skill_count": 15,
+      "skill_slugs": [
+        "agency-agents-org",
+        "anthropic-pptx-boardroom",
+        "buyer-intent-analyzer",
+        "competitive-battlecard-builder",
+        "enterprise-discovery-meddpicc",
+        "humanizer",
+        "impeccable-design",
+        "marketingskills-cro",
+        "outbound-sequence-personalizer",
+        "paid-media-mcp-audit",
+        "remotion-social-video",
+        "social-media-content-engine",
+        "social-viral-hook-analyzer",
+        "ui-ux-pro-max",
+        "user-interview-synthesizer"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/marketing-executive"
+    },
+    {
+      "slug": "social-media-creator",
+      "name": "Social Media & Content Creator",
+      "department": "marketing-growth",
+      "short_title": "Social",
+      "description": "Turn launches and customer wins into X threads, LinkedIn carousels, and Remotion Reels/Shorts while auditing viral hooks and stripping AI tells.",
+      "seo_title": "AI Agent Skills for Social Media Creators — Claude Code & Cursor",
+      "seo_description": "Token-audited AI agent skills for Social Media Content Creators covering X/LinkedIn engines, Remotion short-form video, hook audits, and prose.",
+      "starter_pack": [
+        "social-media-content-engine",
+        "remotion-social-video",
+        "social-viral-hook-analyzer",
+        "humanizer"
+      ],
+      "skill_count": 5,
+      "skill_slugs": [
+        "agency-agents-org",
+        "humanizer",
+        "remotion-social-video",
+        "social-media-content-engine",
+        "social-viral-hook-analyzer"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/social-media-creator"
+    },
+    {
+      "slug": "product-marketer",
+      "name": "Product Marketer (PMM)",
+      "department": "marketing-growth",
+      "short_title": "PMM",
+      "description": "Build competitive battlecards via Firecrawl intel, craft tailored sales decks, run CRO positioning audits, and simulate SaaS pricing tiers.",
+      "seo_title": "AI Agent Skills for Product Marketers (PMM) — Claude Code & Cursor",
+      "seo_description": "Open-source AI agent skills for Product Marketers covering Firecrawl competitive battlecards, sales decks, SaaS CRO, and pricing simulators.",
+      "starter_pack": [
+        "competitive-battlecard-builder",
+        "firecrawl-web-intel",
+        "sales-pitch-deck-builder",
+        "marketingskills-cro"
+      ],
+      "skill_count": 9,
+      "skill_slugs": [
+        "agency-agents-org",
+        "competitive-battlecard-builder",
+        "firecrawl-web-intel",
+        "marketingskills-cro",
+        "pricing-packaging-simulator",
+        "remotion-social-video",
+        "sales-call-analyzer",
+        "sales-pitch-deck-builder",
+        "social-media-content-engine"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/product-marketer"
+    },
+    {
+      "slug": "seo-content-marketer",
+      "name": "SEO & Content Marketer",
+      "department": "marketing-growth",
+      "short_title": "SEO",
+      "description": "Strip 24+ AI-writing tells with Humanizer, architect non-thin programmatic SEO hubs, crawl SERP gaps via Firecrawl, and audit AI-search citations.",
+      "seo_title": "AI Agent Skills for SEO & Content Marketers — Claude Code & Cursor",
+      "seo_description": "Token-audited AI agent skills for SEO & Content Marketers combining Humanizer, MarketingSkills programmatic SEO, Firecrawl, and AI-search QA.",
+      "starter_pack": [
+        "humanizer",
+        "marketingskills-cro",
+        "firecrawl-web-intel",
+        "paid-media-mcp-audit"
+      ],
+      "skill_count": 6,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "firecrawl-web-intel",
+        "humanizer",
+        "marketingskills-cro",
+        "paid-media-mcp-audit",
+        "social-media-content-engine"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/seo-content-marketer"
+    },
+    {
+      "slug": "performance-marketer",
+      "name": "Performance Marketer",
+      "department": "marketing-growth",
+      "short_title": "Growth",
+      "description": "Cut wasted Google & Meta ad spend with Paid Media MCP diagnostics, optimize landing page conversion, analyze hooks, and verify SQL attribution.",
+      "seo_title": "AI Agent Skills for Performance Marketers — Claude Code & Gemini CLI",
+      "seo_description": "Production AI agent skills for Performance Marketers covering Paid Media MCP audits, MarketingSkills CRO, intent signals, and SQL attribution.",
+      "starter_pack": [
+        "paid-media-mcp-audit",
+        "marketingskills-cro",
+        "buyer-intent-analyzer",
+        "sql-metric-definition-auditor"
+      ],
+      "skill_count": 6,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "buyer-intent-analyzer",
+        "marketingskills-cro",
+        "paid-media-mcp-audit",
+        "social-viral-hook-analyzer",
+        "sql-metric-definition-auditor"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/performance-marketer"
+    },
+    {
+      "slug": "sales-ae",
+      "name": "Sales Account Executive",
+      "department": "sales-cs",
+      "short_title": "AE",
+      "description": "Build prospect-tailored pitch decks, audit Gong/Fathom call transcripts, score buyer intent, qualify MEDDPICC deals, and redline .docx MSAs.",
+      "seo_title": "AI Agent Skills for Sales Account Executives — Claude Code & Codex",
+      "seo_description": "Token-audited AI agent skills for Sales AEs covering pitch deck building, call transcript analysis, buyer intent, MEDDPICC, and DOCX redlines.",
+      "starter_pack": [
+        "sales-pitch-deck-builder",
+        "sales-call-analyzer",
+        "buyer-intent-analyzer",
+        "enterprise-discovery-meddpicc"
+      ],
+      "skill_count": 17,
+      "skill_slugs": [
+        "agency-agents-org",
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-legal-ops",
+        "anthropic-pptx-boardroom",
+        "anthropic-sales-forecast",
+        "buyer-intent-analyzer",
+        "competitive-battlecard-builder",
+        "contract-redline-reviewer",
+        "crm-pipeline-hygiene-auditor",
+        "enterprise-discovery-meddpicc",
+        "firecrawl-web-intel",
+        "humanizer",
+        "marketingskills-cro",
+        "outbound-sequence-personalizer",
+        "qbr-renewal-risk-brief",
+        "sales-call-analyzer",
+        "sales-pitch-deck-builder"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/sales-ae"
+    },
+    {
+      "slug": "sdr-bdr",
+      "name": "SDR / Outbound BDR",
+      "department": "sales-cs",
+      "short_title": "SDR",
+      "description": "Detect live hiring & tech-stack buyer intent signals, scrape prospect research via Firecrawl, craft sub-90-word cold sequences, and review calls.",
+      "seo_title": "AI Agent Skills for SDRs & Outbound BDRs — Claude Code & Cursor",
+      "seo_description": "Open-source AI agent skills for SDRs and BDRs covering buyer intent signal scoring, Firecrawl research, cold email personalization, and calls.",
+      "starter_pack": [
+        "buyer-intent-analyzer",
+        "firecrawl-web-intel",
+        "outbound-sequence-personalizer",
+        "sales-call-analyzer"
+      ],
+      "skill_count": 7,
+      "skill_slugs": [
+        "anthropic-knowledge-support-ops",
+        "buyer-intent-analyzer",
+        "competitive-battlecard-builder",
+        "firecrawl-web-intel",
+        "outbound-sequence-personalizer",
+        "sales-call-analyzer",
+        "sales-pitch-deck-builder"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/sdr-bdr"
+    },
+    {
+      "slug": "revops-sales-ops",
+      "name": "RevOps & Sales Ops",
+      "department": "sales-cs",
+      "short_title": "RevOps",
+      "description": "Run Anthropic weighted pipeline forecasts, audit HubSpot/Salesforce hygiene for zombie deals, score buyer intent, and roll up call objections.",
+      "seo_title": "AI Agent Skills for RevOps & Sales Ops — Claude Code & Gemini CLI",
+      "seo_description": "Production AI agent skills for RevOps & Sales Ops combining Anthropic sales forecasting, CRM pipeline hygiene, buyer intent, and call audits.",
+      "starter_pack": [
+        "anthropic-sales-forecast",
+        "crm-pipeline-hygiene-auditor",
+        "buyer-intent-analyzer",
+        "sales-call-analyzer"
+      ],
+      "skill_count": 6,
+      "skill_slugs": [
+        "alireza-exec-org-skills",
+        "anthropic-sales-forecast",
+        "buyer-intent-analyzer",
+        "crm-pipeline-hygiene-auditor",
+        "pricing-packaging-simulator",
+        "sales-call-analyzer"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/revops-sales-ops"
+    },
+    {
+      "slug": "customer-success",
+      "name": "Customer Success Manager",
+      "department": "sales-cs",
+      "short_title": "CSM",
+      "description": "Build executive QBR decks, surface churn triggers early, triage Zendesk/Intercom ticket spikes, and analyze renewal calls for expansion signals.",
+      "seo_title": "AI Agent Skills for Customer Success — Claude Code & Gemini CLI",
+      "seo_description": "Open-source AI agent skills for Customer Success Managers featuring QBR churn audits, support ticket triage, Anthropic PPTX, and call reviews.",
+      "starter_pack": [
+        "qbr-renewal-risk-brief",
+        "customer-support-ticket-triager",
+        "anthropic-pptx-boardroom",
+        "sales-call-analyzer"
+      ],
+      "skill_count": 9,
+      "skill_slugs": [
+        "anthropic-knowledge-support-ops",
+        "anthropic-pptx-boardroom",
+        "customer-support-ticket-triager",
+        "enterprise-discovery-meddpicc",
+        "incident-postmortem-writer",
+        "qbr-renewal-risk-brief",
+        "sales-call-analyzer",
+        "sales-pitch-deck-builder",
+        "user-interview-synthesizer"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/customer-success"
+    },
+    {
+      "slug": "hr-recruiter",
+      "name": "HR & Recruiter",
+      "department": "people-ops",
+      "short_title": "HR",
+      "description": "Design structured interview rubrics, build 30-60-90 onboarding plans, draft clean .docx offer agreements, and maintain Obsidian people handbooks.",
+      "seo_title": "AI Agent Skills for HR & Recruiters — Claude Code, Cursor & Gemini CLI",
+      "seo_description": "Token-audited AI agent skills for HR & Recruiting covering interview rubrics, 30-60-90 onboarding plans, Anthropic DOCX, and Obsidian handbooks.",
+      "starter_pack": [
+        "structured-interview-rubric",
+        "employee-onboarding-plan",
+        "anthropic-docx-redlines",
+        "obsidian-vault-ops"
+      ],
+      "skill_count": 7,
+      "skill_slugs": [
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-support-ops",
+        "anthropic-pdf-workflows",
+        "employee-onboarding-plan",
+        "obsidian-vault-ops",
+        "structured-interview-rubric",
+        "vendor-procurement-evaluator"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/hr-recruiter"
+    },
+    {
+      "slug": "business-ops",
+      "name": "Business Operations",
+      "department": "people-ops",
+      "short_title": "BizOps",
+      "description": "Run company wikis with Obsidian Vault Ops, audit SaaS vendor renewals, build dynamic .xlsx models, and verify operational SQL definitions.",
+      "seo_title": "AI Agent Skills for Business Operations — Claude Code & Gemini CLI",
+      "seo_description": "Production AI agent skills for Business Operations uniting Obsidian Vault Ops, vendor procurement audits, Anthropic XLSX, and SQL metric checks.",
+      "starter_pack": [
+        "obsidian-vault-ops",
+        "vendor-procurement-evaluator",
+        "anthropic-xlsx-finance",
+        "sql-metric-definition-auditor"
+      ],
+      "skill_count": 14,
+      "skill_slugs": [
+        "anthropic-knowledge-legal-ops",
+        "anthropic-knowledge-support-ops",
+        "anthropic-pdf-workflows",
+        "anthropic-xlsx-finance",
+        "claude-code-templates",
+        "crm-pipeline-hygiene-auditor",
+        "customer-support-ticket-triager",
+        "employee-onboarding-plan",
+        "firecrawl-web-intel",
+        "ledger-reconciliation-auditor",
+        "obsidian-vault-ops",
+        "qbr-renewal-risk-brief",
+        "sql-metric-definition-auditor",
+        "vendor-procurement-evaluator"
+      ],
+      "website_url": "https://www.haardik.in/tools/agent-skills/role/business-ops"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Haardik",
+      "github": "haardikmiglani",
+      "source_url": "https://github.com/haardikmiglani",
+      "skill_count": 24,
+      "skill_slugs": [
+        "api-contract-migration-guard",
+        "buyer-intent-analyzer",
+        "competitive-battlecard-builder",
+        "contract-redline-reviewer",
+        "crm-pipeline-hygiene-auditor",
+        "customer-support-ticket-triager",
+        "e2e-test-plan-generator",
+        "employee-onboarding-plan",
+        "enterprise-discovery-meddpicc",
+        "incident-postmortem-writer",
+        "ledger-reconciliation-auditor",
+        "month-end-close-checklist",
+        "outbound-sequence-personalizer",
+        "pricing-packaging-simulator",
+        "privacy-compliance-gap-audit",
+        "qbr-renewal-risk-brief",
+        "sales-call-analyzer",
+        "sales-pitch-deck-builder",
+        "social-media-content-engine",
+        "social-viral-hook-analyzer",
+        "sql-metric-definition-auditor",
+        "structured-interview-rubric",
+        "user-interview-synthesizer",
+        "vendor-procurement-evaluator"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Anthropic",
+      "github": "anthropics",
+      "x": "AnthropicAI",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "skill_count": 7,
+      "skill_slugs": [
+        "anthropic-docx-redlines",
+        "anthropic-knowledge-legal-ops",
+        "anthropic-knowledge-support-ops",
+        "anthropic-pdf-workflows",
+        "anthropic-pptx-boardroom",
+        "anthropic-sales-forecast",
+        "anthropic-xlsx-finance"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Affaan Mustafa",
+      "github": "affaan-m",
+      "x": "affaan_m",
+      "source_url": "https://github.com/affaan-m/everything-claude-code",
+      "skill_count": 1,
+      "skill_slugs": [
+        "everything-claude-code"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Alireza Rezvani",
+      "github": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "alireza-exec-org-skills"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Cloudflare",
+      "github": "cloudflare",
+      "x": "CloudflareDev",
+      "source_url": "https://github.com/cloudflare/security-audit-skill",
+      "skill_count": 1,
+      "skill_slugs": [
+        "cloudflare-security-audit"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Corey Haines",
+      "github": "coreyhaines31",
+      "x": "coreyhainesco",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "marketingskills-cro"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Daniel Avila",
+      "github": "davila7",
+      "source_url": "https://github.com/davila7/claude-code-templates",
+      "skill_count": 1,
+      "skill_slugs": [
+        "claude-code-templates"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Dietrich Gebert",
+      "github": "DietrichGebert",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "skill_count": 1,
+      "skill_slugs": [
+        "ponytail"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Firecrawl",
+      "github": "firecrawl",
+      "x": "firecrawl_dev",
+      "source_url": "https://github.com/firecrawl/skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "firecrawl-web-intel"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Forrest Chang",
+      "github": "forrestchang",
+      "source_url": "https://github.com/forrestchang/andrej-karpathy-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "karpathy-coding-guidelines"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Garry Tan",
+      "github": "garrytan",
+      "x": "garrytan",
+      "source_url": "https://github.com/garrytan/gstack",
+      "skill_count": 1,
+      "skill_slugs": [
+        "gstack-ceo-office"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Graphify Labs",
+      "github": "Graphify-Labs",
+      "source_url": "https://github.com/Graphify-Labs/graphify",
+      "skill_count": 1,
+      "skill_slugs": [
+        "graphify"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Hugging Face",
+      "github": "huggingface",
+      "x": "huggingface",
+      "source_url": "https://github.com/huggingface/skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "huggingface-ml-skills"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Jesse Vincent",
+      "github": "obra",
+      "source_url": "https://github.com/obra/superpowers",
+      "skill_count": 1,
+      "skill_slugs": [
+        "superpowers"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Julius Brussee",
+      "github": "JuliusBrussee",
+      "source_url": "https://github.com/JuliusBrussee/caveman",
+      "skill_count": 1,
+      "skill_slugs": [
+        "caveman"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Matt Pocock",
+      "github": "mattpocock",
+      "x": "mattpocockuk",
+      "source_url": "https://github.com/mattpocock/skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "grill-me"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Michael Sitarzewski",
+      "github": "msitarzewski",
+      "source_url": "https://github.com/msitarzewski/agency-agents",
+      "skill_count": 1,
+      "skill_slugs": [
+        "agency-agents-org"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Next Level Builder",
+      "github": "nextlevelbuilder",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "skill_count": 1,
+      "skill_slugs": [
+        "ui-ux-pro-max"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Paul Bakaus",
+      "github": "pbakaus",
+      "x": "pbakaus",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "skill_count": 1,
+      "skill_slugs": [
+        "impeccable-design"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Remotion",
+      "github": "remotion-dev",
+      "x": "remotion",
+      "source_url": "https://github.com/remotion-dev/skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "remotion-social-video"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Ryze AI",
+      "github": "Ryze-AI-Adgent",
+      "source_url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "paid-media-mcp-audit"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Seth Hobson",
+      "github": "wshobson",
+      "source_url": "https://github.com/wshobson/agents",
+      "skill_count": 1,
+      "skill_slugs": [
+        "wshobson-multi-agent-plugins"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Siqi Chen",
+      "github": "blader",
+      "x": "blader",
+      "source_url": "https://github.com/blader/humanizer",
+      "skill_count": 1,
+      "skill_slugs": [
+        "humanizer"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Stephan Ango",
+      "github": "kepano",
+      "x": "kepano",
+      "source_url": "https://github.com/kepano/obsidian-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "obsidian-vault-ops"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Supabase",
+      "github": "supabase",
+      "x": "supabase",
+      "source_url": "https://github.com/supabase/agent-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "supabase-postgres-skills"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "TestDino",
+      "github": "testdino-hq",
+      "source_url": "https://github.com/testdino-hq/playwright-skill",
+      "skill_count": 1,
+      "skill_slugs": [
+        "playwright-e2e-automation"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Trail of Bits",
+      "github": "trailofbits",
+      "x": "trailofbits",
+      "source_url": "https://github.com/trailofbits/skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "trailofbits-security-audit"
+      ],
+      "needs_verification": false
+    },
+    {
+      "name": "Vercel Labs",
+      "github": "vercel-labs",
+      "x": "vercel",
+      "source_url": "https://github.com/vercel-labs/agent-skills",
+      "skill_count": 1,
+      "skill_slugs": [
+        "vercel-react-best-practices"
+      ],
+      "needs_verification": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "Agency Agents (Org Personas)",
+      "slug": "agency-agents-org",
+      "source_type": "curated-upstream",
+      "upstream_repo": "msitarzewski/agency-agents",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents",
+      "stars_badge_url": "https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "git clone https://github.com/msitarzewski/agency-agents",
+      "highlights": "174k+ star library of specialized cross-functional AI agent personas covering Executive, Marketing, Sales, Product, and Ops.",
+      "primary_role": "coo",
+      "roles": [
+        "coo",
+        "ceo",
+        "marketing-executive",
+        "social-media-creator",
+        "product-marketer",
+        "sales-ae"
+      ],
+      "summary": "Deploy specialized department agent personas with clear deliverables, handoff contracts, and domain review checklists.",
+      "use_cases": [
+        "Coordinate a cross-functional product launch across PMM, Social, Sales Enablement, and Ops",
+        "Run structured red-team reviews of GTM campaigns from distinct functional viewpoints",
+        "Standardize department handoff artifacts between Marketing, Sales, and Operations"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "campaign or launch brief",
+        "target audience ICP",
+        "team org goals"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Michael Sitarzewski",
+        "github": "msitarzewski",
+        "source_url": "https://github.com/msitarzewski/agency-agents"
+      },
+      "tags": [
+        "org-personas",
+        "cross-functional",
+        "gtm",
+        "operations",
+        "marketing"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 473,
+      "word_count": 262,
+      "file_path": "skills/agency-agents-org/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/agency-agents-org/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/agency-agents-org/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/agency-agents-org"
+    },
+    {
+      "name": "C-Level & Org Strategy Suite",
+      "slug": "alireza-exec-org-skills",
+      "source_type": "curated-upstream",
+      "upstream_repo": "alirezarezvani/claude-skills",
+      "upstream_url": "https://github.com/alirezarezvani/claude-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add alirezarezvani/claude-skills",
+      "highlights": "31k+ star cross-company skill suite spanning C-level advisory, OKR alignment, financial planning, product strategy, SEO, and RevOps.",
+      "primary_role": "ceo",
+      "roles": [
+        "ceo",
+        "cfo-fpa",
+        "accountant",
+        "product-manager",
+        "seo-content-marketer",
+        "performance-marketer",
+        "revops-sales-ops"
+      ],
+      "summary": "Run structured C-suite advisory, quarterly OKR alignment, GTM unit economics, and cross-functional operating reviews.",
+      "use_cases": [
+        "Prepare quarterly executive operating reviews aligning Finance, Product, Growth, and RevOps KPIs",
+        "Pressure-test expansion bets, hiring plans, and channel CAC payback before committing annual budget",
+        "Translate company-level strategic priorities into measurable departmental OKRs and weekly scorecards"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "quarterly KPIs",
+        "financial actuals",
+        "roadmap & GTM goals"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Alireza Rezvani",
+        "github": "alirezarezvani",
+        "source_url": "https://github.com/alirezarezvani/claude-skills"
+      },
+      "tags": [
+        "executive-strategy",
+        "okrs",
+        "finance",
+        "revops",
+        "growth"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 484,
+      "word_count": 266,
+      "file_path": "skills/alireza-exec-org-skills/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/alireza-exec-org-skills/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/alireza-exec-org-skills/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/alireza-exec-org-skills"
+    },
+    {
+      "name": "Anthropic DOCX Legal Redlines",
+      "slug": "anthropic-docx-redlines",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/skills",
+      "upstream_url": "https://github.com/anthropics/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills",
+      "highlights": "Anthropic's official .docx workflow—applies native Word Tracked Changes (<w:ins>/<w:del>) and margin comments via OOXML instead of raw rewrites.",
+      "primary_role": "legal-counsel",
+      "roles": [
+        "legal-counsel",
+        "sales-ae",
+        "cfo-fpa",
+        "coo",
+        "hr-recruiter"
+      ],
+      "summary": "Edit and redline native .docx MSAs, DPAs, and offer letters using real Word Tracked Changes (<w:ins>/<w:del>) and margin comments.",
+      "use_cases": [
+        "Inserting native Word Tracked Changes and fallback rationale comments into a counterparty MSA or DPA .docx file",
+        "Generating clean, properly styled .docx vendor agreements, SOWs, or executive employment letters from templates",
+        "Extracting existing tracked changes and unresolved legal comment threads from a multi-round contract negotiation"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "docx",
+        "markdown",
+        "pdf"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx"
+      },
+      "tags": [
+        "docx",
+        "redlining",
+        "tracked-changes",
+        "legal",
+        "anthropic-official"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 491,
+      "word_count": 279,
+      "file_path": "skills/anthropic-docx-redlines/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-docx-redlines/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-docx-redlines/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-docx-redlines"
+    },
+    {
+      "name": "Anthropic Legal & Compliance Ops",
+      "slug": "anthropic-knowledge-legal-ops",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/knowledge-work-plugins",
+      "upstream_url": "https://github.com/anthropics/knowledge-work-plugins",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install legal@knowledge-work-plugins",
+      "highlights": "Official 37k+ star Anthropic knowledge-work plugin for NDA triage, vendor contract risk classification, and legal playbook responses.",
+      "primary_role": "legal-counsel",
+      "roles": [
+        "legal-counsel",
+        "coo",
+        "cfo-fpa",
+        "business-ops",
+        "sales-ae"
+      ],
+      "summary": "Triage NDAs, classify commercial contract risks against company playbooks, and draft templated legal responses.",
+      "use_cases": [
+        "Rapidly triage inbound customer NDAs into auto-approve, standard fallback, or counsel-escalation tiers",
+        "Summarize non-standard indemnity, liability cap, and data-residency deviations for CFO and Deal Desk review",
+        "Draft crisp, business-friendly legal response emails explaining fallback positions to counterparty counsel"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "NDA or commercial contract text",
+        "company legal fallback playbook",
+        "deal metadata"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/knowledge-work-plugins"
+      },
+      "tags": [
+        "legal",
+        "nda-triage",
+        "compliance",
+        "contracts",
+        "official"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 496,
+      "word_count": 270,
+      "file_path": "skills/anthropic-knowledge-legal-ops/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-knowledge-legal-ops/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-knowledge-legal-ops/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-knowledge-legal-ops"
+    },
+    {
+      "name": "Anthropic Support & People Ops",
+      "slug": "anthropic-knowledge-support-ops",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/knowledge-work-plugins",
+      "upstream_url": "https://github.com/anthropics/knowledge-work-plugins",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install customer-support@knowledge-work-plugins",
+      "highlights": "Official 37k+ star Anthropic knowledge-work plugin for support triage, escalation packaging, people-ops guides, and KB drafting.",
+      "primary_role": "customer-success",
+      "roles": [
+        "customer-success",
+        "hr-recruiter",
+        "executive-assistant",
+        "business-ops",
+        "sdr-bdr"
+      ],
+      "summary": "Triage customer and internal ops tickets, package engineering escalations, and convert resolutions into KB articles.",
+      "use_cases": [
+        "Package recurring customer escalations with reproduction steps, account ARR impact, and SLA urgency",
+        "Turn solved support or HR policy threads into clean, searchable Help Center or handbook articles",
+        "Draft empathetic, policy-accurate responses for complex customer or employee inquiries"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "support or HR ticket threads",
+        "internal KB or handbook docs",
+        "account context"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/knowledge-work-plugins"
+      },
+      "tags": [
+        "customer-support",
+        "knowledge-base",
+        "people-ops",
+        "escalations",
+        "official"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 485,
+      "word_count": 272,
+      "file_path": "skills/anthropic-knowledge-support-ops/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-knowledge-support-ops/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-knowledge-support-ops/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-knowledge-support-ops"
+    },
+    {
+      "name": "Anthropic PDF Document Workflows",
+      "slug": "anthropic-pdf-workflows",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/skills",
+      "upstream_url": "https://github.com/anthropics/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add anthropics/skills --skill pdf",
+      "highlights": "Official Anthropic PDF skill for structured table extraction, form filling, packet assembly, and invoice/contract PDF audits.",
+      "primary_role": "accountant",
+      "roles": [
+        "accountant",
+        "cfo-fpa",
+        "legal-counsel",
+        "executive-assistant",
+        "hr-recruiter",
+        "business-ops"
+      ],
+      "summary": "Extract tables from financial and legal PDFs, assemble executive packets, and audit multi-page document discrepancies.",
+      "use_cases": [
+        "Extract line-item invoice, bank statement, or vendor PDF tables into clean CSV/JSON reconciliation sheets",
+        "Assemble, paginate, and verify board packets, signed contract bundles, or employee onboarding PDFs",
+        "Cross-check executed PDF order forms against billing terms and renewal clauses for discrepancies"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "PDF documents",
+        "reconciliation or extraction schema",
+        "packet assembly checklist"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/skills"
+      },
+      "tags": [
+        "pdf",
+        "accounting",
+        "legal-ops",
+        "documents",
+        "official"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 488,
+      "word_count": 271,
+      "file_path": "skills/anthropic-pdf-workflows/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-pdf-workflows/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-pdf-workflows/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-pdf-workflows"
+    },
+    {
+      "name": "Anthropic PPTX Boardroom Decks",
+      "slug": "anthropic-pptx-boardroom",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/skills",
+      "upstream_url": "https://github.com/anthropics/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills",
+      "highlights": "Anthropic's official .pptx presentation skill—generates and edits native PowerPoint decks with OOXML validation and rendered slide visual QA.",
+      "primary_role": "ceo",
+      "roles": [
+        "ceo",
+        "coo",
+        "cfo-fpa",
+        "executive-assistant",
+        "customer-success",
+        "marketing-executive",
+        "sales-ae"
+      ],
+      "summary": "Create and edit native .pptx board decks, QBRs, and pitches with clean visual hierarchy, OOXML integrity, and rendered slide QA.",
+      "use_cases": [
+        "Turning quarterly KPI exports and financial summaries into a clean 10-slide native .pptx board deck",
+        "Updating an existing branded PowerPoint QBR template with fresh customer usage metrics while preserving master slides",
+        "Converting a dense strategy memo into an executive visual presentation inspected slide-by-slide as rendered images"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "pptx",
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+      },
+      "tags": [
+        "powerpoint",
+        "pptx",
+        "board-deck",
+        "qbr",
+        "anthropic-official"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 487,
+      "word_count": 280,
+      "file_path": "skills/anthropic-pptx-boardroom/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-pptx-boardroom/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-pptx-boardroom/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-pptx-boardroom"
+    },
+    {
+      "name": "Anthropic Weighted Sales Forecast",
+      "slug": "anthropic-sales-forecast",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/knowledge-work-plugins",
+      "upstream_url": "https://github.com/anthropics/knowledge-work-plugins",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add anthropics/knowledge-work-plugins",
+      "highlights": "Anthropic's official Knowledge Work sales forecasting skill—weights pipeline deals by evidence, flags slip risk, and outputs Commit/Best-Case/Upside calls.",
+      "primary_role": "revops-sales-ops",
+      "roles": [
+        "revops-sales-ops",
+        "sales-ae",
+        "cfo-fpa",
+        "ceo"
+      ],
+      "summary": "Audit CRM opportunity exports into weighted Commit, Best-Case, and Upside quarterly revenue forecasts with deal-by-deal slip risk.",
+      "use_cases": [
+        "Generating a Monday morning CRO/CFO forecast rollup separating verified Commit from optimistic sandbag or hope-cast deals",
+        "Running deal-level slippage diagnostics across stage age, close-date pushes, and missing economic buyer sign-offs",
+        "Modeling quarterly pipeline coverage ratios (3x–4x) and pull-forward scenarios to hit board ARR targets"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/knowledge-work-plugins"
+      },
+      "tags": [
+        "sales-forecast",
+        "revops",
+        "pipeline",
+        "arr",
+        "anthropic-official"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 502,
+      "word_count": 275,
+      "file_path": "skills/anthropic-sales-forecast/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-sales-forecast/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-sales-forecast/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-sales-forecast"
+    },
+    {
+      "name": "Anthropic XLSX Financial Modeler",
+      "slug": "anthropic-xlsx-finance",
+      "source_type": "official-vendor",
+      "upstream_repo": "anthropics/skills",
+      "upstream_url": "https://github.com/anthropics/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/anthropics/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills",
+      "highlights": "Anthropic's official spreadsheet skill—builds dynamic formula-driven .xlsx models, recalculates via LibreOffice, and verifies zero formula errors.",
+      "primary_role": "cfo-fpa",
+      "roles": [
+        "cfo-fpa",
+        "accountant",
+        "ceo",
+        "data-analyst",
+        "business-ops"
+      ],
+      "summary": "Build, edit, and audit native .xlsx financial models with dynamic Excel formulas, institutional formatting, and zero formula errors.",
+      "use_cases": [
+        "Constructing a 3-statement or SaaS ARR/runway .xlsx workbook with separated Inputs, Calculations, and Summary tabs",
+        "Auditing an inherited Excel budget model for hardcoded overrides, broken #REF!/#VALUE! formulas, and circular references",
+        "Converting messy CSV/ERP exports into board-ready formatted Excel workbooks verified via LibreOffice recalculation"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "xlsx",
+        "csv",
+        "markdown"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Anthropic",
+        "github": "anthropics",
+        "x": "AnthropicAI",
+        "source_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+      },
+      "tags": [
+        "excel",
+        "xlsx",
+        "financial-modeling",
+        "fpa",
+        "anthropic-official"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 497,
+      "word_count": 272,
+      "file_path": "skills/anthropic-xlsx-finance/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-xlsx-finance/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-xlsx-finance/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-xlsx-finance"
+    },
+    {
+      "name": "API Schema & Zero-Downtime Migration Reviewer",
+      "slug": "api-contract-migration-guard",
+      "source_type": "role-native",
+      "highlights": "Catches ACCESS EXCLUSIVE table locks, non-null migration traps, and breaking REST/GraphQL payload changes before production deploy.",
+      "primary_role": "backend-engineer",
+      "roles": [
+        "backend-engineer",
+        "frontend-engineer",
+        "cto",
+        "qa-engineer"
+      ],
+      "summary": "Review OpenAPI specs, SQL migrations, and backend diffs to catch breaking API changes, table locks, and unsafe rollouts before deploy.",
+      "use_cases": [
+        "Reviewing a PR that alters REST/GraphQL payloads to guarantee backwards compatibility with mobile and web clients",
+        "Auditing PostgreSQL or MySQL migrations for full-table locks, non-null column traps, and missing concurrent indexes",
+        "Generating an expand-and-contract rollout sequence for zero-downtime column renames or type changes"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "api",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "api-design",
+        "database-migrations",
+        "zero-downtime",
+        "backend",
+        "postgres"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 487,
+      "word_count": 273,
+      "file_path": "skills/api-contract-migration-guard/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/api-contract-migration-guard/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/api-contract-migration-guard/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/api-contract-migration-guard"
+    },
+    {
+      "name": "Buyer Intent Analyzer & Account Prioritizer",
+      "slug": "buyer-intent-analyzer",
+      "source_type": "role-native",
+      "highlights": "Scores target accounts across first-party product usage and third-party trigger events to surface high-intent buyers and exact entry hooks.",
+      "primary_role": "sdr-bdr",
+      "roles": [
+        "sdr-bdr",
+        "sales-ae",
+        "revops-sales-ops",
+        "marketing-executive",
+        "performance-marketer"
+      ],
+      "summary": "Synthesize hiring signals, tech stack shifts, funding news, and engagement logs into ranked account intent scores and outreach angles.",
+      "use_cases": [
+        "Ranking 50 target accounts each Monday morning by composite buying intent and trigger freshness",
+        "Combining PQL product telemetry with job-posting and leadership-change signals to spot expansion timing",
+        "Generating a specific 'why now' outreach thesis and recommended persona entry point for every Tier-1 account"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "json",
+        "markdown",
+        "web"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "buyer-intent",
+        "account-scoring",
+        "abm",
+        "outbound",
+        "triggers"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 483,
+      "word_count": 278,
+      "file_path": "skills/buyer-intent-analyzer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/buyer-intent-analyzer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/buyer-intent-analyzer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/buyer-intent-analyzer"
+    },
+    {
+      "name": "Caveman (Ultra-Concise Token Mode)",
+      "slug": "caveman",
+      "source_type": "curated-upstream",
+      "upstream_repo": "JuliusBrussee/caveman",
+      "upstream_url": "https://github.com/JuliusBrussee/caveman",
+      "stars_badge_url": "https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add JuliusBrussee/caveman",
+      "highlights": "Cuts AI output tokens by 60–75% while preserving 100% of technical facts, numbers, commands, and action items—built for dense ops briefings.",
+      "primary_role": "executive-assistant",
+      "roles": [
+        "executive-assistant",
+        "ceo",
+        "coo",
+        "backend-engineer",
+        "devops-sre"
+      ],
+      "summary": "Strip filler, preamble, and verbosity to slash agent output tokens by 60–75% while keeping every fact, number, and command intact.",
+      "use_cases": [
+        "Compressing noisy daily Slack, email, and calendar threads into a 20-second scannable executive briefing",
+        "Cutting token burn and latency during long debugging, log-triage, and incident-response terminal sessions",
+        "Turning sprawling operational status updates into ultra-dense bullet summaries with zero corporate fluff"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "logs",
+        "csv",
+        "codebase"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Julius Brussee",
+        "github": "JuliusBrussee",
+        "source_url": "https://github.com/JuliusBrussee/caveman"
+      },
+      "tags": [
+        "token-compression",
+        "concise",
+        "briefings",
+        "latency",
+        "productivity"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 489,
+      "word_count": 277,
+      "file_path": "skills/caveman/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/caveman/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/caveman/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/caveman"
+    },
+    {
+      "name": "Claude Code Templates Registry",
+      "slug": "claude-code-templates",
+      "source_type": "curated-upstream",
+      "upstream_repo": "davila7/claude-code-templates",
+      "upstream_url": "https://github.com/davila7/claude-code-templates",
+      "stars_badge_url": "https://img.shields.io/github/stars/davila7/claude-code-templates?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx claude-code-templates@latest",
+      "highlights": "34.5k+ star open-source component registry of battle-tested agent templates, hooks, MCP presets, and slash commands across stacks.",
+      "primary_role": "devops-sre",
+      "roles": [
+        "devops-sre",
+        "frontend-engineer",
+        "backend-engineer",
+        "data-analyst",
+        "business-ops"
+      ],
+      "summary": "Bootstrap standardized team agent setups with vetted commands, MCP presets, hooks, and workflow templates.",
+      "use_cases": [
+        "Stand up consistent AI agent templates across frontend, backend, data, and DevOps repositories",
+        "Audit and cherry-pick verified slash commands and MCP server configs instead of writing from scratch",
+        "Package internal company workflows into repeatable, version-controlled starter templates"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "project stack details",
+        "existing agent configs",
+        "desired automation hooks"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Daniel Avila",
+        "github": "davila7",
+        "source_url": "https://github.com/davila7/claude-code-templates"
+      },
+      "tags": [
+        "templates",
+        "mcp",
+        "devops",
+        "slash-commands",
+        "developer-experience"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 481,
+      "word_count": 268,
+      "file_path": "skills/claude-code-templates/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/claude-code-templates/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/claude-code-templates/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/claude-code-templates"
+    },
+    {
+      "name": "Cloudflare Security Audit",
+      "slug": "cloudflare-security-audit",
+      "source_type": "official-vendor",
+      "upstream_repo": "cloudflare/security-audit-skill",
+      "upstream_url": "https://github.com/cloudflare/security-audit-skill",
+      "stars_badge_url": "https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add cloudflare/security-audit-skill",
+      "highlights": "Official 84k+ star Cloudflare multi-phase AppSec harness with codebase mapping, isolated threat analysis, and false-positive filtering.",
+      "primary_role": "devops-sre",
+      "roles": [
+        "devops-sre",
+        "cto",
+        "backend-engineer",
+        "legal-counsel",
+        "qa-engineer"
+      ],
+      "summary": "Run multi-phase security audits with architecture mapping, isolated vulnerability hunting, and verified severity triage.",
+      "use_cases": [
+        "Perform pre-release security reviews on authentication, API gateways, and edge workers",
+        "Produce machine-readable vulnerability reports for SOC 2 and enterprise security questionnaires",
+        "Eliminate noisy static-analysis false positives with independent proof-of-exploit verification"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "application codebase",
+        "auth and IAM policies",
+        "deployment architecture"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Cloudflare",
+        "github": "cloudflare",
+        "x": "CloudflareDev",
+        "source_url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      "tags": [
+        "security",
+        "appsec",
+        "cloudflare",
+        "vulnerability-audit",
+        "compliance"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 480,
+      "word_count": 256,
+      "file_path": "skills/cloudflare-security-audit/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/cloudflare-security-audit/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/cloudflare-security-audit/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/cloudflare-security-audit"
+    },
+    {
+      "name": "Competitive Battlecard Builder",
+      "slug": "competitive-battlecard-builder",
+      "source_type": "role-native",
+      "highlights": "Converts competitor teardowns, G2 reviews, and win-loss transcripts into crisp 1-page rep battlecards and trap-setting discovery questions.",
+      "primary_role": "product-marketer",
+      "roles": [
+        "product-marketer",
+        "sales-ae",
+        "sdr-bdr",
+        "marketing-executive",
+        "product-manager"
+      ],
+      "summary": "Build evidence-backed sales battlecards with objection landmines, pricing traps, feature matrices, and win-loss talk tracks.",
+      "use_cases": [
+        "Turning G2 negative reviews, competitor pricing pages, and 15 closed-won/lost notes into a 1-page battlecard",
+        "Drafting ethical landmine questions that expose a rival's hidden implementation fees or scaling limits",
+        "Updating an existing battlecard after a competitor launches a major new feature or pricing change"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "web",
+        "transcript"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "battlecards",
+        "competitive-intel",
+        "product-marketing",
+        "sales-enablement",
+        "win-loss"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 482,
+      "word_count": 271,
+      "file_path": "skills/competitive-battlecard-builder/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/competitive-battlecard-builder/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/competitive-battlecard-builder/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/competitive-battlecard-builder"
+    },
+    {
+      "name": "Commercial MSA & DPA Redline Reviewer",
+      "slug": "contract-redline-reviewer",
+      "source_type": "role-native",
+      "highlights": "Scores incoming MSAs and DPAs against 10 high-risk clauses (uncapped liability, AI training rights, auto-renewal) with fallback wording.",
+      "primary_role": "legal-counsel",
+      "roles": [
+        "legal-counsel",
+        "sales-ae",
+        "cfo-fpa",
+        "coo"
+      ],
+      "summary": "Analyze incoming customer or vendor MSAs and DPAs against your fallback playbook to flag uncapped liability, IP traps, and renewal risks.",
+      "use_cases": [
+        "First-pass redlining of an enterprise customer's 35-page procurement MSA before outside counsel review",
+        "Comparing vendor Data Processing Addendums (DPAs) against standard GDPR subprocessor and breach-notice SLAs",
+        "Giving Sales AEs clear fallback clause language for indemnity, liability caps, and termination for convenience"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "pdf",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "legal",
+        "msa",
+        "dpa",
+        "contract-review",
+        "redlines"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 484,
+      "word_count": 274,
+      "file_path": "skills/contract-redline-reviewer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/contract-redline-reviewer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/contract-redline-reviewer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/contract-redline-reviewer"
+    },
+    {
+      "name": "CRM Pipeline Hygiene & Deal Risk Auditor",
+      "slug": "crm-pipeline-hygiene-auditor",
+      "source_type": "role-native",
+      "highlights": "Flags zombie pipeline, missing champion contacts, stage-duration anomalies, and push-rate red flags across HubSpot or Salesforce exports.",
+      "primary_role": "revops-sales-ops",
+      "roles": [
+        "revops-sales-ops",
+        "sales-ae",
+        "cfo-fpa",
+        "business-ops"
+      ],
+      "summary": "Audit CRM opportunity exports for stale deals, slipped close dates, single-threaded risk, and inflated commit forecasts.",
+      "use_cases": [
+        "Running a pre-forecast hygiene audit on a Salesforce or HubSpot opportunities CSV before Monday's CRO review",
+        "Quantifying real weighted pipeline coverage after stripping out ghosted or slipped-3x deals",
+        "Generating per-rep action checklists to clean up missing close plans, next steps, and buying-committee gaps"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "json"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "revops",
+        "crm-hygiene",
+        "pipeline-audit",
+        "salesforce",
+        "hubspot"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 479,
+      "word_count": 275,
+      "file_path": "skills/crm-pipeline-hygiene-auditor/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/crm-pipeline-hygiene-auditor/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/crm-pipeline-hygiene-auditor/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/crm-pipeline-hygiene-auditor"
+    },
+    {
+      "name": "Customer Support Ticket Triager & VoC Digest",
+      "slug": "customer-support-ticket-triager",
+      "source_type": "role-native",
+      "highlights": "Turns messy Zendesk, Intercom, or Linear exports into prioritized root-cause clusters, SLA breach warnings, and exec-ready VoC digests.",
+      "primary_role": "customer-success",
+      "roles": [
+        "customer-success",
+        "product-manager",
+        "qa-engineer",
+        "business-ops"
+      ],
+      "summary": "Cluster support tickets by root cause, severity, and ARR impact to produce engineering bug digests and churn risk alerts.",
+      "use_cases": [
+        "Triaging 300 weekly Zendesk or Intercom tickets into ARR-weighted root-cause clusters for Product and Engineering",
+        "Detecting silent churn signals when key enterprise accounts open repeated severity-2 workflow friction tickets",
+        "Identifying the top 5 self-serve Help Center docs or product UX fixes that will deflect 30%+ of ticket volume"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "json",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "customer-support",
+        "ticket-triage",
+        "voice-of-customer",
+        "churn-risk",
+        "zendesk"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 489,
+      "word_count": 283,
+      "file_path": "skills/customer-support-ticket-triager/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/customer-support-ticket-triager/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/customer-support-ticket-triager/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/customer-support-ticket-triager"
+    },
+    {
+      "name": "Risk-Based QA Test Matrix & Edge-Case Generator",
+      "slug": "e2e-test-plan-generator",
+      "source_type": "role-native",
+      "highlights": "Builds 5-category release test matrices targeting P0 auth/billing paths, IDOR isolation, boundary inputs, and failure recovery.",
+      "primary_role": "qa-engineer",
+      "roles": [
+        "qa-engineer",
+        "frontend-engineer",
+        "backend-engineer",
+        "product-manager"
+      ],
+      "summary": "Derive a prioritized E2E, integration, and boundary-value test matrix directly from a PRD or git diff before release sign-off.",
+      "use_cases": [
+        "Generating a release QA test matrix covering auth roles, boundary inputs, and failure recovery from a PR diff",
+        "Translating a PRD into Playwright E2E test cases and unit test edge cases",
+        "Identifying high-risk regression zones before shipping billing, permissions, or data-import changes"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "markdown",
+        "api"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "qa",
+        "testing",
+        "e2e",
+        "playwright",
+        "edge-cases"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 469,
+      "word_count": 273,
+      "file_path": "skills/e2e-test-plan-generator/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/e2e-test-plan-generator/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/e2e-test-plan-generator/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/e2e-test-plan-generator"
+    },
+    {
+      "name": "Role-Specific 30-60-90 Day Onboarding Plan",
+      "slug": "employee-onboarding-plan",
+      "source_type": "role-native",
+      "highlights": "Turns job scorecards and active OKRs into Day-0 IT provisioning checklists, stakeholder intro maps, and measurable 30-60-90 ramp gates.",
+      "primary_role": "hr-recruiter",
+      "roles": [
+        "hr-recruiter",
+        "coo",
+        "business-ops",
+        "executive-assistant"
+      ],
+      "summary": "Generate a tailored 30-60-90 day onboarding roadmap with day-one IT access, key stakeholder intros, and measurable ramp milestones.",
+      "use_cases": [
+        "Building a structured 90-day ramp plan for a newly hired engineering, sales, or operations leader",
+        "Coordinating IT provisioning, buddy assignments, and Week 1 reading lists before a new hire's start date",
+        "Giving managers clear 30/60/90 check-in criteria to detect ramp friction early"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "pdf"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "onboarding",
+        "people-ops",
+        "hr",
+        "30-60-90",
+        "ramp-plan"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 473,
+      "word_count": 275,
+      "file_path": "skills/employee-onboarding-plan/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/employee-onboarding-plan/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/employee-onboarding-plan/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/employee-onboarding-plan"
+    },
+    {
+      "name": "Enterprise Deal Qualification & MEDDPICC Coach",
+      "slug": "enterprise-discovery-meddpicc",
+      "source_type": "role-native",
+      "highlights": "Audits call transcripts against all 8 MEDDPICC pillars citing verbatim buyer quotes to kill happy-ears pipeline forecasting.",
+      "primary_role": "sales-ae",
+      "roles": [
+        "sales-ae",
+        "customer-success",
+        "marketing-executive"
+      ],
+      "summary": "Score active enterprise deals from call transcripts and CRM notes against MEDDPICC to expose gaps and build mutual action plans.",
+      "use_cases": [
+        "Auditing a $100K+ pipeline deal before forecast call to expose single-threaded champion or procurement risks",
+        "Generating tailored discovery questions and executive business-case memos from initial call transcripts",
+        "Drafting a crisp Mutual Action Plan (MAP) working backwards from the buyer's target go-live date"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "pdf"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "sales",
+        "meddpicc",
+        "enterprise-sales",
+        "deal-review",
+        "discovery"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 481,
+      "word_count": 276,
+      "file_path": "skills/enterprise-discovery-meddpicc/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/enterprise-discovery-meddpicc/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/enterprise-discovery-meddpicc/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/enterprise-discovery-meddpicc"
+    },
+    {
+      "name": "Everything Claude Code (ECC)",
+      "slug": "everything-claude-code",
+      "source_type": "curated-upstream",
+      "upstream_repo": "affaan-m/everything-claude-code",
+      "upstream_url": "https://github.com/affaan-m/everything-claude-code",
+      "stars_badge_url": "https://img.shields.io/github/stars/affaan-m/everything-claude-code?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add https://github.com/affaan-m/everything-claude-code && /plugin install ecc@ecc",
+      "highlights": "Viral 320k+ star agent harness optimization system with memory persistence, hooks, context budgets, and research-first workflows.",
+      "primary_role": "cto",
+      "roles": [
+        "cto",
+        "backend-engineer",
+        "frontend-engineer",
+        "devops-sre",
+        "qa-engineer"
+      ],
+      "summary": "Optimize agent harness context windows, persistent memory, hooks, and verification gates across engineering teams.",
+      "use_cases": [
+        "Standardize team-wide coding agent hooks, context compaction rules, and verification checkpoints",
+        "Audit slow or bloated multi-agent sessions to eliminate redundant tool calls and token waste",
+        "Roll out research-first architecture and security guardrails across Claude Code, Cursor, and Codex"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "repository layout",
+        "agent config files",
+        "team engineering standards"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Affaan Mustafa",
+        "github": "affaan-m",
+        "x": "affaan_m",
+        "source_url": "https://github.com/affaan-m/everything-claude-code"
+      },
+      "tags": [
+        "harness-optimization",
+        "context-budget",
+        "hooks",
+        "memory",
+        "engineering"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 485,
+      "word_count": 264,
+      "file_path": "skills/everything-claude-code/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/everything-claude-code/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/everything-claude-code/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/everything-claude-code"
+    },
+    {
+      "name": "Firecrawl Live Web & Prospect Intel",
+      "slug": "firecrawl-web-intel",
+      "source_type": "official-vendor",
+      "upstream_repo": "firecrawl/skills",
+      "upstream_url": "https://github.com/firecrawl/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/firecrawl/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add firecrawl/skills",
+      "highlights": "Firecrawl's official web-scraping & extraction skill—turns live pricing pages, careers boards, and prospect sites into clean structured Markdown/JSON.",
+      "primary_role": "sdr-bdr",
+      "roles": [
+        "sdr-bdr",
+        "sales-ae",
+        "product-marketer",
+        "seo-content-marketer",
+        "business-ops"
+      ],
+      "summary": "Crawl, scrape, and extract structured prospect news, competitor pricing, hiring spikes, and docs into clean Markdown or JSON via Firecrawl.",
+      "use_cases": [
+        "Scraping a prospect's careers page, changelog, and press room to extract live outbound personalization triggers",
+        "Mapping and extracting competitor pricing tiers, feature matrices, and docs into a structured JSON comparison feed",
+        "Auditing live landing pages and competitor blog hubs for SERP structure, H2 hierarchy, and positioning gaps"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "url",
+        "json",
+        "csv",
+        "markdown"
+      ],
+      "risk_level": "external-api",
+      "creator": {
+        "name": "Firecrawl",
+        "github": "firecrawl",
+        "x": "firecrawl_dev",
+        "source_url": "https://github.com/firecrawl/skills"
+      },
+      "tags": [
+        "firecrawl",
+        "web-scraping",
+        "prospect-research",
+        "competitive-intel",
+        "lead-enrichment"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 497,
+      "word_count": 283,
+      "file_path": "skills/firecrawl-web-intel/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/firecrawl-web-intel/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/firecrawl-web-intel/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/firecrawl-web-intel"
+    },
+    {
+      "name": "Graphify (AST Knowledge Graph)",
+      "slug": "graphify",
+      "source_type": "curated-upstream",
+      "upstream_repo": "Graphify-Labs/graphify",
+      "upstream_url": "https://github.com/Graphify-Labs/graphify",
+      "stars_badge_url": "https://img.shields.io/github/stars/Graphify-Labs/graphify?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "uv tool install graphifyy && graphify install",
+      "highlights": "Builds a local tree-sitter AST & doc knowledge graph in graphify-out/ so agents query exact call paths instead of burning tokens grepping raw files.",
+      "primary_role": "cto",
+      "roles": [
+        "cto",
+        "backend-engineer",
+        "frontend-engineer",
+        "devops-sre",
+        "data-analyst"
+      ],
+      "summary": "Turn any codebase, SQL repo, or docs folder into a local tree-sitter AST knowledge graph to cut token waste and trace cross-file impact.",
+      "use_cases": [
+        "Mapping an unfamiliar monorepo into graphify-out/GRAPH_REPORT.md and interactive graph.html before planning a migration",
+        "Tracing exact shortest paths between a frontend component, API handler, and SQL schema table without full-repo grep scans",
+        "Auditing god-nodes, tight coupling clusters, and orphaned modules across engineering and analytics repositories"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "sql",
+        "markdown",
+        "pdf"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Graphify Labs",
+        "github": "Graphify-Labs",
+        "source_url": "https://github.com/Graphify-Labs/graphify"
+      },
+      "tags": [
+        "knowledge-graph",
+        "tree-sitter",
+        "ast",
+        "codebase-mapping",
+        "token-efficiency"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 506,
+      "word_count": 285,
+      "file_path": "skills/graphify/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/graphify/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/graphify/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/graphify"
+    },
+    {
+      "name": "Grill Me (Spec Interrogation)",
+      "slug": "grill-me",
+      "source_type": "curated-upstream",
+      "upstream_repo": "mattpocock/skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/mattpocock/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add mattpocock/skills --skill grill-me",
+      "highlights": "Matt Pocock's relentless decision-tree interrogator—asks one sharp question at a time until every hidden ambiguity in a PRD or pitch is resolved.",
+      "primary_role": "product-manager",
+      "roles": [
+        "product-manager",
+        "ceo",
+        "coo",
+        "cto",
+        "product-designer"
+      ],
+      "summary": "Stress-test any PRD, RFC, or business strategy by interrogating every branch of the decision tree until zero blind spots remain.",
+      "use_cases": [
+        "Interrogating a half-baked feature idea or PRD before engineering estimates or sprint kickoff",
+        "Exposing unstated pricing, edge-case, or permission assumptions in a new product architecture",
+        "Preparing founders and executives for tough board, investor, or enterprise procurement Q&A"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "codebase",
+        "pdf"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Matt Pocock",
+        "github": "mattpocock",
+        "x": "mattpocockuk",
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      "tags": [
+        "interrogation",
+        "prd",
+        "spec-review",
+        "decision-tree",
+        "product-discovery"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 471,
+      "word_count": 271,
+      "file_path": "skills/grill-me/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/grill-me/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/grill-me/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/grill-me"
+    },
+    {
+      "name": "gstack CEO & Startup Office",
+      "slug": "gstack-ceo-office",
+      "source_type": "curated-upstream",
+      "upstream_repo": "garrytan/gstack",
+      "upstream_url": "https://github.com/garrytan/gstack",
+      "stars_badge_url": "https://img.shields.io/github/stars/garrytan/gstack?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add garrytan/gstack",
+      "highlights": "Garry Tan's YC startup operating stack—runs CEO product taste reviews, /autoplan execution pipelines, and /careful release safety checks.",
+      "primary_role": "ceo",
+      "roles": [
+        "ceo",
+        "coo",
+        "cto",
+        "product-manager",
+        "product-designer"
+      ],
+      "summary": "Run YC-grade CEO product reviews, cross-functional /autoplan roadmaps, and pre-launch /careful safety audits across your startup.",
+      "use_cases": [
+        "Stress-testing a founder product pitch or roadmap bet through an uncompromising CEO taste & wedge review",
+        "Chaining product strategy, UX critique, and engineering sequencing into a single /autoplan execution brief",
+        "Running a /careful pre-release operational sweep before launching a pricing change, migration, or flagship feature"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "codebase",
+        "url",
+        "csv"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Garry Tan",
+        "github": "garrytan",
+        "x": "garrytan",
+        "source_url": "https://github.com/garrytan/gstack"
+      },
+      "tags": [
+        "yc",
+        "ceo-review",
+        "startup-ops",
+        "product-strategy",
+        "autoplan"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 486,
+      "word_count": 278,
+      "file_path": "skills/gstack-ceo-office/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/gstack-ceo-office/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/gstack-ceo-office/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/gstack-ceo-office"
+    },
+    {
+      "name": "Hugging Face ML & Data Skills",
+      "slug": "huggingface-ml-skills",
+      "source_type": "official-vendor",
+      "upstream_repo": "huggingface/skills",
+      "upstream_url": "https://github.com/huggingface/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/huggingface/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add huggingface/skills && /plugin install hf-cli@huggingface-skills",
+      "highlights": "Official 11.4k+ star Hugging Face skills for Hub dataset SQL queries, model evaluations, TRL fine-tuning, and experiment tracking.",
+      "primary_role": "data-analyst",
+      "roles": [
+        "data-analyst",
+        "backend-engineer",
+        "cto",
+        "product-manager"
+      ],
+      "summary": "Query Hub datasets with SQL, run reproducible AI model evaluations, and manage fine-tuning pipelines cleanly.",
+      "use_cases": [
+        "Benchmark open-weight models on custom business eval datasets before committing GPU spend",
+        "Query and profile large Hugging Face Hub datasets with SQL to validate training data quality",
+        "Compare latency, accuracy, and cost tradeoffs across candidate models for AI product features"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "evaluation dataset",
+        "model candidate list",
+        "accuracy & latency targets"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Hugging Face",
+        "github": "huggingface",
+        "x": "huggingface",
+        "source_url": "https://github.com/huggingface/skills"
+      },
+      "tags": [
+        "machine-learning",
+        "huggingface",
+        "evaluations",
+        "datasets",
+        "data-science"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 475,
+      "word_count": 274,
+      "file_path": "skills/huggingface-ml-skills/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/huggingface-ml-skills/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/huggingface-ml-skills/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/huggingface-ml-skills"
+    },
+    {
+      "name": "Humanizer (Anti-AI-Writing)",
+      "slug": "humanizer",
+      "source_type": "curated-upstream",
+      "upstream_repo": "blader/humanizer",
+      "upstream_url": "https://github.com/blader/humanizer",
+      "stars_badge_url": "https://img.shields.io/github/stars/blader/humanizer?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add blader/humanizer",
+      "highlights": "Siqi Chen's viral Wikipedia-backed detector that scrubs 24+ AI-writing tells (em-dash spam, inflated symbolism, rule-of-three padding) from prose.",
+      "primary_role": "seo-content-marketer",
+      "roles": [
+        "seo-content-marketer",
+        "social-media-creator",
+        "marketing-executive",
+        "sales-ae",
+        "ceo",
+        "executive-assistant"
+      ],
+      "summary": "Detect and strip 24+ telltale AI-writing patterns from founder memos, blog posts, and outbound emails to produce crisp, natural human prose.",
+      "use_cases": [
+        "De-robotizing founder announcements, investor updates, and LinkedIn posts before publishing externally",
+        "Scrubbing AI clichés, inflated significance, and mechanical rhythm from long-form SEO guides and case studies",
+        "Rewriting cold outbound sales sequences and executive replies so they read like a sharp human colleague"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "docx",
+        "url"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Siqi Chen",
+        "github": "blader",
+        "x": "blader",
+        "source_url": "https://github.com/blader/humanizer"
+      },
+      "tags": [
+        "copywriting",
+        "anti-ai-slop",
+        "editorial",
+        "content-marketing",
+        "executive-comms"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 486,
+      "word_count": 271,
+      "file_path": "skills/humanizer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/humanizer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/humanizer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/humanizer"
+    },
+    {
+      "name": "Impeccable (Anti-AI-Slop Design)",
+      "slug": "impeccable-design",
+      "source_type": "curated-upstream",
+      "upstream_repo": "pbakaus/impeccable",
+      "upstream_url": "https://github.com/pbakaus/impeccable",
+      "stars_badge_url": "https://img.shields.io/github/stars/pbakaus/impeccable?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add pbakaus/impeccable",
+      "highlights": "Paul Bakaus's senior design-director toolkit (/critique, /polish, /bolder, /quieter, /audit) that systematically eliminates generic AI-slop UIs.",
+      "primary_role": "product-designer",
+      "roles": [
+        "product-designer",
+        "frontend-engineer",
+        "marketing-executive"
+      ],
+      "summary": "Eradicate generic AI-slop interfaces using senior design-director commands for typography, spacing rhythm, WCAG contrast, and polish.",
+      "use_cases": [
+        "Running a ruthless /critique and /audit on an AI-generated SaaS dashboard or landing page before launch",
+        "Executing /polish and /quieter passes to strip nested card clutter, badge spam, and jarring gradients",
+        "Establishing a crisp typographic hierarchy, color-token system, and responsive rhythm across React/Tailwind UIs"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "url",
+        "markdown"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Paul Bakaus",
+        "github": "pbakaus",
+        "x": "pbakaus",
+        "source_url": "https://github.com/pbakaus/impeccable"
+      },
+      "tags": [
+        "ui-design",
+        "design-systems",
+        "anti-slop",
+        "wcag",
+        "frontend-polish"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 487,
+      "word_count": 272,
+      "file_path": "skills/impeccable-design/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/impeccable-design/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/impeccable-design/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/impeccable-design"
+    },
+    {
+      "name": "Blameless Incident Postmortem & Runbook Builder",
+      "slug": "incident-postmortem-writer",
+      "source_type": "role-native",
+      "highlights": "Parses raw war-room logs into UTC timelines, exact TTD/TTM/TTR metrics, systemic root-cause trees, and customer-safe RCA memos.",
+      "primary_role": "devops-sre",
+      "roles": [
+        "devops-sre",
+        "cto",
+        "backend-engineer",
+        "customer-success"
+      ],
+      "summary": "Compile incident timelines, alert logs, and Slack war-room threads into a blameless postmortem, root-cause tree, and updated SRE runbook.",
+      "use_cases": [
+        "Writing a thorough internal SEV-1/SEV-2 postmortem within 24 hours of recovery from raw war-room logs",
+        "Generating a transparent, jargon-free customer RCA memo for Enterprise Customer Success to share",
+        "Extracting durable preventative engineering tickets and alert-tuning updates with clear owners"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "codebase"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "sre",
+        "incident-response",
+        "postmortem",
+        "runbook",
+        "reliability"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 479,
+      "word_count": 272,
+      "file_path": "skills/incident-postmortem-writer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/incident-postmortem-writer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/incident-postmortem-writer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/incident-postmortem-writer"
+    },
+    {
+      "name": "Karpathy LLM Coding Guidelines",
+      "slug": "karpathy-coding-guidelines",
+      "source_type": "curated-upstream",
+      "upstream_repo": "forrestchang/andrej-karpathy-skills",
+      "upstream_url": "https://github.com/forrestchang/andrej-karpathy-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/forrestchang/andrej-karpathy-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add forrestchang/andrej-karpathy-skills",
+      "highlights": "Codifies Andrej Karpathy's 4 anti-hallucination engineering rules: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution.",
+      "primary_role": "frontend-engineer",
+      "roles": [
+        "frontend-engineer",
+        "backend-engineer",
+        "cto",
+        "qa-engineer"
+      ],
+      "summary": "Eliminate silent assumptions, drive-by refactors, and over-engineering by enforcing Andrej Karpathy's four LLM coding principles.",
+      "use_cases": [
+        "Keeping coding agents laser-focused on surgical diffs inside legacy or high-churn production repositories",
+        "Forcing agents to surface conflicting assumptions and trade-offs explicitly before writing code",
+        "Converting vague tickets into explicit, machine-verifiable success criteria before implementation starts"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "git-diff",
+        "markdown"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Forrest Chang",
+        "github": "forrestchang",
+        "source_url": "https://github.com/forrestchang/andrej-karpathy-skills"
+      },
+      "tags": [
+        "karpathy",
+        "surgical-diffs",
+        "guardrails",
+        "code-quality",
+        "verification"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 482,
+      "word_count": 252,
+      "file_path": "skills/karpathy-coding-guidelines/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/karpathy-coding-guidelines/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/karpathy-coding-guidelines/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/karpathy-coding-guidelines"
+    },
+    {
+      "name": "General Ledger & Bank Reconciliation Auditor",
+      "slug": "ledger-reconciliation-auditor",
+      "source_type": "role-native",
+      "highlights": "Runs a 4-tier cent-level tie-out matching Stripe/Mercury/Brex payouts, processing fees, duplicates, and timing variances against GL exports.",
+      "primary_role": "accountant",
+      "roles": [
+        "accountant",
+        "cfo-fpa",
+        "business-ops"
+      ],
+      "summary": "Cross-check bank statement exports against general ledger CSVs to isolate timing differences, duplicate entries, and uncoded transactions.",
+      "use_cases": [
+        "Reconciling monthly Stripe, Mercury, or Brex CSV exports against QuickBooks/NetSuite ledger lines",
+        "Detecting duplicate vendor bills, missing invoice attachments, and misclassified SaaS spend",
+        "Generating an audit-ready reconciliation workpaper with exact cent-level tie-outs"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "pdf"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "accounting",
+        "reconciliation",
+        "general-ledger",
+        "audit",
+        "bookkeeping"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 473,
+      "word_count": 260,
+      "file_path": "skills/ledger-reconciliation-auditor/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ledger-reconciliation-auditor/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ledger-reconciliation-auditor/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/ledger-reconciliation-auditor"
+    },
+    {
+      "name": "MarketingSkills (SaaS CRO & Growth)",
+      "slug": "marketingskills-cro",
+      "source_type": "curated-upstream",
+      "upstream_repo": "coreyhaines31/marketingskills",
+      "upstream_url": "https://github.com/coreyhaines31/marketingskills",
+      "stars_badge_url": "https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add coreyhaines31/marketingskills",
+      "highlights": "Corey Haines's production SaaS growth playbook covering landing-page CRO, pricing psychology, programmatic SEO, onboarding activation, and lifecycle copy.",
+      "primary_role": "marketing-executive",
+      "roles": [
+        "marketing-executive",
+        "product-marketer",
+        "seo-content-marketer",
+        "performance-marketer",
+        "product-manager",
+        "sales-ae"
+      ],
+      "summary": "Audit landing-page conversion, pricing tiers, programmatic SEO architecture, and signup funnels using proven SaaS CRO frameworks.",
+      "use_cases": [
+        "Running a conversion rate optimization (CRO) teardown on a SaaS homepage, pricing page, or signup flow",
+        "Designing a programmatic SEO template matrix (comparison pages, integration hubs, role directories) without thin-content penalties",
+        "Auditing trial-to-paid onboarding email sequences and pricing-tier anchoring to lift self-serve expansion"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "url",
+        "markdown",
+        "csv"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Corey Haines",
+        "github": "coreyhaines31",
+        "x": "coreyhainesco",
+        "source_url": "https://github.com/coreyhaines31/marketingskills"
+      },
+      "tags": [
+        "cro",
+        "saas-marketing",
+        "pricing",
+        "programmatic-seo",
+        "copywriting"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 499,
+      "word_count": 276,
+      "file_path": "skills/marketingskills-cro/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/marketingskills-cro/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/marketingskills-cro/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/marketingskills-cro"
+    },
+    {
+      "name": "Month-End Close Variance & Journal Prep",
+      "slug": "month-end-close-checklist",
+      "source_type": "role-native",
+      "highlights": "Runs P&L and balance-sheet flux analysis to catch missing SaaS/payroll accruals and prepaid amortization errors before Day 5 close.",
+      "primary_role": "accountant",
+      "roles": [
+        "accountant",
+        "cfo-fpa"
+      ],
+      "summary": "Review trial balance exports to spot month-over-month P&L anomalies, missing accruals, prepaid amortizations, and close blockers.",
+      "use_cases": [
+        "Running a flux analysis comparing current month P&L accounts against prior month and budget",
+        "Checking recurring SaaS, payroll, and contractor accruals to ensure expenses land in the right period",
+        "Preparing a clean close sign-off binder for the controller or fractional CFO"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "month-end-close",
+        "flux-analysis",
+        "accruals",
+        "trial-balance",
+        "accounting"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 467,
+      "word_count": 272,
+      "file_path": "skills/month-end-close-checklist/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/month-end-close-checklist/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/month-end-close-checklist/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/month-end-close-checklist"
+    },
+    {
+      "name": "Obsidian Vault & Knowledge Ops",
+      "slug": "obsidian-vault-ops",
+      "source_type": "official-vendor",
+      "upstream_repo": "kepano/obsidian-skills",
+      "upstream_url": "https://github.com/kepano/obsidian-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/kepano/obsidian-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add kepano/obsidian-skills",
+      "highlights": "Obsidian CEO Stephan Ango's official skills for operating company wikis with Wikilinks, Obsidian Bases (.base), JSON Canvas, and Obsidian CLI.",
+      "primary_role": "business-ops",
+      "roles": [
+        "business-ops",
+        "executive-assistant",
+        "coo",
+        "product-manager",
+        "hr-recruiter"
+      ],
+      "summary": "Maintain company knowledge bases, SOPs, and meeting graphs using Obsidian Markdown, .base databases, JSON Canvas, and CLI workflows.",
+      "use_cases": [
+        "Compiling cross-team SOPs, meeting notes, and decision logs into linked Obsidian Markdown notes with clean YAML properties",
+        "Building relational Obsidian Bases (.base) views to track company OKRs, vendor renewals, or onboarding checklists without SaaS lock-in",
+        "Generating JSON Canvas (.canvas) architecture or process maps directly from markdown playbooks"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "json",
+        "csv"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Stephan Ango",
+        "github": "kepano",
+        "x": "kepano",
+        "source_url": "https://github.com/kepano/obsidian-skills"
+      },
+      "tags": [
+        "obsidian",
+        "knowledge-base",
+        "sop",
+        "json-canvas",
+        "obsidian-bases"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 500,
+      "word_count": 284,
+      "file_path": "skills/obsidian-vault-ops/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/obsidian-vault-ops/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/obsidian-vault-ops/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/obsidian-vault-ops"
+    },
+    {
+      "name": "Outbound Sequence Personalizer",
+      "slug": "outbound-sequence-personalizer",
+      "source_type": "role-native",
+      "highlights": "Builds 4-touch hyper-relevant outbound sequences using verified company triggers—zero generic fluff, AI clichés, or spammy filler.",
+      "primary_role": "sdr-bdr",
+      "roles": [
+        "sdr-bdr",
+        "sales-ae",
+        "marketing-executive"
+      ],
+      "summary": "Generate multi-channel outbound email, LinkedIn, and call-opener sequences anchored to real account triggers and persona pain.",
+      "use_cases": [
+        "Crafting a 4-touch email + LinkedIn + cold-call opener sequence for 10 Tier-1 target accounts",
+        "Rewriting a low-reply (<1%) SDR cadence into trigger-led, under-90-word executive emails",
+        "Building a warm re-engagement sequence for closed-lost opportunities 6 months after an original evaluation"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "markdown",
+        "json"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "outbound",
+        "cold-email",
+        "sdr",
+        "sales-sequences",
+        "prospecting"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 469,
+      "word_count": 266,
+      "file_path": "skills/outbound-sequence-personalizer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/outbound-sequence-personalizer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/outbound-sequence-personalizer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/outbound-sequence-personalizer"
+    },
+    {
+      "name": "Paid Media & AI-Search Audit",
+      "slug": "paid-media-mcp-audit",
+      "source_type": "curated-upstream",
+      "upstream_repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "upstream_url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/Ryze-AI-Adgent/marketing-engineering-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add Ryze-AI-Adgent/marketing-engineering-skills",
+      "highlights": "Audits Google Ads, Meta Ads, and AI-search visibility with wasted-spend diagnostics, creative fatigue detection, and MCP ad-platform workflows.",
+      "primary_role": "performance-marketer",
+      "roles": [
+        "performance-marketer",
+        "marketing-executive",
+        "seo-content-marketer",
+        "data-analyst",
+        "cfo-fpa"
+      ],
+      "summary": "Diagnose Google & Meta wasted ad spend, creative fatigue, ROAS/CAC drift, and AI-search citation gaps from ad exports or MCP connectors.",
+      "use_cases": [
+        "Running a weekly Google Ads & Meta Ads wasted-spend audit to isolate non-converting search terms and fatigued creatives",
+        "Connecting campaign spend CSVs or ad MCP feeds to pipeline/LTV data to compute true blended CAC and payback period",
+        "Auditing brand citation visibility across ChatGPT, Perplexity, and Google AI Overviews alongside organic SEO gaps"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "api",
+        "markdown"
+      ],
+      "risk_level": "external-api",
+      "creator": {
+        "name": "Ryze AI",
+        "github": "Ryze-AI-Adgent",
+        "source_url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
+      },
+      "tags": [
+        "paid-media",
+        "google-ads",
+        "meta-ads",
+        "roas",
+        "ai-search"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 504,
+      "word_count": 292,
+      "file_path": "skills/paid-media-mcp-audit/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/paid-media-mcp-audit/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/paid-media-mcp-audit/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/paid-media-mcp-audit"
+    },
+    {
+      "name": "Playwright Flake-Free E2E Automation",
+      "slug": "playwright-e2e-automation",
+      "source_type": "curated-upstream",
+      "upstream_repo": "testdino-hq/playwright-skill",
+      "upstream_url": "https://github.com/testdino-hq/playwright-skill",
+      "stars_badge_url": "https://img.shields.io/github/stars/testdino-hq/playwright-skill?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add testdino-hq/playwright-skill",
+      "highlights": "Teaches agents production Playwright engineering—user-facing role locators, web-first auto-waiting, trace-report debugging, and CI sharding.",
+      "primary_role": "qa-engineer",
+      "roles": [
+        "qa-engineer",
+        "frontend-engineer",
+        "backend-engineer",
+        "devops-sre"
+      ],
+      "summary": "Write resilient, flake-free Playwright E2E and visual regression suites using role locators, web-first assertions, and trace debugging.",
+      "use_cases": [
+        "Converting a critical checkout, auth, or onboarding user flow into deterministic Playwright E2E specs",
+        "Debugging and fixing flaky CI Playwright tests caused by brittle CSS selectors or hardcoded waitForTimeout sleeps",
+        "Setting up authenticated storageState reuse, API network mocking, and parallel CI sharding in playwright.config.ts"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "url",
+        "logs"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "TestDino",
+        "github": "testdino-hq",
+        "source_url": "https://github.com/testdino-hq/playwright-skill"
+      },
+      "tags": [
+        "playwright",
+        "e2e-testing",
+        "qa-automation",
+        "flake-prevention",
+        "browser-testing"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 484,
+      "word_count": 264,
+      "file_path": "skills/playwright-e2e-automation/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/playwright-e2e-automation/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/playwright-e2e-automation/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/playwright-e2e-automation"
+    },
+    {
+      "name": "Ponytail (Lazy Senior Dev)",
+      "slug": "ponytail",
+      "source_type": "curated-upstream",
+      "upstream_repo": "DietrichGebert/ponytail",
+      "upstream_url": "https://github.com/DietrichGebert/ponytail",
+      "stars_badge_url": "https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add DietrichGebert/ponytail --skill ponytail",
+      "highlights": "Enforces a 4-step YAGNI ladder (Delete -> Reuse -> Simplify -> Add) to stop AI agents from bloating codebases with premature abstractions.",
+      "primary_role": "backend-engineer",
+      "roles": [
+        "backend-engineer",
+        "frontend-engineer",
+        "cto",
+        "qa-engineer"
+      ],
+      "summary": "Apply the Ponytail YAGNI decision ladder to cut over-engineered abstractions, dead layers, and speculative code before shipping.",
+      "use_cases": [
+        "Reviewing an AI-generated feature PR before merge to strip unnecessary factories, wrappers, and speculative helpers",
+        "Running a codebase complexity audit to quantify dead code and abstraction debt across services",
+        "Constraining an agent to the smallest reversible diff when implementing a production bugfix or new endpoint"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "git-diff",
+        "markdown"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Dietrich Gebert",
+        "github": "DietrichGebert",
+        "source_url": "https://github.com/DietrichGebert/ponytail"
+      },
+      "tags": [
+        "yagni",
+        "code-review",
+        "refactoring",
+        "simplicity",
+        "complexity"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 486,
+      "word_count": 276,
+      "file_path": "skills/ponytail/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ponytail/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ponytail/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/ponytail"
+    },
+    {
+      "name": "SaaS Pricing & Packaging Simulator",
+      "slug": "pricing-packaging-simulator",
+      "source_type": "role-native",
+      "highlights": "Simulates ARPU lift, expansion revenue, and downgrade risk across Good-Better-Best tiers before rolling out pricing changes.",
+      "primary_role": "product-manager",
+      "roles": [
+        "product-manager",
+        "product-marketer",
+        "cfo-fpa",
+        "ceo",
+        "revops-sales-ops"
+      ],
+      "summary": "Model SaaS pricing tiers, seat vs. usage hybrid packaging, margin sensitivity, and customer migration impact from cohort data.",
+      "use_cases": [
+        "Modeling a move from flat per-seat pricing to a base platform fee plus usage-based AI credit tiers",
+        "Stress-testing a 15% price increase across existing customer cohorts for net revenue retention and churn risk",
+        "Designing a Good-Better-Best packaging fence matrix with clear upgrade triggers and gross-margin guardrails"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "pricing",
+        "packaging",
+        "saas-monetization",
+        "arpu",
+        "financial-modeling"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 475,
+      "word_count": 276,
+      "file_path": "skills/pricing-packaging-simulator/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/pricing-packaging-simulator/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/pricing-packaging-simulator/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/pricing-packaging-simulator"
+    },
+    {
+      "name": "GDPR & SOC 2 Compliance Gap Auditor",
+      "slug": "privacy-compliance-gap-audit",
+      "source_type": "role-native",
+      "highlights": "Audits actual repo code, infra configs, and privacy policies side-by-side against SOC 2 Trust Services Criteria and GDPR deletion rules.",
+      "primary_role": "legal-counsel",
+      "roles": [
+        "legal-counsel",
+        "cto",
+        "devops-sre",
+        "product-manager"
+      ],
+      "summary": "Map repository architecture, subprocessor lists, and policy docs against SOC 2 Trust Services Criteria and GDPR obligations.",
+      "use_cases": [
+        "Running a pre-audit SOC 2 Type I/II readiness check across infrastructure configs and written policies",
+        "Verifying GDPR data-subject deletion workflows, retention schedules, and PII logging hygiene in code",
+        "Answering enterprise security questionnaires accurately using verified repository evidence"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "markdown",
+        "pdf"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "soc2",
+        "gdpr",
+        "compliance",
+        "privacy",
+        "security-audit"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 476,
+      "word_count": 272,
+      "file_path": "skills/privacy-compliance-gap-audit/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/privacy-compliance-gap-audit/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/privacy-compliance-gap-audit/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/privacy-compliance-gap-audit"
+    },
+    {
+      "name": "QBR Value Deck & Churn Risk Diagnoser",
+      "slug": "qbr-renewal-risk-brief",
+      "source_type": "role-native",
+      "highlights": "Detects silent 90-day churn triggers (seat contraction, champion exit, ticket spikes) and turns usage CSVs into ROI-backed QBR briefs.",
+      "primary_role": "customer-success",
+      "roles": [
+        "customer-success",
+        "sales-ae",
+        "accountant",
+        "business-ops"
+      ],
+      "summary": "Synthesize account usage CSVs, support tickets, and contract terms into a renewal risk score, save play, and executive QBR value brief.",
+      "use_cases": [
+        "Preparing an executive Quarterly Business Review deck showing realized ROI and adoption benchmarks",
+        "Diagnosing quiet churn signals (seat drop, champion departure, unresolved P1 tickets) 90 days before renewal",
+        "Identifying high-usage expansion accounts ready for multi-year or seat-tier upsell conversations"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "customer-success",
+        "qbr",
+        "churn-prevention",
+        "renewals",
+        "expansion"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 479,
+      "word_count": 275,
+      "file_path": "skills/qbr-renewal-risk-brief/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/qbr-renewal-risk-brief/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/qbr-renewal-risk-brief/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/qbr-renewal-risk-brief"
+    },
+    {
+      "name": "Remotion Programmatic Social Video",
+      "slug": "remotion-social-video",
+      "source_type": "official-vendor",
+      "upstream_repo": "remotion-dev/skills",
+      "upstream_url": "https://github.com/remotion-dev/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/remotion-dev/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add remotion-dev/skills",
+      "highlights": "Remotion's official React video skill—generates frame-accurate 9:16 Reels/Shorts, 16:9 launch teasers, animated captions, and product UI demos in code.",
+      "primary_role": "social-media-creator",
+      "roles": [
+        "social-media-creator",
+        "marketing-executive",
+        "product-marketer",
+        "frontend-engineer",
+        "product-designer"
+      ],
+      "summary": "Build 9:16 Reels, Shorts, TikToks, and 16:9 SaaS launch videos in React with deterministic Remotion spring physics and captions.",
+      "use_cases": [
+        "Turning a product changelog or feature demo into a 45-second 16:9 launch teaser and matching 9:16 vertical Reel/Short",
+        "Generating data-driven weekly social stats videos or customer milestone cards programmatically from JSON",
+        "Adding word-synced animated captions, crisp kinetic typography, and smooth UI zoom-ins without manual video editing"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "json",
+        "markdown"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Remotion",
+        "github": "remotion-dev",
+        "x": "remotion",
+        "source_url": "https://github.com/remotion-dev/skills"
+      },
+      "tags": [
+        "remotion",
+        "video-marketing",
+        "social-media",
+        "reels",
+        "motion-graphics"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 497,
+      "word_count": 282,
+      "file_path": "skills/remotion-social-video/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/remotion-social-video/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/remotion-social-video/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/remotion-social-video"
+    },
+    {
+      "name": "Sales Call Analyzer (MEDDPICC & Coaching)",
+      "slug": "sales-call-analyzer",
+      "source_type": "role-native",
+      "highlights": "Turns raw Gong, Zoom, or Meet transcripts into structured MEDDPICC scorecards, verbatim buyer objections, coaching notes, and follow-up emails.",
+      "primary_role": "sales-ae",
+      "roles": [
+        "sales-ae",
+        "sdr-bdr",
+        "revops-sales-ops",
+        "customer-success",
+        "product-marketer"
+      ],
+      "summary": "Score sales discovery and demo transcripts on MEDDPICC, talk ratio, objections, and buying signals with CRM-ready next steps.",
+      "use_cases": [
+        "Scoring a 45-minute enterprise discovery call transcript against MEDDPICC gaps before a forecast review",
+        "Extracting verbatim buyer objections, competitor mentions, and product friction across 10 recent calls",
+        "Generating a crisp CRM call recap and tailored buyer follow-up email with Mutual Action Plan dates"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "transcript",
+        "markdown",
+        "txt",
+        "json"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "sales-calls",
+        "meddpicc",
+        "call-coaching",
+        "objections",
+        "transcripts"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 484,
+      "word_count": 277,
+      "file_path": "skills/sales-call-analyzer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sales-call-analyzer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sales-call-analyzer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/sales-call-analyzer"
+    },
+    {
+      "name": "Enterprise Sales Pitch Deck Builder",
+      "slug": "sales-pitch-deck-builder",
+      "source_type": "role-native",
+      "highlights": "Builds prospect-tailored sales pitch decks from discovery notes—mapping their exact pain, cost of inaction, solution architecture, ROI math, and timeline.",
+      "primary_role": "sales-ae",
+      "roles": [
+        "sales-ae",
+        "product-marketer",
+        "sdr-bdr",
+        "customer-success",
+        "ceo"
+      ],
+      "summary": "Generate account-specific enterprise sales pitch decks and ROI business cases from discovery transcripts, prospect intel, and case studies.",
+      "use_cases": [
+        "Building a tailored 10-slide executive proposal deck for a VP/CFO champion after a discovery call",
+        "Converting raw discovery notes and pricing tiers into a clean ROI business-case slide deck ready to export to .pptx or Slidev",
+        "Customizing a master sales narrative for a specific vertical (FinTech, Healthcare, DevTools) with relevant proof and security slides"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "pptx",
+        "pdf"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "sales-deck",
+        "pitch-deck",
+        "enterprise-sales",
+        "roi-case",
+        "sales-enablement"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 499,
+      "word_count": 289,
+      "file_path": "skills/sales-pitch-deck-builder/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sales-pitch-deck-builder/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sales-pitch-deck-builder/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/sales-pitch-deck-builder"
+    },
+    {
+      "name": "Social Media Content Creator Engine",
+      "slug": "social-media-content-engine",
+      "source_type": "role-native",
+      "highlights": "Turns launches, customer wins, or founder memos into platform-native X threads, LinkedIn carousels, and Reels/Shorts scripts with hook scoring.",
+      "primary_role": "social-media-creator",
+      "roles": [
+        "social-media-creator",
+        "marketing-executive",
+        "seo-content-marketer",
+        "ceo",
+        "product-marketer"
+      ],
+      "summary": "Turn product updates, transcripts, or memos into platform-native X threads, LinkedIn posts, and 60s Reels/Shorts scripts with hook scores.",
+      "use_cases": [
+        "Turning a single product launch changelog or blog post into a 7-day multi-platform campaign across X, LinkedIn, and Shorts",
+        "Converting a 40-minute founder podcast or webinar transcript into 5 high-retention short-form video scripts and carousel outlines",
+        "Building a founder-led LinkedIn & X content calendar grounded in real shipping proof rather than generic motivational fluff"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "url",
+        "csv",
+        "pdf"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "social-media",
+        "content-creator",
+        "linkedin",
+        "twitter-x",
+        "short-form-video"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 507,
+      "word_count": 293,
+      "file_path": "skills/social-media-content-engine/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/social-media-content-engine/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/social-media-content-engine/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/social-media-content-engine"
+    },
+    {
+      "name": "Social Viral Hook & Analytics Auditor",
+      "slug": "social-viral-hook-analyzer",
+      "source_type": "role-native",
+      "highlights": "Audits X, LinkedIn, and Reels/Shorts analytics CSVs to isolate winning hook archetypes, 3-second hold-rate drop-offs, and dead content formats.",
+      "primary_role": "social-media-creator",
+      "roles": [
+        "social-media-creator",
+        "marketing-executive",
+        "performance-marketer"
+      ],
+      "summary": "Audit social post analytics exports to reverse-engineer high-retention hooks, save/share multipliers, and dead formats to cut.",
+      "use_cases": [
+        "Analyzing 90 days of LinkedIn, X, or Instagram Reels CSV exports to pinpoint which topics and hooks drive actual profile visits",
+        "Diagnosing why short-form videos lose viewers in the first 3 seconds vs. mid-video drop-off",
+        "Building a data-backed next-month content mix (Double Down / Iterate / Kill) with exact hook templates"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "social-analytics",
+        "viral-hooks",
+        "retention",
+        "content-strategy",
+        "creator-ops"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 491,
+      "word_count": 289,
+      "file_path": "skills/social-viral-hook-analyzer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/social-viral-hook-analyzer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/social-viral-hook-analyzer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/social-viral-hook-analyzer"
+    },
+    {
+      "name": "SQL Metric Logic & Funnel Query Auditor",
+      "slug": "sql-metric-definition-auditor",
+      "source_type": "role-native",
+      "highlights": "Catches many-to-many join fan-outs, UTC timezone drift, survivorship bias, and denominator leaks across dbt and BI SQL models.",
+      "primary_role": "data-analyst",
+      "roles": [
+        "data-analyst",
+        "cfo-fpa",
+        "performance-marketer",
+        "business-ops"
+      ],
+      "summary": "Audit warehouse SQL and dbt models to catch join fan-outs, timezone mismatches, survivorship bias, and inconsistent KPI definitions.",
+      "use_cases": [
+        "Debugging why Looker/Metabase revenue totals diverge from Stripe or Finance's P&L",
+        "Reviewing dbt model PRs for accidental many-to-many join duplication and broken null handling",
+        "Standardizing conversion funnel and retention cohort SQL across Product and Marketing dashboards"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "csv",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "sql",
+        "dbt",
+        "analytics",
+        "data-quality",
+        "metrics"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 466,
+      "word_count": 266,
+      "file_path": "skills/sql-metric-definition-auditor/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sql-metric-definition-auditor/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sql-metric-definition-auditor/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/sql-metric-definition-auditor"
+    },
+    {
+      "name": "Role Scorecard & Structured Interview Rubric Builder",
+      "slug": "structured-interview-rubric",
+      "source_type": "role-native",
+      "highlights": "Converts vague job descriptions into non-overlapping interview loops with concrete 1–4 behavioral and work-sample grading anchors.",
+      "primary_role": "hr-recruiter",
+      "roles": [
+        "hr-recruiter",
+        "cto",
+        "coo",
+        "product-manager"
+      ],
+      "summary": "Build a competency-based hiring scorecard, interview loop plan, and anchored 1–4 grading rubric from a job description and team context.",
+      "use_cases": [
+        "Designing a calibrated, bias-reduced interview loop for a senior engineering, PM, or finance hire",
+        "Aligning interviewers on non-overlapping focus areas so candidates are not asked the same questions four times",
+        "Creating behavioral and work-sample grading rubrics with concrete Strong Hire vs. No Hire signals"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "pdf"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "recruiting",
+        "hiring",
+        "interview-rubric",
+        "hr",
+        "scorecard"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 481,
+      "word_count": 276,
+      "file_path": "skills/structured-interview-rubric/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/structured-interview-rubric/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/structured-interview-rubric/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/structured-interview-rubric"
+    },
+    {
+      "name": "Supabase Postgres & RLS Skills",
+      "slug": "supabase-postgres-skills",
+      "source_type": "official-vendor",
+      "upstream_repo": "supabase/agent-skills",
+      "upstream_url": "https://github.com/supabase/agent-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/supabase/agent-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add supabase/agent-skills",
+      "highlights": "Official Supabase agent skills for Postgres schema modeling, Row-Level Security (RLS) policies, safe migrations, and SSR auth.",
+      "primary_role": "backend-engineer",
+      "roles": [
+        "backend-engineer",
+        "data-analyst",
+        "devops-sre",
+        "frontend-engineer"
+      ],
+      "summary": "Design production Postgres schemas, ironclad Row-Level Security policies, safe SQL migrations, and SSR auth.",
+      "use_cases": [
+        "Audit Postgres tables for missing Row-Level Security (RLS) policies, unsafe service-role exposure, and missing indexes",
+        "Author zero-downtime SQL migrations and verify query plans before deploying schema changes",
+        "Implement clean `@supabase/ssr` authentication and Edge Function patterns across web apps"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "SQL migrations",
+        "Postgres schema",
+        "RLS policies & app auth code"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Supabase",
+        "github": "supabase",
+        "x": "supabase",
+        "source_url": "https://github.com/supabase/agent-skills"
+      },
+      "tags": [
+        "supabase",
+        "postgres",
+        "rls-security",
+        "sql-migrations",
+        "official"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 481,
+      "word_count": 268,
+      "file_path": "skills/supabase-postgres-skills/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/supabase-postgres-skills/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/supabase-postgres-skills/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/supabase-postgres-skills"
+    },
+    {
+      "name": "Superpowers (Spec-Driven TDD)",
+      "slug": "superpowers",
+      "source_type": "curated-upstream",
+      "upstream_repo": "obra/superpowers",
+      "upstream_url": "https://github.com/obra/superpowers",
+      "stars_badge_url": "https://img.shields.io/github/stars/obra/superpowers?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add obra/superpowers",
+      "highlights": "Battle-tested agent software workflow enforcing brainstorm -> spec -> failing-test-first TDD -> isolated subagent code review.",
+      "primary_role": "backend-engineer",
+      "roles": [
+        "backend-engineer",
+        "frontend-engineer",
+        "cto",
+        "qa-engineer",
+        "product-manager"
+      ],
+      "summary": "Enforce disciplined brainstorm -> spec -> strict Red-Green-Refactor TDD -> independent review loops across complex engineering tasks.",
+      "use_cases": [
+        "Turning an ambiguous multi-file feature request into an approved technical spec and micro-task checklist before coding",
+        "Enforcing strict failing-test-first TDD so agents cannot write untested production code or fake green tests",
+        "Running an isolated spec-compliance and code-quality review pass before opening a pull request"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "markdown",
+        "git-diff"
+      ],
+      "risk_level": "shell-exec",
+      "creator": {
+        "name": "Jesse Vincent",
+        "github": "obra",
+        "source_url": "https://github.com/obra/superpowers"
+      },
+      "tags": [
+        "tdd",
+        "spec-driven",
+        "workflow",
+        "code-review",
+        "subagents"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 484,
+      "word_count": 269,
+      "file_path": "skills/superpowers/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/superpowers/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/superpowers/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/superpowers"
+    },
+    {
+      "name": "Trail of Bits Security Audit",
+      "slug": "trailofbits-security-audit",
+      "source_type": "official-vendor",
+      "upstream_repo": "trailofbits/skills",
+      "upstream_url": "https://github.com/trailofbits/skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/trailofbits/skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add trailofbits/skills",
+      "highlights": "Trail of Bits's official security engineering toolkit—maps untrusted entry points, hunts insecure defaults, and runs differential security PR reviews.",
+      "primary_role": "devops-sre",
+      "roles": [
+        "devops-sre",
+        "cto",
+        "backend-engineer",
+        "qa-engineer",
+        "legal-counsel"
+      ],
+      "summary": "Run security-researcher entry-point mapping, insecure-defaults hunting, and differential PR security reviews before code deploys.",
+      "use_cases": [
+        "Mapping all public API routes, webhooks, and auth boundaries into an attack-surface inventory before a penetration test",
+        "Running a differential security review on a high-risk PR touching authentication, billing, RBAC, or SQL queries",
+        "Detecting fail-open defaults, hardcoded secrets, SSRF vectors, and broken tenant isolation across backend services"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "git-diff",
+        "yaml",
+        "json"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Trail of Bits",
+        "github": "trailofbits",
+        "x": "trailofbits",
+        "source_url": "https://github.com/trailofbits/skills"
+      },
+      "tags": [
+        "security-audit",
+        "appsec",
+        "threat-modeling",
+        "code-review",
+        "trailofbits"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 500,
+      "word_count": 281,
+      "file_path": "skills/trailofbits-security-audit/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/trailofbits-security-audit/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/trailofbits-security-audit/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/trailofbits-security-audit"
+    },
+    {
+      "name": "UI/UX Pro Max Design System",
+      "slug": "ui-ux-pro-max",
+      "source_type": "curated-upstream",
+      "upstream_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "upstream_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars_badge_url": "https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill",
+      "highlights": "158k+ star UI/UX design intelligence system with curated typography pairings, color systems, layout grids, and accessibility audits.",
+      "primary_role": "product-designer",
+      "roles": [
+        "product-designer",
+        "frontend-engineer",
+        "product-manager",
+        "marketing-executive"
+      ],
+      "summary": "Architect distinctive, WCAG-accessible interfaces with vetted typography pairings, color tokens, and layout hierarchy.",
+      "use_cases": [
+        "Design a high-conversion SaaS landing page or dashboard without generic template aesthetics",
+        "Audit existing product flows for contrast ratios, responsive breakpoints, and visual hierarchy",
+        "Translate product PRDs into cohesive component specs and design tokens for frontend handoff"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "product brief or PRD",
+        "brand guidelines",
+        "UI component source files"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Next Level Builder",
+        "github": "nextlevelbuilder",
+        "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      "tags": [
+        "ui-ux",
+        "design-system",
+        "accessibility",
+        "frontend",
+        "product-design"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 483,
+      "word_count": 269,
+      "file_path": "skills/ui-ux-pro-max/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ui-ux-pro-max/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ui-ux-pro-max/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/ui-ux-pro-max"
+    },
+    {
+      "name": "User Interview & Usability Insight Synthesizer",
+      "slug": "user-interview-synthesizer",
+      "source_type": "role-native",
+      "highlights": "Separates observed user friction from polite hypothetical feature wishes across discovery transcripts with verbatim quote provenance.",
+      "primary_role": "product-designer",
+      "roles": [
+        "product-designer",
+        "product-manager",
+        "customer-success",
+        "marketing-executive"
+      ],
+      "summary": "Synthesize user interview transcripts and usability notes into themed friction clusters, verbatim quotes, and prioritized UX fixes.",
+      "use_cases": [
+        "Analyzing 8–15 customer discovery transcripts to isolate recurring workflow pain points",
+        "Turning moderated usability test notes into severity-ranked UX fixes before engineering build",
+        "Extracting exact customer vocabulary for landing page headlines and sales objection handling"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "markdown",
+        "csv",
+        "pdf"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "ux-research",
+        "user-interviews",
+        "usability",
+        "product-discovery",
+        "synthesis"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 470,
+      "word_count": 261,
+      "file_path": "skills/user-interview-synthesizer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/user-interview-synthesizer/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/user-interview-synthesizer/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/user-interview-synthesizer"
+    },
+    {
+      "name": "SaaS Vendor Evaluation & Renewal Negotiation Brief",
+      "slug": "vendor-procurement-evaluator",
+      "source_type": "role-native",
+      "highlights": "Models 3-year SaaS TCO, exposes auto-renewal uplift and overage traps, and builds a CFO-ready negotiation brief with walk-away levers.",
+      "primary_role": "business-ops",
+      "roles": [
+        "business-ops",
+        "legal-counsel",
+        "cfo-fpa",
+        "hr-recruiter"
+      ],
+      "summary": "Compare SaaS vendor quotes, 3-year TCO, security posture, and renewal lock-in clauses to build a negotiation brief and matrix.",
+      "use_cases": [
+        "Evaluating 3 competing CRM, HRIS, or observability vendors across 3-year TCO, migration risk, and security",
+        "Auditing an upcoming SaaS renewal quote with an aggressive 12% uplift and hidden overage traps",
+        "Building a CFO-ready procurement approval memo with concrete negotiation asks and walk-away alternatives"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "csv",
+        "xlsx",
+        "pdf",
+        "markdown"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Haardik",
+        "github": "haardikmiglani",
+        "source_url": "https://github.com/haardikmiglani"
+      },
+      "tags": [
+        "procurement",
+        "saas-spend",
+        "vendor-management",
+        "negotiation",
+        "bizops"
+      ],
+      "updated_at": "2026-12-10",
+      "token_count": 484,
+      "word_count": 280,
+      "file_path": "skills/vendor-procurement-evaluator/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/vendor-procurement-evaluator/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/vendor-procurement-evaluator/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/vendor-procurement-evaluator"
+    },
+    {
+      "name": "Vercel React & Next.js Best Practices",
+      "slug": "vercel-react-best-practices",
+      "source_type": "official-vendor",
+      "upstream_repo": "vercel-labs/agent-skills",
+      "upstream_url": "https://github.com/vercel-labs/agent-skills",
+      "stars_badge_url": "https://img.shields.io/github/stars/vercel-labs/agent-skills?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "npx skills add vercel-labs/agent-skills",
+      "highlights": "Vercel Engineering's official performance & architecture skill—eliminates async waterfalls, cuts bundle bloat, and tunes Core Web Vitals.",
+      "primary_role": "frontend-engineer",
+      "roles": [
+        "frontend-engineer",
+        "cto",
+        "product-designer",
+        "qa-engineer"
+      ],
+      "summary": "Audit React and Next.js apps for async request waterfalls, client bundle bloat, unnecessary re-renders, and Core Web Vitals regressions.",
+      "use_cases": [
+        "Eliminating sequential fetch waterfalls and bloated client-side barrel imports slowing down SaaS dashboards",
+        "Auditing React 19 / Next.js Server vs. Client component boundaries to shrink hydrated JavaScript payloads",
+        "Diagnosing LCP, INP, and CLS regressions before a high-traffic marketing launch or enterprise rollout"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "codebase",
+        "git-diff",
+        "markdown"
+      ],
+      "risk_level": "file-write",
+      "creator": {
+        "name": "Vercel Labs",
+        "github": "vercel-labs",
+        "x": "vercel",
+        "source_url": "https://github.com/vercel-labs/agent-skills"
+      },
+      "tags": [
+        "react",
+        "nextjs",
+        "web-performance",
+        "core-web-vitals",
+        "vercel-official"
+      ],
+      "updated_at": "2026-12-12",
+      "token_count": 482,
+      "word_count": 265,
+      "file_path": "skills/vercel-react-best-practices/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/vercel-react-best-practices/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/vercel-react-best-practices/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/vercel-react-best-practices"
+    },
+    {
+      "name": "Multi-Harness Agent Orchestrator",
+      "slug": "wshobson-multi-agent-plugins",
+      "source_type": "curated-upstream",
+      "upstream_repo": "wshobson/agents",
+      "upstream_url": "https://github.com/wshobson/agents",
+      "stars_badge_url": "https://img.shields.io/github/stars/wshobson/agents?style=flat-square&color=18181b&labelColor=f4f4f5&label=",
+      "install_cmd": "/plugin marketplace add wshobson/agents",
+      "highlights": "43.5k+ star composable multi-harness plugin architecture for lean sub-agent delegation across Claude Code, Cursor, and Codex.",
+      "primary_role": "cto",
+      "roles": [
+        "cto",
+        "backend-engineer",
+        "devops-sre",
+        "product-manager",
+        "data-analyst"
+      ],
+      "summary": "Compose granular, single-purpose agent plugins and sub-agent handoffs without bloating workspace context windows.",
+      "use_cases": [
+        "Break a complex migration or platform initiative into modular, single-responsibility agent workflows",
+        "Design portable Markdown skills that work identically across Claude Code, Cursor, and Codex",
+        "Reduce context token consumption by decomposing monolithic system prompts into composable plugins"
+      ],
+      "agents": [
+        "claude-code",
+        "cursor",
+        "gemini-cli",
+        "codex",
+        "windsurf"
+      ],
+      "inputs": [
+        "system architecture",
+        "monolithic prompts or rules",
+        "workflow requirements"
+      ],
+      "risk_level": "read-only",
+      "creator": {
+        "name": "Seth Hobson",
+        "github": "wshobson",
+        "source_url": "https://github.com/wshobson/agents"
+      },
+      "tags": [
+        "multi-agent",
+        "plugins",
+        "orchestration",
+        "architecture",
+        "context-budget"
+      ],
+      "updated_at": "2026-12-13",
+      "token_count": 483,
+      "word_count": 262,
+      "file_path": "skills/wshobson-multi-agent-plugins/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/wshobson-multi-agent-plugins/SKILL.md",
+      "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/wshobson-multi-agent-plugins/SKILL.md",
+      "website_url": "https://www.haardik.in/tools/agent-skills/wshobson-multi-agent-plugins"
+    }
+  ]
+}

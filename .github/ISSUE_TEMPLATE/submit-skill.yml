@@ -1,0 +1,9 @@
+name: Submit a skill
+description: Suggest a role and a public source for review.
+body:
+  - type: textarea
+    id: skill
+    attributes:
+      label: Skill name, intended role and source URL
+    validations:
+      required: true
