@@ -1,0 +1,42 @@
+name: Validate PR Skills & Schema
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'departments.json'
+      - 'roles.json'
+      - 'skills/**'
+      - 'scripts/**'
+      - 'packages/cli/**'
+      - 'README.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-pr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate Taxonomy, Frontmatter & Token Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Run schema, role-mapping & token validation
+        run: node scripts/build-registry.mjs --validate-only
+
+      - name: Run registry unit tests
+        run: node --test scripts/registry-lib.test.mjs
+
+      - name: Run CLI unit tests
+        run: node --test packages/cli/test/*.test.mjs
