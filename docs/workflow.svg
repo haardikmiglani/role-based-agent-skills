@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Single Source of Truth Architecture Pipeline">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C34"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="250" rx="16" fill="url(#archBg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#60A5FA">SINGLE SOURCE OF TRUTH · CI-VALIDATED BUILD PIPELINE</text>
+
+  <!-- Step 1: Source Files -->
+  <g transform="translate(36, 62)">
+    <rect width="246" height="156" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#94A3B8">1. AUTHORED SOURCES</text>
+    <line x1="16" y1="38" x2="230" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F8FAFC">skills/*/SKILL.md</text>
+    <text x="16" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">57 skills · YAML + 5 sections</text>
+    <text x="16" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F8FAFC">roles.json</text>
+    <text x="16" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">25 roles + starter packs</text>
+    <text x="16" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#60A5FA">departments.json (7)</text>
+  </g>
+
+  <line x1="286" y1="140" x2="326" y2="140" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Zero-Dep CI Validator -->
+  <g transform="translate(332, 62)">
+    <rect width="252" height="156" rx="10" fill="#172554" fill-opacity="0.7" stroke="#3B82F6" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#93C5FD">2. ZERO-DEP CI ENGINE</text>
+    <line x1="16" y1="38" x2="236" y2="38" stroke="#1E3A8A" stroke-width="1"/>
+    <text x="16" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">scripts/build-registry.mjs</text>
+    <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#DBEAFE">✓ Strict YAML &amp; slug validation</text>
+    <text x="16" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#DBEAFE">✓ Token &amp; word count audit</text>
+    <text x="16" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#DBEAFE">✓ Risk &amp; creator handle checks</text>
+    <text x="16" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#93C5FD">Runs on every PR &amp; merge</text>
+  </g>
+
+  <line x1="588" y1="140" x2="628" y2="140" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Generated Artifacts -->
+  <g transform="translate(634, 62)">
+    <rect width="246" height="156" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#34D399">3. GENERATED FEEDS</text>
+    <line x1="16" y1="38" x2="230" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F8FAFC">registry.json</text>
+    <text x="16" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">Enriched API &amp; creator index</text>
+    <text x="16" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F8FAFC">sitemap-data.json</text>
+    <text x="16" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">90 SSG &amp; XML sitemap routes</text>
+    <text x="16" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#34D399">README.md (auto-synced)</text>
+  </g>
+
+  <line x1="884" y1="140" x2="924" y2="140" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: Consumers -->
+  <g transform="translate(930, 62)">
+    <rect width="234" height="156" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FBBF24">4. CONSUMERS</text>
+    <line x1="16" y1="38" x2="218" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">www.haardik.in/tools/agent-skills</text>
+    <text x="16" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">Interactive SEO web directory</text>
+    <text x="16" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#E2E8F0">Claude Code · Cursor</text>
+    <text x="16" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#E2E8F0">Gemini CLI · Codex</text>
+    <text x="16" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#E2E8F0">Windsurf · role-skills CLI</text>
+  </g>
+</svg>

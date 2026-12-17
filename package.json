@@ -1,64 +1,64 @@
 {
-  "name": "role-skills",
-  "version": "1.0.4",
-  "description": "Zero-dependency CLI to install, update, list, and audit role-based AI Agent Skills (SKILL.md) for Claude Code, Cursor, Gemini CLI, Codex, and Windsurf.",
-  "author": {
-    "name": "Haardik",
-    "url": "https://www.haardik.in"
-  },
-  "type": "module",
+  "name": "role-based-agent-skills",
+  "description": "57 token-audited AI Agent Skills (SKILL.md) for 25 business roles (Sales, Marketing, Finance, Legal, Product, Data & Eng) — Claude Code, Cursor, Gemini CLI, Codex & Windsurf. Curated from @affaan-m, @msitarzewski, @nextlevelbuilder, @cloudflare, @anthropics, @garrytan, @wshobson & more · https://www.haardik.in/tools/agent-skills",
+  "homepage": "https://www.haardik.in/tools/agent-skills",
   "license": "MIT",
-  "sideEffects": false,
-  "main": "./src/index.mjs",
-  "types": "./src/index.d.ts",
-  "exports": {
-    ".": {
-      "types": "./src/index.d.ts",
-      "import": "./src/index.mjs"
-    }
-  },
-  "bin": {
-    "role-skills": "./bin/cli.mjs"
-  },
-  "files": [
-    "bin",
-    "src",
-    "README.md",
-    "LICENSE",
-    "skills", "registry.json", "roles.json"
-  ],
-  "engines": {
-    "node": ">=18.0.0"
-  },
-  "publishConfig": {
-    "access": "public",
-    "provenance": true
-  },
-  "scripts": {
-    "test": "node bin/cli.mjs audit skills --max-tokens 30000"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/haardikmiglani/role-based-agent-skills.git"
   },
-  "homepage": "https://www.haardik.in/tools/agent-skills",
-  "bugs": {
-    "url": "https://github.com/haardikmiglani/role-based-agent-skills/issues"
-  },
-  "funding": {
-    "type": "github",
-    "url": "https://github.com/haardikmiglani/role-based-agent-skills"
-  },
   "keywords": [
     "ai-agent-skills",
     "agent-skills",
-    "role-skills",
     "claude-code",
-    "cursor",
+    "cursor-skills",
     "gemini-cli",
     "codex",
     "windsurf",
     "skill-md",
-    "cli"
-  ]
+    "awesome-agent-skills",
+    "business-automation",
+    "sales-ai",
+    "marketing-ai",
+    "social-media-ai",
+    "finance-ai",
+    "revops",
+    "developer-tools"
+  ],
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "validate": "node scripts/build-registry.mjs --validate-only",
+    "build:registry": "node scripts/build-registry.mjs",
+    "build": "node scripts/build-registry.mjs && vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "test": "node --test scripts/registry-lib.test.mjs && npx --yes tsx --test src/utils/directory.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "lucide-react": "^1.89.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0",
+    "express": "^5.3.0",
+    "dotenv": "^17.2.3",
+    "motion": "^15.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^5.0.6"
+  }
 }

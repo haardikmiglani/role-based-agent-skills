@@ -1,0 +1,65 @@
+{
+  "name": "role-skills",
+  "version": "1.0.5",
+  "description": "Zero-dependency CLI to install, update, list, and audit role-based AI Agent Skills (SKILL.md) for Claude Code, Cursor, Gemini CLI, Codex, and Windsurf.",
+  "author": {
+    "name": "Haardik",
+    "url": "https://www.haardik.in"
+  },
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "role-skills": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "skills", "registry.json", "roles.json", "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haardikmiglani/role-based-agent-skills.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://www.haardik.in/tools/agent-skills",
+  "bugs": {
+    "url": "https://github.com/haardikmiglani/role-based-agent-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/haardikmiglani/role-based-agent-skills"
+  },
+  "keywords": [
+    "ai-agent-skills",
+    "agent-skills",
+    "role-skills",
+    "claude-code",
+    "cursor",
+    "gemini-cli",
+    "codex",
+    "windsurf",
+    "skill-md",
+    "cli"
+  ]
+}

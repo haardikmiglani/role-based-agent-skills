@@ -12,23 +12,7 @@
       "anthropic-pptx-boardroom",
       "anthropic-xlsx-finance",
       "grill-me"
-    ],
-    "skill_count": 12,
-    "skill_slugs": [
-      "agency-agents-org",
-      "alireza-exec-org-skills",
-      "anthropic-pptx-boardroom",
-      "anthropic-sales-forecast",
-      "anthropic-xlsx-finance",
-      "caveman",
-      "grill-me",
-      "gstack-ceo-office",
-      "humanizer",
-      "pricing-packaging-simulator",
-      "sales-pitch-deck-builder",
-      "social-media-content-engine"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/ceo"
+    ]
   },
   {
     "slug": "cto",
@@ -43,27 +27,7 @@
       "ponytail",
       "superpowers",
       "trailofbits-security-audit"
-    ],
-    "skill_count": 16,
-    "skill_slugs": [
-      "api-contract-migration-guard",
-      "cloudflare-security-audit",
-      "everything-claude-code",
-      "graphify",
-      "grill-me",
-      "gstack-ceo-office",
-      "huggingface-ml-skills",
-      "incident-postmortem-writer",
-      "karpathy-coding-guidelines",
-      "ponytail",
-      "privacy-compliance-gap-audit",
-      "structured-interview-rubric",
-      "superpowers",
-      "trailofbits-security-audit",
-      "vercel-react-best-practices",
-      "wshobson-multi-agent-plugins"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/cto"
+    ]
   },
   {
     "slug": "coo",
@@ -78,22 +42,7 @@
       "obsidian-vault-ops",
       "anthropic-pptx-boardroom",
       "employee-onboarding-plan"
-    ],
-    "skill_count": 11,
-    "skill_slugs": [
-      "agency-agents-org",
-      "anthropic-docx-redlines",
-      "anthropic-knowledge-legal-ops",
-      "anthropic-pptx-boardroom",
-      "caveman",
-      "contract-redline-reviewer",
-      "employee-onboarding-plan",
-      "grill-me",
-      "gstack-ceo-office",
-      "obsidian-vault-ops",
-      "structured-interview-rubric"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/coo"
+    ]
   },
   {
     "slug": "executive-assistant",
@@ -108,18 +57,7 @@
       "caveman",
       "humanizer",
       "anthropic-pptx-boardroom"
-    ],
-    "skill_count": 7,
-    "skill_slugs": [
-      "anthropic-knowledge-support-ops",
-      "anthropic-pdf-workflows",
-      "anthropic-pptx-boardroom",
-      "caveman",
-      "employee-onboarding-plan",
-      "humanizer",
-      "obsidian-vault-ops"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/executive-assistant"
+    ]
   },
   {
     "slug": "accountant",
@@ -133,17 +71,7 @@
       "anthropic-xlsx-finance",
       "ledger-reconciliation-auditor",
       "month-end-close-checklist"
-    ],
-    "skill_count": 6,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "anthropic-pdf-workflows",
-      "anthropic-xlsx-finance",
-      "ledger-reconciliation-auditor",
-      "month-end-close-checklist",
-      "qbr-renewal-risk-brief"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/accountant"
+    ]
   },
   {
     "slug": "cfo-fpa",
@@ -158,26 +86,7 @@
       "anthropic-pptx-boardroom",
       "anthropic-sales-forecast",
       "pricing-packaging-simulator"
-    ],
-    "skill_count": 15,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "anthropic-docx-redlines",
-      "anthropic-knowledge-legal-ops",
-      "anthropic-pdf-workflows",
-      "anthropic-pptx-boardroom",
-      "anthropic-sales-forecast",
-      "anthropic-xlsx-finance",
-      "contract-redline-reviewer",
-      "crm-pipeline-hygiene-auditor",
-      "ledger-reconciliation-auditor",
-      "month-end-close-checklist",
-      "paid-media-mcp-audit",
-      "pricing-packaging-simulator",
-      "sql-metric-definition-auditor",
-      "vendor-procurement-evaluator"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/cfo-fpa"
+    ]
   },
   {
     "slug": "legal-counsel",
@@ -192,19 +101,7 @@
       "contract-redline-reviewer",
       "privacy-compliance-gap-audit",
       "trailofbits-security-audit"
-    ],
-    "skill_count": 8,
-    "skill_slugs": [
-      "anthropic-docx-redlines",
-      "anthropic-knowledge-legal-ops",
-      "anthropic-pdf-workflows",
-      "cloudflare-security-audit",
-      "contract-redline-reviewer",
-      "privacy-compliance-gap-audit",
-      "trailofbits-security-audit",
-      "vendor-procurement-evaluator"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/legal-counsel"
+    ]
   },
   {
     "slug": "product-manager",
@@ -219,27 +116,7 @@
       "gstack-ceo-office",
       "user-interview-synthesizer",
       "pricing-packaging-simulator"
-    ],
-    "skill_count": 16,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "competitive-battlecard-builder",
-      "customer-support-ticket-triager",
-      "e2e-test-plan-generator",
-      "grill-me",
-      "gstack-ceo-office",
-      "huggingface-ml-skills",
-      "marketingskills-cro",
-      "obsidian-vault-ops",
-      "pricing-packaging-simulator",
-      "privacy-compliance-gap-audit",
-      "structured-interview-rubric",
-      "superpowers",
-      "ui-ux-pro-max",
-      "user-interview-synthesizer",
-      "wshobson-multi-agent-plugins"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/product-manager"
+    ]
   },
   {
     "slug": "product-designer",
@@ -254,18 +131,7 @@
       "user-interview-synthesizer",
       "grill-me",
       "remotion-social-video"
-    ],
-    "skill_count": 7,
-    "skill_slugs": [
-      "grill-me",
-      "gstack-ceo-office",
-      "impeccable-design",
-      "remotion-social-video",
-      "ui-ux-pro-max",
-      "user-interview-synthesizer",
-      "vercel-react-best-practices"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/product-designer"
+    ]
   },
   {
     "slug": "frontend-engineer",
@@ -280,25 +146,7 @@
       "vercel-react-best-practices",
       "karpathy-coding-guidelines",
       "impeccable-design"
-    ],
-    "skill_count": 14,
-    "skill_slugs": [
-      "api-contract-migration-guard",
-      "claude-code-templates",
-      "e2e-test-plan-generator",
-      "everything-claude-code",
-      "graphify",
-      "impeccable-design",
-      "karpathy-coding-guidelines",
-      "playwright-e2e-automation",
-      "ponytail",
-      "remotion-social-video",
-      "supabase-postgres-skills",
-      "superpowers",
-      "ui-ux-pro-max",
-      "vercel-react-best-practices"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/frontend-engineer"
+    ]
   },
   {
     "slug": "backend-engineer",
@@ -313,27 +161,7 @@
       "graphify",
       "superpowers",
       "api-contract-migration-guard"
-    ],
-    "skill_count": 16,
-    "skill_slugs": [
-      "api-contract-migration-guard",
-      "caveman",
-      "claude-code-templates",
-      "cloudflare-security-audit",
-      "e2e-test-plan-generator",
-      "everything-claude-code",
-      "graphify",
-      "huggingface-ml-skills",
-      "incident-postmortem-writer",
-      "karpathy-coding-guidelines",
-      "playwright-e2e-automation",
-      "ponytail",
-      "supabase-postgres-skills",
-      "superpowers",
-      "trailofbits-security-audit",
-      "wshobson-multi-agent-plugins"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/backend-engineer"
+    ]
   },
   {
     "slug": "devops-sre",
@@ -348,22 +176,7 @@
       "graphify",
       "incident-postmortem-writer",
       "privacy-compliance-gap-audit"
-    ],
-    "skill_count": 11,
-    "skill_slugs": [
-      "caveman",
-      "claude-code-templates",
-      "cloudflare-security-audit",
-      "everything-claude-code",
-      "graphify",
-      "incident-postmortem-writer",
-      "playwright-e2e-automation",
-      "privacy-compliance-gap-audit",
-      "supabase-postgres-skills",
-      "trailofbits-security-audit",
-      "wshobson-multi-agent-plugins"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/devops-sre"
+    ]
   },
   {
     "slug": "qa-engineer",
@@ -378,22 +191,7 @@
       "e2e-test-plan-generator",
       "superpowers",
       "trailofbits-security-audit"
-    ],
-    "skill_count": 11,
-    "skill_slugs": [
-      "api-contract-migration-guard",
-      "cloudflare-security-audit",
-      "customer-support-ticket-triager",
-      "e2e-test-plan-generator",
-      "everything-claude-code",
-      "karpathy-coding-guidelines",
-      "playwright-e2e-automation",
-      "ponytail",
-      "superpowers",
-      "trailofbits-security-audit",
-      "vercel-react-best-practices"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/qa-engineer"
+    ]
   },
   {
     "slug": "data-analyst",
@@ -408,19 +206,7 @@
       "anthropic-xlsx-finance",
       "graphify",
       "paid-media-mcp-audit"
-    ],
-    "skill_count": 8,
-    "skill_slugs": [
-      "anthropic-xlsx-finance",
-      "claude-code-templates",
-      "graphify",
-      "huggingface-ml-skills",
-      "paid-media-mcp-audit",
-      "sql-metric-definition-auditor",
-      "supabase-postgres-skills",
-      "wshobson-multi-agent-plugins"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/data-analyst"
+    ]
   },
   {
     "slug": "marketing-executive",
@@ -435,26 +221,7 @@
       "social-media-content-engine",
       "paid-media-mcp-audit",
       "humanizer"
-    ],
-    "skill_count": 15,
-    "skill_slugs": [
-      "agency-agents-org",
-      "anthropic-pptx-boardroom",
-      "buyer-intent-analyzer",
-      "competitive-battlecard-builder",
-      "enterprise-discovery-meddpicc",
-      "humanizer",
-      "impeccable-design",
-      "marketingskills-cro",
-      "outbound-sequence-personalizer",
-      "paid-media-mcp-audit",
-      "remotion-social-video",
-      "social-media-content-engine",
-      "social-viral-hook-analyzer",
-      "ui-ux-pro-max",
-      "user-interview-synthesizer"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/marketing-executive"
+    ]
   },
   {
     "slug": "social-media-creator",
@@ -469,16 +236,7 @@
       "remotion-social-video",
       "social-viral-hook-analyzer",
       "humanizer"
-    ],
-    "skill_count": 5,
-    "skill_slugs": [
-      "agency-agents-org",
-      "humanizer",
-      "remotion-social-video",
-      "social-media-content-engine",
-      "social-viral-hook-analyzer"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/social-media-creator"
+    ]
   },
   {
     "slug": "product-marketer",
@@ -493,20 +251,7 @@
       "firecrawl-web-intel",
       "sales-pitch-deck-builder",
       "marketingskills-cro"
-    ],
-    "skill_count": 9,
-    "skill_slugs": [
-      "agency-agents-org",
-      "competitive-battlecard-builder",
-      "firecrawl-web-intel",
-      "marketingskills-cro",
-      "pricing-packaging-simulator",
-      "remotion-social-video",
-      "sales-call-analyzer",
-      "sales-pitch-deck-builder",
-      "social-media-content-engine"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/product-marketer"
+    ]
   },
   {
     "slug": "seo-content-marketer",
@@ -521,17 +266,7 @@
       "marketingskills-cro",
       "firecrawl-web-intel",
       "paid-media-mcp-audit"
-    ],
-    "skill_count": 6,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "firecrawl-web-intel",
-      "humanizer",
-      "marketingskills-cro",
-      "paid-media-mcp-audit",
-      "social-media-content-engine"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/seo-content-marketer"
+    ]
   },
   {
     "slug": "performance-marketer",
@@ -546,17 +281,7 @@
       "marketingskills-cro",
       "buyer-intent-analyzer",
       "sql-metric-definition-auditor"
-    ],
-    "skill_count": 6,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "buyer-intent-analyzer",
-      "marketingskills-cro",
-      "paid-media-mcp-audit",
-      "social-viral-hook-analyzer",
-      "sql-metric-definition-auditor"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/performance-marketer"
+    ]
   },
   {
     "slug": "sales-ae",
@@ -571,28 +296,7 @@
       "sales-call-analyzer",
       "buyer-intent-analyzer",
       "enterprise-discovery-meddpicc"
-    ],
-    "skill_count": 17,
-    "skill_slugs": [
-      "agency-agents-org",
-      "anthropic-docx-redlines",
-      "anthropic-knowledge-legal-ops",
-      "anthropic-pptx-boardroom",
-      "anthropic-sales-forecast",
-      "buyer-intent-analyzer",
-      "competitive-battlecard-builder",
-      "contract-redline-reviewer",
-      "crm-pipeline-hygiene-auditor",
-      "enterprise-discovery-meddpicc",
-      "firecrawl-web-intel",
-      "humanizer",
-      "marketingskills-cro",
-      "outbound-sequence-personalizer",
-      "qbr-renewal-risk-brief",
-      "sales-call-analyzer",
-      "sales-pitch-deck-builder"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/sales-ae"
+    ]
   },
   {
     "slug": "sdr-bdr",
@@ -607,18 +311,7 @@
       "firecrawl-web-intel",
       "outbound-sequence-personalizer",
       "sales-call-analyzer"
-    ],
-    "skill_count": 7,
-    "skill_slugs": [
-      "anthropic-knowledge-support-ops",
-      "buyer-intent-analyzer",
-      "competitive-battlecard-builder",
-      "firecrawl-web-intel",
-      "outbound-sequence-personalizer",
-      "sales-call-analyzer",
-      "sales-pitch-deck-builder"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/sdr-bdr"
+    ]
   },
   {
     "slug": "revops-sales-ops",
@@ -633,17 +326,7 @@
       "crm-pipeline-hygiene-auditor",
       "buyer-intent-analyzer",
       "sales-call-analyzer"
-    ],
-    "skill_count": 6,
-    "skill_slugs": [
-      "alireza-exec-org-skills",
-      "anthropic-sales-forecast",
-      "buyer-intent-analyzer",
-      "crm-pipeline-hygiene-auditor",
-      "pricing-packaging-simulator",
-      "sales-call-analyzer"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/revops-sales-ops"
+    ]
   },
   {
     "slug": "customer-success",
@@ -658,20 +341,7 @@
       "customer-support-ticket-triager",
       "anthropic-pptx-boardroom",
       "sales-call-analyzer"
-    ],
-    "skill_count": 9,
-    "skill_slugs": [
-      "anthropic-knowledge-support-ops",
-      "anthropic-pptx-boardroom",
-      "customer-support-ticket-triager",
-      "enterprise-discovery-meddpicc",
-      "incident-postmortem-writer",
-      "qbr-renewal-risk-brief",
-      "sales-call-analyzer",
-      "sales-pitch-deck-builder",
-      "user-interview-synthesizer"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/customer-success"
+    ]
   },
   {
     "slug": "hr-recruiter",
@@ -686,18 +356,7 @@
       "employee-onboarding-plan",
       "anthropic-docx-redlines",
       "obsidian-vault-ops"
-    ],
-    "skill_count": 7,
-    "skill_slugs": [
-      "anthropic-docx-redlines",
-      "anthropic-knowledge-support-ops",
-      "anthropic-pdf-workflows",
-      "employee-onboarding-plan",
-      "obsidian-vault-ops",
-      "structured-interview-rubric",
-      "vendor-procurement-evaluator"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/hr-recruiter"
+    ]
   },
   {
     "slug": "business-ops",
@@ -712,24 +371,6 @@
       "vendor-procurement-evaluator",
       "anthropic-xlsx-finance",
       "sql-metric-definition-auditor"
-    ],
-    "skill_count": 14,
-    "skill_slugs": [
-      "anthropic-knowledge-legal-ops",
-      "anthropic-knowledge-support-ops",
-      "anthropic-pdf-workflows",
-      "anthropic-xlsx-finance",
-      "claude-code-templates",
-      "crm-pipeline-hygiene-auditor",
-      "customer-support-ticket-triager",
-      "employee-onboarding-plan",
-      "firecrawl-web-intel",
-      "ledger-reconciliation-auditor",
-      "obsidian-vault-ops",
-      "qbr-renewal-risk-brief",
-      "sql-metric-definition-auditor",
-      "vendor-procurement-evaluator"
-    ],
-    "website_url": "https://www.haardik.in/tools/agent-skills/role/business-ops"
+    ]
   }
 ]
