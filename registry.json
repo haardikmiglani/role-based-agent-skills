@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T21:19:34.575Z",
+  "generated_at": "2026-12-17T21:33:17.338Z",
   "repo": "haardikmiglani/role-based-agent-skills",
   "website_base_url": "https://www.haardik.in/tools/agent-skills",
   "stats": {
@@ -855,7 +855,8 @@
     {
       "name": "Haardik",
       "github": "haardikmiglani",
-      "source_url": "https://github.com/haardikmiglani",
+      "x": "thehaardik",
+      "source_url": "https://github.com/haardikmiglani/role-based-agent-skills",
       "skill_count": 24,
       "skill_slugs": [
         "api-contract-migration-guard",
@@ -1228,12 +1229,12 @@
         "marketing"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 473,
-      "word_count": 262,
+      "token_count": 547,
+      "word_count": 293,
       "file_path": "skills/agency-agents-org/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/agency-agents-org/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/agency-agents-org/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/agency-agents-org"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/agency-agents-org"
     },
     {
       "name": "C-Level & Org Strategy Suite",
@@ -1286,12 +1287,12 @@
         "growth"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 484,
-      "word_count": 266,
+      "token_count": 548,
+      "word_count": 285,
       "file_path": "skills/alireza-exec-org-skills/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/alireza-exec-org-skills/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/alireza-exec-org-skills/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/alireza-exec-org-skills"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/alireza-exec-org-skills"
     },
     {
       "name": "Anthropic DOCX Legal Redlines",
@@ -1343,12 +1344,12 @@
         "anthropic-official"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 491,
-      "word_count": 279,
+      "token_count": 704,
+      "word_count": 362,
       "file_path": "skills/anthropic-docx-redlines/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-docx-redlines/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-docx-redlines/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-docx-redlines"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-docx-redlines"
     },
     {
       "name": "Anthropic Legal & Compliance Ops",
@@ -1400,12 +1401,12 @@
         "official"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 496,
-      "word_count": 270,
+      "token_count": 575,
+      "word_count": 310,
       "file_path": "skills/anthropic-knowledge-legal-ops/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-knowledge-legal-ops/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-knowledge-legal-ops/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-knowledge-legal-ops"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-knowledge-legal-ops"
     },
     {
       "name": "Anthropic Support & People Ops",
@@ -1457,12 +1458,12 @@
         "official"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 485,
-      "word_count": 272,
+      "token_count": 557,
+      "word_count": 304,
       "file_path": "skills/anthropic-knowledge-support-ops/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-knowledge-support-ops/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-knowledge-support-ops/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-knowledge-support-ops"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-knowledge-support-ops"
     },
     {
       "name": "Anthropic PDF Document Workflows",
@@ -1515,12 +1516,12 @@
         "official"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 488,
-      "word_count": 271,
+      "token_count": 565,
+      "word_count": 317,
       "file_path": "skills/anthropic-pdf-workflows/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-pdf-workflows/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-pdf-workflows/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-pdf-workflows"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-pdf-workflows"
     },
     {
       "name": "Anthropic PPTX Boardroom Decks",
@@ -1575,12 +1576,12 @@
         "anthropic-official"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 487,
-      "word_count": 280,
+      "token_count": 729,
+      "word_count": 406,
       "file_path": "skills/anthropic-pptx-boardroom/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-pptx-boardroom/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-pptx-boardroom/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-pptx-boardroom"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-pptx-boardroom"
     },
     {
       "name": "Anthropic Weighted Sales Forecast",
@@ -1631,12 +1632,12 @@
         "anthropic-official"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 502,
-      "word_count": 275,
+      "token_count": 746,
+      "word_count": 394,
       "file_path": "skills/anthropic-sales-forecast/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-sales-forecast/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-sales-forecast/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-sales-forecast"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-sales-forecast"
     },
     {
       "name": "Anthropic XLSX Financial Modeler",
@@ -1688,12 +1689,12 @@
         "anthropic-official"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 497,
-      "word_count": 272,
+      "token_count": 763,
+      "word_count": 382,
       "file_path": "skills/anthropic-xlsx-finance/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/anthropic-xlsx-finance/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/anthropic-xlsx-finance/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/anthropic-xlsx-finance"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/anthropic-xlsx-finance"
     },
     {
       "name": "API Schema & Zero-Downtime Migration Reviewer",
@@ -1729,7 +1730,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "api-design",
@@ -1739,12 +1741,12 @@
         "postgres"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 487,
-      "word_count": 273,
+      "token_count": 543,
+      "word_count": 292,
       "file_path": "skills/api-contract-migration-guard/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/api-contract-migration-guard/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/api-contract-migration-guard/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/api-contract-migration-guard"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/api-contract-migration-guard"
     },
     {
       "name": "Buyer Intent Analyzer & Account Prioritizer",
@@ -1782,7 +1784,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "buyer-intent",
@@ -1792,12 +1795,12 @@
         "triggers"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 483,
-      "word_count": 278,
+      "token_count": 855,
+      "word_count": 481,
       "file_path": "skills/buyer-intent-analyzer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/buyer-intent-analyzer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/buyer-intent-analyzer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/buyer-intent-analyzer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/buyer-intent-analyzer"
     },
     {
       "name": "Caveman (Ultra-Concise Token Mode)",
@@ -1849,12 +1852,12 @@
         "productivity"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 489,
-      "word_count": 277,
+      "token_count": 633,
+      "word_count": 356,
       "file_path": "skills/caveman/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/caveman/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/caveman/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/caveman"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/caveman"
     },
     {
       "name": "Claude Code Templates Registry",
@@ -1905,12 +1908,12 @@
         "developer-experience"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 481,
-      "word_count": 268,
+      "token_count": 540,
+      "word_count": 289,
       "file_path": "skills/claude-code-templates/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/claude-code-templates/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/claude-code-templates/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/claude-code-templates"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/claude-code-templates"
     },
     {
       "name": "Cloudflare Security Audit",
@@ -1962,12 +1965,12 @@
         "compliance"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 480,
-      "word_count": 256,
+      "token_count": 552,
+      "word_count": 275,
       "file_path": "skills/cloudflare-security-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/cloudflare-security-audit/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/cloudflare-security-audit/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/cloudflare-security-audit"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/cloudflare-security-audit"
     },
     {
       "name": "Competitive Battlecard Builder",
@@ -2005,7 +2008,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "battlecards",
@@ -2015,12 +2019,12 @@
         "win-loss"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 482,
-      "word_count": 271,
+      "token_count": 686,
+      "word_count": 362,
       "file_path": "skills/competitive-battlecard-builder/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/competitive-battlecard-builder/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/competitive-battlecard-builder/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/competitive-battlecard-builder"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/competitive-battlecard-builder"
     },
     {
       "name": "Commercial MSA & DPA Redline Reviewer",
@@ -2055,7 +2059,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "legal",
@@ -2065,12 +2070,12 @@
         "redlines"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 484,
-      "word_count": 274,
+      "token_count": 590,
+      "word_count": 320,
       "file_path": "skills/contract-redline-reviewer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/contract-redline-reviewer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/contract-redline-reviewer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/contract-redline-reviewer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/contract-redline-reviewer"
     },
     {
       "name": "CRM Pipeline Hygiene & Deal Risk Auditor",
@@ -2106,7 +2111,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "revops",
@@ -2116,12 +2122,12 @@
         "hubspot"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 479,
-      "word_count": 275,
+      "token_count": 769,
+      "word_count": 420,
       "file_path": "skills/crm-pipeline-hygiene-auditor/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/crm-pipeline-hygiene-auditor/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/crm-pipeline-hygiene-auditor/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/crm-pipeline-hygiene-auditor"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/crm-pipeline-hygiene-auditor"
     },
     {
       "name": "Customer Support Ticket Triager & VoC Digest",
@@ -2157,7 +2163,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "customer-support",
@@ -2167,12 +2174,12 @@
         "zendesk"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 489,
-      "word_count": 283,
+      "token_count": 700,
+      "word_count": 390,
       "file_path": "skills/customer-support-ticket-triager/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/customer-support-ticket-triager/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/customer-support-ticket-triager/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/customer-support-ticket-triager"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/customer-support-ticket-triager"
     },
     {
       "name": "Risk-Based QA Test Matrix & Edge-Case Generator",
@@ -2208,7 +2215,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "qa",
@@ -2218,12 +2226,12 @@
         "edge-cases"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 469,
-      "word_count": 273,
+      "token_count": 563,
+      "word_count": 300,
       "file_path": "skills/e2e-test-plan-generator/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/e2e-test-plan-generator/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/e2e-test-plan-generator/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/e2e-test-plan-generator"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/e2e-test-plan-generator"
     },
     {
       "name": "Role-Specific 30-60-90 Day Onboarding Plan",
@@ -2259,7 +2267,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "onboarding",
@@ -2269,12 +2278,12 @@
         "ramp-plan"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 473,
-      "word_count": 275,
+      "token_count": 571,
+      "word_count": 333,
       "file_path": "skills/employee-onboarding-plan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/employee-onboarding-plan/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/employee-onboarding-plan/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/employee-onboarding-plan"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/employee-onboarding-plan"
     },
     {
       "name": "Enterprise Deal Qualification & MEDDPICC Coach",
@@ -2309,7 +2318,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "sales",
@@ -2319,12 +2329,12 @@
         "discovery"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 481,
-      "word_count": 276,
+      "token_count": 616,
+      "word_count": 355,
       "file_path": "skills/enterprise-discovery-meddpicc/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/enterprise-discovery-meddpicc/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/enterprise-discovery-meddpicc/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/enterprise-discovery-meddpicc"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/enterprise-discovery-meddpicc"
     },
     {
       "name": "Everything Claude Code (ECC)",
@@ -2376,12 +2386,12 @@
         "engineering"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 485,
-      "word_count": 264,
+      "token_count": 513,
+      "word_count": 281,
       "file_path": "skills/everything-claude-code/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/everything-claude-code/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/everything-claude-code/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/everything-claude-code"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/everything-claude-code"
     },
     {
       "name": "Firecrawl Live Web & Prospect Intel",
@@ -2434,12 +2444,12 @@
         "lead-enrichment"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 497,
-      "word_count": 283,
+      "token_count": 741,
+      "word_count": 407,
       "file_path": "skills/firecrawl-web-intel/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/firecrawl-web-intel/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/firecrawl-web-intel/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/firecrawl-web-intel"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/firecrawl-web-intel"
     },
     {
       "name": "Graphify (AST Knowledge Graph)",
@@ -2491,12 +2501,12 @@
         "token-efficiency"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 506,
-      "word_count": 285,
+      "token_count": 762,
+      "word_count": 411,
       "file_path": "skills/graphify/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/graphify/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/graphify/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/graphify"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/graphify"
     },
     {
       "name": "Grill Me (Spec Interrogation)",
@@ -2548,12 +2558,12 @@
         "product-discovery"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 471,
-      "word_count": 271,
+      "token_count": 681,
+      "word_count": 399,
       "file_path": "skills/grill-me/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/grill-me/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/grill-me/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/grill-me"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/grill-me"
     },
     {
       "name": "gstack CEO & Startup Office",
@@ -2606,12 +2616,12 @@
         "autoplan"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 486,
-      "word_count": 278,
+      "token_count": 645,
+      "word_count": 368,
       "file_path": "skills/gstack-ceo-office/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/gstack-ceo-office/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/gstack-ceo-office/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/gstack-ceo-office"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/gstack-ceo-office"
     },
     {
       "name": "Hugging Face ML & Data Skills",
@@ -2662,12 +2672,12 @@
         "data-science"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 475,
-      "word_count": 274,
+      "token_count": 570,
+      "word_count": 305,
       "file_path": "skills/huggingface-ml-skills/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/huggingface-ml-skills/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/huggingface-ml-skills/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/huggingface-ml-skills"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/huggingface-ml-skills"
     },
     {
       "name": "Humanizer (Anti-AI-Writing)",
@@ -2720,12 +2730,12 @@
         "executive-comms"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 486,
-      "word_count": 271,
+      "token_count": 726,
+      "word_count": 405,
       "file_path": "skills/humanizer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/humanizer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/humanizer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/humanizer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/humanizer"
     },
     {
       "name": "Impeccable (Anti-AI-Slop Design)",
@@ -2775,12 +2785,12 @@
         "frontend-polish"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 487,
-      "word_count": 272,
+      "token_count": 820,
+      "word_count": 429,
       "file_path": "skills/impeccable-design/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/impeccable-design/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/impeccable-design/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/impeccable-design"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/impeccable-design"
     },
     {
       "name": "Blameless Incident Postmortem & Runbook Builder",
@@ -2816,7 +2826,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "sre",
@@ -2826,12 +2837,12 @@
         "reliability"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 479,
-      "word_count": 272,
+      "token_count": 600,
+      "word_count": 307,
       "file_path": "skills/incident-postmortem-writer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/incident-postmortem-writer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/incident-postmortem-writer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/incident-postmortem-writer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/incident-postmortem-writer"
     },
     {
       "name": "Karpathy LLM Coding Guidelines",
@@ -2881,12 +2892,12 @@
         "verification"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 482,
-      "word_count": 252,
+      "token_count": 718,
+      "word_count": 407,
       "file_path": "skills/karpathy-coding-guidelines/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/karpathy-coding-guidelines/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/karpathy-coding-guidelines/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/karpathy-coding-guidelines"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/karpathy-coding-guidelines"
     },
     {
       "name": "General Ledger & Bank Reconciliation Auditor",
@@ -2921,7 +2932,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "accounting",
@@ -2931,12 +2943,12 @@
         "bookkeeping"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 473,
-      "word_count": 260,
+      "token_count": 572,
+      "word_count": 316,
       "file_path": "skills/ledger-reconciliation-auditor/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ledger-reconciliation-auditor/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ledger-reconciliation-auditor/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/ledger-reconciliation-auditor"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/ledger-reconciliation-auditor"
     },
     {
       "name": "MarketingSkills (SaaS CRO & Growth)",
@@ -2990,12 +3002,12 @@
         "copywriting"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 499,
-      "word_count": 276,
+      "token_count": 734,
+      "word_count": 396,
       "file_path": "skills/marketingskills-cro/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/marketingskills-cro/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/marketingskills-cro/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/marketingskills-cro"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/marketingskills-cro"
     },
     {
       "name": "Month-End Close Variance & Journal Prep",
@@ -3029,7 +3041,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "month-end-close",
@@ -3039,12 +3052,12 @@
         "accounting"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 467,
-      "word_count": 272,
+      "token_count": 531,
+      "word_count": 299,
       "file_path": "skills/month-end-close-checklist/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/month-end-close-checklist/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/month-end-close-checklist/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/month-end-close-checklist"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/month-end-close-checklist"
     },
     {
       "name": "Obsidian Vault & Knowledge Ops",
@@ -3096,12 +3109,12 @@
         "obsidian-bases"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 500,
-      "word_count": 284,
+      "token_count": 683,
+      "word_count": 361,
       "file_path": "skills/obsidian-vault-ops/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/obsidian-vault-ops/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/obsidian-vault-ops/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/obsidian-vault-ops"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/obsidian-vault-ops"
     },
     {
       "name": "Outbound Sequence Personalizer",
@@ -3136,7 +3149,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "outbound",
@@ -3146,12 +3160,12 @@
         "prospecting"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 469,
-      "word_count": 266,
+      "token_count": 798,
+      "word_count": 442,
       "file_path": "skills/outbound-sequence-personalizer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/outbound-sequence-personalizer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/outbound-sequence-personalizer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/outbound-sequence-personalizer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/outbound-sequence-personalizer"
     },
     {
       "name": "Paid Media & AI-Search Audit",
@@ -3203,12 +3217,12 @@
         "ai-search"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 504,
-      "word_count": 292,
+      "token_count": 744,
+      "word_count": 393,
       "file_path": "skills/paid-media-mcp-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/paid-media-mcp-audit/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/paid-media-mcp-audit/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/paid-media-mcp-audit"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/paid-media-mcp-audit"
     },
     {
       "name": "Playwright Flake-Free E2E Automation",
@@ -3258,12 +3272,12 @@
         "browser-testing"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 484,
-      "word_count": 264,
+      "token_count": 697,
+      "word_count": 354,
       "file_path": "skills/playwright-e2e-automation/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/playwright-e2e-automation/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/playwright-e2e-automation/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/playwright-e2e-automation"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/playwright-e2e-automation"
     },
     {
       "name": "Ponytail (Lazy Senior Dev)",
@@ -3313,12 +3327,12 @@
         "complexity"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 486,
-      "word_count": 276,
+      "token_count": 773,
+      "word_count": 452,
       "file_path": "skills/ponytail/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ponytail/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ponytail/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/ponytail"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/ponytail"
     },
     {
       "name": "SaaS Pricing & Packaging Simulator",
@@ -3355,7 +3369,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "pricing",
@@ -3365,12 +3380,12 @@
         "financial-modeling"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 475,
-      "word_count": 276,
+      "token_count": 759,
+      "word_count": 412,
       "file_path": "skills/pricing-packaging-simulator/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/pricing-packaging-simulator/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/pricing-packaging-simulator/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/pricing-packaging-simulator"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/pricing-packaging-simulator"
     },
     {
       "name": "GDPR & SOC 2 Compliance Gap Auditor",
@@ -3406,7 +3421,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "soc2",
@@ -3416,12 +3432,12 @@
         "security-audit"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 476,
-      "word_count": 272,
+      "token_count": 521,
+      "word_count": 287,
       "file_path": "skills/privacy-compliance-gap-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/privacy-compliance-gap-audit/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/privacy-compliance-gap-audit/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/privacy-compliance-gap-audit"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/privacy-compliance-gap-audit"
     },
     {
       "name": "QBR Value Deck & Churn Risk Diagnoser",
@@ -3457,7 +3473,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "customer-success",
@@ -3467,12 +3484,12 @@
         "expansion"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 479,
-      "word_count": 275,
+      "token_count": 564,
+      "word_count": 303,
       "file_path": "skills/qbr-renewal-risk-brief/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/qbr-renewal-risk-brief/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/qbr-renewal-risk-brief/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/qbr-renewal-risk-brief"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/qbr-renewal-risk-brief"
     },
     {
       "name": "Remotion Programmatic Social Video",
@@ -3524,12 +3541,12 @@
         "motion-graphics"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 497,
-      "word_count": 282,
+      "token_count": 757,
+      "word_count": 390,
       "file_path": "skills/remotion-social-video/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/remotion-social-video/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/remotion-social-video/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/remotion-social-video"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/remotion-social-video"
     },
     {
       "name": "Sales Call Analyzer (MEDDPICC & Coaching)",
@@ -3567,7 +3584,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "sales-calls",
@@ -3577,12 +3595,12 @@
         "transcripts"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 484,
-      "word_count": 277,
+      "token_count": 843,
+      "word_count": 483,
       "file_path": "skills/sales-call-analyzer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sales-call-analyzer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sales-call-analyzer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/sales-call-analyzer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/sales-call-analyzer"
     },
     {
       "name": "Enterprise Sales Pitch Deck Builder",
@@ -3620,7 +3638,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "sales-deck",
@@ -3630,12 +3649,12 @@
         "sales-enablement"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 499,
-      "word_count": 289,
+      "token_count": 905,
+      "word_count": 523,
       "file_path": "skills/sales-pitch-deck-builder/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sales-pitch-deck-builder/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sales-pitch-deck-builder/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/sales-pitch-deck-builder"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/sales-pitch-deck-builder"
     },
     {
       "name": "Social Media Content Creator Engine",
@@ -3673,7 +3692,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "social-media",
@@ -3683,12 +3703,12 @@
         "short-form-video"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 507,
-      "word_count": 293,
+      "token_count": 797,
+      "word_count": 460,
       "file_path": "skills/social-media-content-engine/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/social-media-content-engine/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/social-media-content-engine/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/social-media-content-engine"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/social-media-content-engine"
     },
     {
       "name": "Social Viral Hook & Analytics Auditor",
@@ -3723,7 +3743,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "social-analytics",
@@ -3733,12 +3754,12 @@
         "creator-ops"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 491,
-      "word_count": 289,
+      "token_count": 714,
+      "word_count": 392,
       "file_path": "skills/social-viral-hook-analyzer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/social-viral-hook-analyzer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/social-viral-hook-analyzer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/social-viral-hook-analyzer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/social-viral-hook-analyzer"
     },
     {
       "name": "SQL Metric Logic & Funnel Query Auditor",
@@ -3774,7 +3795,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "sql",
@@ -3784,12 +3806,12 @@
         "metrics"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 466,
-      "word_count": 266,
+      "token_count": 672,
+      "word_count": 365,
       "file_path": "skills/sql-metric-definition-auditor/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/sql-metric-definition-auditor/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/sql-metric-definition-auditor/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/sql-metric-definition-auditor"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/sql-metric-definition-auditor"
     },
     {
       "name": "Role Scorecard & Structured Interview Rubric Builder",
@@ -3824,7 +3846,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "recruiting",
@@ -3834,12 +3857,12 @@
         "scorecard"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 481,
-      "word_count": 276,
+      "token_count": 560,
+      "word_count": 300,
       "file_path": "skills/structured-interview-rubric/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/structured-interview-rubric/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/structured-interview-rubric/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/structured-interview-rubric"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/structured-interview-rubric"
     },
     {
       "name": "Supabase Postgres & RLS Skills",
@@ -3890,12 +3913,12 @@
         "official"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 481,
-      "word_count": 268,
+      "token_count": 591,
+      "word_count": 316,
       "file_path": "skills/supabase-postgres-skills/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/supabase-postgres-skills/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/supabase-postgres-skills/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/supabase-postgres-skills"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/supabase-postgres-skills"
     },
     {
       "name": "Superpowers (Spec-Driven TDD)",
@@ -3946,12 +3969,12 @@
         "subagents"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 484,
-      "word_count": 269,
+      "token_count": 716,
+      "word_count": 421,
       "file_path": "skills/superpowers/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/superpowers/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/superpowers/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/superpowers"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/superpowers"
     },
     {
       "name": "Trail of Bits Security Audit",
@@ -4004,12 +4027,12 @@
         "trailofbits"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 500,
-      "word_count": 281,
+      "token_count": 717,
+      "word_count": 370,
       "file_path": "skills/trailofbits-security-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/trailofbits-security-audit/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/trailofbits-security-audit/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/trailofbits-security-audit"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/trailofbits-security-audit"
     },
     {
       "name": "UI/UX Pro Max Design System",
@@ -4059,12 +4082,12 @@
         "product-design"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 483,
-      "word_count": 269,
+      "token_count": 534,
+      "word_count": 287,
       "file_path": "skills/ui-ux-pro-max/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/ui-ux-pro-max/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/ui-ux-pro-max/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/ui-ux-pro-max"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/ui-ux-pro-max"
     },
     {
       "name": "User Interview & Usability Insight Synthesizer",
@@ -4100,7 +4123,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "ux-research",
@@ -4110,12 +4134,12 @@
         "synthesis"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 470,
-      "word_count": 261,
+      "token_count": 526,
+      "word_count": 280,
       "file_path": "skills/user-interview-synthesizer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/user-interview-synthesizer/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/user-interview-synthesizer/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/user-interview-synthesizer"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/user-interview-synthesizer"
     },
     {
       "name": "SaaS Vendor Evaluation & Renewal Negotiation Brief",
@@ -4152,7 +4176,8 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "source_url": "https://github.com/haardikmiglani"
+        "x": "thehaardik",
+        "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
         "procurement",
@@ -4162,12 +4187,12 @@
         "bizops"
       ],
       "updated_at": "2026-12-10",
-      "token_count": 484,
-      "word_count": 280,
+      "token_count": 551,
+      "word_count": 294,
       "file_path": "skills/vendor-procurement-evaluator/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/vendor-procurement-evaluator/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/vendor-procurement-evaluator/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/vendor-procurement-evaluator"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/vendor-procurement-evaluator"
     },
     {
       "name": "Vercel React & Next.js Best Practices",
@@ -4218,12 +4243,12 @@
         "vercel-official"
       ],
       "updated_at": "2026-12-12",
-      "token_count": 482,
-      "word_count": 265,
+      "token_count": 695,
+      "word_count": 368,
       "file_path": "skills/vercel-react-best-practices/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/vercel-react-best-practices/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/vercel-react-best-practices/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/vercel-react-best-practices"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/vercel-react-best-practices"
     },
     {
       "name": "Multi-Harness Agent Orchestrator",
@@ -4274,12 +4299,12 @@
         "context-budget"
       ],
       "updated_at": "2026-12-13",
-      "token_count": 483,
-      "word_count": 262,
+      "token_count": 534,
+      "word_count": 279,
       "file_path": "skills/wshobson-multi-agent-plugins/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/skills/wshobson-multi-agent-plugins/SKILL.md",
       "github_url": "https://github.com/haardikmiglani/role-based-agent-skills/blob/main/skills/wshobson-multi-agent-plugins/SKILL.md",
-      "website_url": "https://www.haardik.in/tools/agent-skills/wshobson-multi-agent-plugins"
+      "website_url": "https://www.haardik.in/tools/agent-skills/skill/wshobson-multi-agent-plugins"
     }
   ]
 }

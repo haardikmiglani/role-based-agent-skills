@@ -1,9 +1,150 @@
-name: Submit a skill
-description: Suggest a role and a public source for review.
+name: Submit an AI Agent Skill
+description: Propose a new role-based AI agent skill for the Business Agent Skills registry and https://www.haardik.in/tools/agent-skills
+title: "[Skill]: "
+labels: ["skill-submission", "triage"]
 body:
-  - type: textarea
-    id: skill
+  - type: markdown
     attributes:
-      label: Skill name, intended role and source URL
+      value: |
+        Thanks for contributing to **Business Agent Skills**! Fill out the fields below so we can review, token-audit, and publish your skill with full creator attribution.
+
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill Name
+      description: Clear, outcome-focused display title.
+      placeholder: "e.g., General Ledger & Bank Reconciliation Auditor"
+    validations:
+      required: true
+
+  - type: input
+    id: skill-slug
+    attributes:
+      label: Proposed Skill Slug
+      description: Lowercase kebab-case folder name (skills/<slug>/SKILL.md).
+      placeholder: "e.g., ledger-reconciliation-auditor"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: primary-role
+    attributes:
+      label: Primary Business Role
+      description: Main company role this skill serves (from roles.json).
+      options:
+        - ceo — CEO / Founder
+        - cto — Chief Technology Officer
+        - coo — Chief Operating Officer
+        - executive-assistant — Executive Assistant
+        - accountant — Accountant
+        - cfo-fpa — CFO & FP&A
+        - legal-counsel — Legal Counsel
+        - product-manager — Product Manager
+        - product-designer — Product Designer
+        - frontend-engineer — Frontend Engineer
+        - backend-engineer — Backend Engineer
+        - devops-sre — DevOps & SRE
+        - qa-engineer — QA Engineer
+        - data-analyst — Data Analyst
+        - marketing-executive — Marketing Executive
+        - social-media-creator — Social Media & Content Creator
+        - product-marketer — Product Marketer
+        - seo-content-marketer — SEO & Content Marketer
+        - performance-marketer — Performance Marketer
+        - sales-ae — Sales Account Executive
+        - sdr-bdr — SDR / Outbound BDR
+        - revops-sales-ops — RevOps & Sales Ops
+        - customer-success — Customer Success Manager
+        - hr-recruiter — HR & Recruiter
+        - business-ops — Business Operations
+    validations:
+      required: true
+
+  - type: input
+    id: secondary-roles
+    attributes:
+      label: Additional Relevant Roles (optional)
+      description: Comma-separated role slugs from roles.json for many-to-many mapping.
+      placeholder: "e.g., cfo-fpa, business-ops"
+
+  - type: dropdown
+    id: risk-level
+    attributes:
+      label: Risk Level
+      description: Highest privilege level required by the skill instructions.
+      options:
+        - read-only
+        - file-write
+        - shell-exec
+        - external-api
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: Tested AI Coding / CLI Agents
+      options:
+        - label: claude-code
+        - label: cursor
+        - label: gemini-cli
+        - label: codex
+        - label: windsurf
+
+  - type: input
+    id: creator-name
+    attributes:
+      label: Creator Display Name
+      placeholder: "Your Name"
+    validations:
+      required: true
+
+  - type: input
+    id: creator-github
+    attributes:
+      label: Creator GitHub Handle (without @)
+      placeholder: "haardikmiglani"
+    validations:
+      required: true
+
+  - type: input
+    id: creator-x
+    attributes:
+      label: Creator X / Twitter Handle (optional, without @)
+      placeholder: "haardikmiglani"
+
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL
+      description: Original repository, blog post, or GitHub profile URL for creator credit.
+      placeholder: "https://github.com/your-handle/your-repo"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 1-Line Outcome Summary (max 140 chars)
+      placeholder: "Cross-check bank statement exports against general ledger CSVs to isolate timing differences and uncoded entries."
+    validations:
+      required: true
+
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Skill Instructions, Guardrails & Example Prompt
+      description: Paste your draft Markdown body (Purpose, When to Use, Instructions, Guardrails, Example Prompt).
+      placeholder: |
+        ## Purpose
+        ...
+        ## When to Use
+        ...
+        ## Instructions
+        1. ...
+        ## Guardrails
+        - ...
+        ## Example Prompt
+        ...
     validations:
       required: true

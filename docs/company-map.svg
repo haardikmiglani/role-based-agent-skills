@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" role="img" aria-label="Company-Wide AI Agent Skills Map across 7 Departments and 25 Roles">
+  <defs>
+    <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="456" rx="16" fill="url(#mapBg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="455" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#60A5FA">COMPANY-WIDE TAXONOMY · 7 DEPARTMENTS × 25 ROLES → 57 SKILLS</text>
+  <text x="36" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Every Team Gets a Curated Starter Pack (Zero Duplication, Many-to-Many Mapped)</text>
+
+  <!-- Row 1: 4 cards (width 272, gap 16, start x=36 => 36 + 272*4 + 16*3 = 1172 -> right margin 28) -->
+  <!-- Card 1: Executive & Strategy -->
+  <g transform="translate(36, 94)">
+    <rect width="270" height="162" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="270" height="4" rx="2" fill="#3B82F6"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Executive</text>
+    <text x="254" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#60A5FA">4 roles · 33</text>
+    <text x="16" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">CEO · CTO · COO · EA</text>
+    <line x1="16" y1="64" x2="254" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">★ Agency Agents (@msitarzewski)</text>
+    <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">★ gstack · C-Level Suite (@alirezarezvani)</text>
+    <text x="16" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">◆ Board PPTX · PDF (@anthropics)</text>
+    <text x="16" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">★ Caveman · ◆ Obsidian (@kepano)</text>
+  </g>
+
+  <!-- Card 2: Finance & Legal -->
+  <g transform="translate(322, 94)">
+    <rect width="270" height="162" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="270" height="4" rx="2" fill="#10B981"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Finance &amp; Legal</text>
+    <text x="254" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#34D399">3 roles · 19</text>
+    <text x="16" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">CPA · CFO/FP&amp;A · Legal</text>
+    <line x1="16" y1="64" x2="254" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">◆ XLSX · PDF · DOCX (@anthropics)</text>
+    <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">◆ Legal &amp; NDA Triage (@anthropics)</text>
+    <text x="16" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">• Ledger Reconciliation Auditor</text>
+    <text x="16" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">• GDPR/SOC 2 &amp; MSA Reviewer</text>
+  </g>
+
+  <!-- Card 3: Engineering & Data -->
+  <g transform="translate(608, 94)">
+    <rect width="270" height="162" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="270" height="4" rx="2" fill="#38BDF8"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Engineering &amp; Data</text>
+    <text x="254" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#38BDF8">5 roles · 25</text>
+    <text x="16" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">FE · BE · SRE · QA · Data</text>
+    <line x1="16" y1="64" x2="254" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">★ ECC (@affaan-m) · @wshobson</text>
+    <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">◆ Cloudflare Security · Trail of Bits</text>
+    <text x="16" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">◆ Hugging Face ML · Supabase RLS</text>
+    <text x="16" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">★ Ponytail · Graphify · Vercel · QA</text>
+  </g>
+
+  <!-- Card 4: Product & Design -->
+  <g transform="translate(894, 94)">
+    <rect width="270" height="162" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="270" height="4" rx="2" fill="#F59E0B"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Product &amp; Design</text>
+    <text x="254" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#FBBF24">2 roles · 19</text>
+    <text x="16" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">PM · Product Designer</text>
+    <line x1="16" y1="64" x2="254" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">★ UI/UX Pro Max (@nextlevelbuilder)</text>
+    <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">★ Grill Me · Impeccable (@pbakaus)</text>
+    <text x="16" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">• Pricing &amp; Packaging Simulator</text>
+    <text x="16" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">• User Interview Synthesizer</text>
+  </g>
+
+  <!-- Row 2: 3 wider cards (width 365, gap 16, start x=36 => 36 + 365*3 + 16*2 = 1163) -->
+  <!-- Card 5: Marketing & Growth -->
+  <g transform="translate(36, 274)">
+    <rect width="365" height="154" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="365" height="4" rx="2" fill="#EC4899"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Marketing</text>
+    <text x="349" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F472B6">5 roles · 21</text>
+    <text x="16" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">CMO · Social Creator · PMM · SEO · Growth</text>
+    <line x1="16" y1="62" x2="349" y2="62" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">◆ Remotion Video (@remotion-dev) + Content Engine</text>
+    <text x="16" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">★ Agency Agents · MarketingSkills · Humanizer</text>
+    <text x="16" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">★ Paid Media (@Ryze-AI-Adgent) · Viral Hook · Battlecards</text>
+  </g>
+
+  <!-- Card 6: Sales & Customer Success -->
+  <g transform="translate(417, 274)">
+    <rect width="365" height="154" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="365" height="4" rx="2" fill="#6366F1"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Sales &amp; CS</text>
+    <text x="349" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#818CF8">4 roles · 23</text>
+    <text x="16" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">Sales AE · SDR/BDR · RevOps · CSM</text>
+    <line x1="16" y1="62" x2="349" y2="62" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">• Pitch Deck Builder · Call Analyzer · Buyer Intent Scorer</text>
+    <text x="16" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">◆ Sales Forecast &amp; Support (@anthropics) · Firecrawl</text>
+    <text x="16" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">• Outbound Sequences · CRM Hygiene · QBR · Ticket Triage</text>
+  </g>
+
+  <!-- Card 7: People & Operations -->
+  <g transform="translate(798, 274)">
+    <rect width="366" height="154" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <rect width="366" height="4" rx="2" fill="#14B8A6"/>
+    <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">People &amp; Ops</text>
+    <text x="350" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#2DD4BF">2 roles · 16</text>
+    <text x="16" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">HR &amp; Recruiter · Business Operations</text>
+    <line x1="16" y1="62" x2="350" y2="62" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">◆ Support &amp; People Ops · PDF Workflows (@anthropics)</text>
+    <text x="16" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">• Interview Rubric Builder · 30-60-90 Onboarding Plan</text>
+    <text x="16" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">• SaaS Vendor TCO Evaluator · ◆ Obsidian Ops (@kepano)</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "executive",
+    "name": "Executive",
+    "short_name": "Executive",
+    "description": "Board narratives, quarterly OKR alignment, technology strategy, operational SOPs, and executive briefing automation.",
+    "order": 1
+  },
+  {
+    "slug": "finance-legal",
+    "name": "Finance & Legal",
+    "short_name": "Finance",
+    "description": "General ledger reconciliation, month-end close checks, SaaS runway modeling, contract redlines, and compliance gap audits.",
+    "order": 2
+  },
+  {
+    "slug": "product-design",
+    "name": "Product & Design",
+    "short_name": "Product",
+    "description": "PRD specification drafting, user interview synthesis, accessibility audits, and design token governance.",
+    "order": 3
+  },
+  {
+    "slug": "engineering-data",
+    "name": "Engineering & Data",
+    "short_name": "Engineering",
+    "description": "Architecture decision records, performance profiling, API contract safety, incident postmortems, QA matrices, and SQL audits.",
+    "order": 4
+  },
+  {
+    "slug": "marketing-growth",
+    "name": "Marketing",
+    "short_name": "Marketing",
+    "description": "Go-to-market launch playbooks, social content creation, technical SEO briefs, paid acquisition ROAS diagnostics, and multi-channel repurposing.",
+    "order": 5
+  },
+  {
+    "slug": "sales-cs",
+    "name": "Sales & CS",
+    "short_name": "Sales & CS",
+    "description": "Enterprise MEDDPICC deal qualification, pitch decks, call analysis, buyer intent scoring, QBRs, and renewal risk detection.",
+    "order": 6
+  },
+  {
+    "slug": "people-ops",
+    "name": "People & Ops",
+    "short_name": "People & Ops",
+    "description": "Structured hiring rubrics, 30-60-90 onboarding plans, SaaS vendor procurement evaluations, and cross-functional process playbooks.",
+    "order": 7
+  }
+]

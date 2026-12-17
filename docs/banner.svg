@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Business Agent Skills — 57 Audited AI Agent Skills for 25 Business Roles">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F1E"/>
+      <stop offset="55%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.6"/>
+
+  <!-- Left Editorial Content -->
+  <text x="56" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.5" fill="#60A5FA">HAARDIKMIGLANI / ROLE-BASED-AGENT-SKILLS · OPEN SOURCE MIT</text>
+  <text x="56" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#F8FAFC" letter-spacing="-1">Business Agent Skills</text>
+  <text x="56" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#E2E8F0">Role-based AI Agent Skills for every department in a modern company.</text>
+  <text x="56" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#94A3B8">Claude Code · Cursor · Gemini CLI · OpenAI Codex · Windsurf</text>
+
+  <!-- KPI Stat Strip -->
+  <g transform="translate(56, 214)">
+    <rect width="136" height="58" rx="8" fill="#0F172A" fill-opacity="0.78" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#F8FAFC">57</text>
+    <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Audited Skills</text>
+
+    <rect x="148" width="154" height="58" rx="8" fill="#0F172A" fill-opacity="0.78" stroke="#065F46" stroke-width="1"/>
+    <text x="164" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#34D399">33</text>
+    <text x="164" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#A7F3D0">Viral &amp; Official</text>
+
+    <rect x="314" width="136" height="58" rx="8" fill="#0F172A" fill-opacity="0.78" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="330" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#F8FAFC">25</text>
+    <text x="330" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Company Roles</text>
+
+    <rect x="462" width="142" height="58" rx="8" fill="#0F172A" fill-opacity="0.78" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="478" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#60A5FA">28</text>
+    <text x="478" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Credited Owners</text>
+  </g>
+
+  <!-- Bottom Accent Link -->
+  <rect x="56" y="292" width="44" height="3.5" rx="1.75" fill="url(#accent)"/>
+  <text x="112" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">WWW.HAARDIK.IN/TOOLS/AGENT-SKILLS · NPX ROLE-SKILLS · ZERO-DEP CLI</text>
+
+  <!-- Right Featured Owners & Packs Matrix -->
+  <g transform="translate(730, 34)">
+    <rect width="418" height="252" rx="12" fill="#0B1325" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#60A5FA">FEATURED HIGH-STAR OWNERS &amp; OFFICIAL PACKS</text>
+    <line x1="22" y1="43" x2="396" y2="43" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="22" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">ECC · agency-agents</text>
+    <text x="396" y="71" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">@affaan-m · @msitarzewski</text>
+
+    <text x="22" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">ui-ux-pro-max · agents</text>
+    <text x="396" y="100" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">@nextlevelbuilder · @wshobson</text>
+
+    <text x="22" y="129" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">docs + legal + support</text>
+    <text x="396" y="129" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#34D399">@anthropics (Official)</text>
+
+    <text x="22" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">security · ml · postgres</text>
+    <text x="396" y="158" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#34D399">@cloudflare · @huggingface · @supabase</text>
+
+    <text x="22" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">gstack · superpowers</text>
+    <text x="396" y="187" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">@garrytan · @obra · @alirezarezvani</text>
+
+    <text x="22" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#F8FAFC">ponytail · graphify</text>
+    <text x="396" y="216" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">@DietrichGebert · @Graphify-Labs</text>
+
+    <line x1="22" y1="229" x2="396" y2="229" stroke="#1E293B" stroke-width="1"/>
+    <text x="22" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">+ @vercel-labs, @trailofbits &amp; 24 skills by @haardikmiglani</text>
+  </g>
+</svg>
