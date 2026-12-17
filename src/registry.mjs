@@ -34,7 +34,7 @@ export function assertTrustedRegistryUrl(rawUrl) {
 
 function buildFetchOptions() {
   const options = {
-    headers: { 'User-Agent': 'role-skills-cli/1.0.3' },
+    headers: { 'User-Agent': 'role-skills-cli/1.0.4' },
     redirect: 'error',
   };
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {

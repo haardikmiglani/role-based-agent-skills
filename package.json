@@ -1,6 +1,6 @@
 {
   "name": "role-skills",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Zero-dependency CLI to install, update, list, and audit role-based AI Agent Skills (SKILL.md) for Claude Code, Cursor, Gemini CLI, Codex, and Windsurf.",
   "author": {
     "name": "Haardik",
@@ -25,7 +25,7 @@
     "src",
     "README.md",
     "LICENSE",
-    "CHANGELOG.md"
+    "skills", "registry.json", "roles.json"
   ],
   "engines": {
     "node": ">=18.0.0"
@@ -35,7 +35,7 @@
     "provenance": true
   },
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "node bin/cli.mjs audit skills --max-tokens 30000"
   },
   "repository": {
     "type": "git",

@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
@@ -11,7 +12,7 @@ import {
 import { runAudit } from './audit.mjs';
 import { loadRegistryAndRoles, loadSkillMarkdown } from './registry.mjs';
 
-export const CLI_VERSION = '1.0.3';
+export const CLI_VERSION = '1.0.4';
 
 export const HELP_TEXT = `role-skills v${CLI_VERSION} — Role-Based AI Agent Skills CLI
 
@@ -83,7 +84,7 @@ export function parseCliArgs(argv) {
       all: values.all,
       agent: values.agent,
       dryRun: values['dry-run'],
-      registry: values.registry,
+      registry: values.registry ?? fileURLToPath(new URL('..', import.meta.url)),
       maxTokens,
       json: values.json,
       help: values.help,
