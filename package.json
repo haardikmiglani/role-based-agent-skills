@@ -39,7 +39,7 @@
     "test": "node --test scripts/registry-lib.test.mjs && npx --yes tsx --test src/utils/directory.test.ts"
   },
   "dependencies": {
-    "@google/genai": "^2.4.0",
+    "@google/genai": "^3.9.0",
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-react": "^6.1.1",
     "lucide-react": "^1.89.0",
