@@ -1,5 +1,7 @@
 ---
-name: "Blameless Incident Postmortem & Runbook Builder"
+name: "incident-postmortem-writer"
+description: "Use when incident logs need a blameless postmortem. Return a UTC timeline, customer impact and actions with owners."
+display_name: "Blameless Incident Postmortem & Runbook Builder"
 slug: "incident-postmortem-writer"
 source_type: "role-native"
 highlights: "Parses raw war-room logs into UTC timelines, exact TTD/TTM/TTR metrics, systemic root-cause trees, and customer-safe RCA memos."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Turn chaotic incident timelines and log snippets into disciplined, blameless postmortems that expose systemic failure modes, eliminate repeat outages, and produce clean customer communications.
+Return a UTC timeline, customer impact and actions with owners. Keep causal claims provisional until linked to an event or trace.
 
 ## When to Use
 

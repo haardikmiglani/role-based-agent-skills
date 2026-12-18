@@ -1,5 +1,7 @@
 ---
-name: "MarketingSkills (SaaS CRO & Growth)"
+name: "marketingskills-cro"
+description: "Use when a landing page or funnel needs a conversion experiment. Return one hypothesis per friction point with audience, metric and stop rule."
+display_name: "MarketingSkills (SaaS CRO & Growth)"
 slug: "marketingskills-cro"
 source_type: "curated-upstream"
 upstream_repo: "coreyhaines31/marketingskills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Replace vague "add a stronger CTA and social proof" marketing advice with concrete, high-leverage SaaS growth mechanics. Grounded in Corey Haines's `coreyhaines31/marketingskills`, this skill equips marketers, PMs, and AEs to diagnose conversion leaks, engineer defensible programmatic SEO pages, sharpen positioning copy, and optimize pricing pages directly against live code or page exports.
+Return one hypothesis per friction point with audience, metric and stop rule. Without conversion counts, label upside unquantified.
 
 ## When to Use
 

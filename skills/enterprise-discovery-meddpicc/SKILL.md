@@ -1,5 +1,7 @@
 ---
-name: "Enterprise Deal Qualification & MEDDPICC Coach"
+name: "enterprise-discovery-meddpicc"
+description: "Use when an enterprise opportunity needs MEDDPICC qualification. Return a scorecard with buyer quotes, gaps and next questions."
+display_name: "Enterprise Deal Qualification & MEDDPICC Coach"
 slug: "enterprise-discovery-meddpicc"
 source_type: "role-native"
 highlights: "Audits call transcripts against all 8 MEDDPICC pillars citing verbatim buyer quotes to kill happy-ears pipeline forecasting."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Eliminate happy-ears pipeline forecasting by rigorously scoring enterprise deals against real buyer evidence—surfacing unverified economic buyers, vague pain, and procurement blockers weeks before quarter-end.
+Return a scorecard with buyer quotes, gaps and next questions. Leave an economic buyer unconfirmed without evidence of budget authority.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "Cloudflare Security Audit"
+name: "cloudflare-security-audit"
+description: "Use when a team needs a defensive review of its Cloudflare configuration. Return a control checklist with configuration evidence, owner and remediation."
+display_name: "Cloudflare Security Audit"
 slug: "cloudflare-security-audit"
 source_type: "official-vendor"
 upstream_repo: "cloudflare/security-audit-skill"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Cloudflare Security Audit
 
 ## Purpose
-Execute a structured, multi-phase security assessment that maps trust boundaries first, hunts high-impact vulnerabilities across isolated focus areas, and independently verifies every candidate finding to eliminate false positives.
+
+Return a control checklist with configuration evidence, owner and remediation. Mark inaccessible settings unverified.
 
 ## When to Use
 - Before shipping public APIs, authentication changes, payment flows, or multi-tenant authorization rules.

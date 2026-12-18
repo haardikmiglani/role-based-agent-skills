@@ -1,5 +1,7 @@
 ---
-name: "Trail of Bits Security Audit"
+name: "trailofbits-security-audit"
+description: "Use when a code owner needs a defensive review of trust boundaries. Return a map of protected operations, intended checks and evidence gaps."
+display_name: "Trail of Bits Security Audit"
 slug: "trailofbits-security-audit"
 source_type: "official-vendor"
 upstream_repo: "trailofbits/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Catch real exploitable vulnerabilities instead of generating noisy, generic OWASP checklists. Grounded in Trail of Bits's official security skills (`trailofbits/skills`), this workflow applies professional audit methodology—attack-surface entry-point analysis, insecure-defaults detection, and git-diff security review—so engineering, SRE, and legal/compliance teams ship hardened code.
+Return a map of protected operations, intended checks and evidence gaps. Separate verified controls from assumptions.
 
 ## When to Use
 

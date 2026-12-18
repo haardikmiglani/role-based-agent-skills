@@ -1,5 +1,7 @@
 ---
-name: "Ponytail (Lazy Senior Dev)"
+name: "ponytail"
+description: "Use when a small request is turning into a large implementation. Return the simplest viable change and a check proving it works."
+display_name: "Ponytail (Lazy Senior Dev)"
 slug: "ponytail"
 source_type: "curated-upstream"
 upstream_repo: "DietrichGebert/ponytail"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop coding agents from solving a 15-line problem with 400 lines of strategy patterns, dependency injection containers, and single-use helper files. Adapted from `DietrichGebert/ponytail`, this skill injects a disciplined senior-engineer bias toward deletion, reuse, and minimal diffs across planning, PR review, and debt audits.
+Return the simplest viable change and a check proving it works. Stop at configuration if it meets every acceptance criterion.
 
 ## When to Use
 

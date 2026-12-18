@@ -1,5 +1,7 @@
 ---
-name: "Social Media Content Creator Engine"
+name: "social-media-content-engine"
+description: "Use when a launch brief needs platform-specific posts. Return drafts by channel with an audience, proof point and CTA."
+display_name: "Social Media Content Creator Engine"
 slug: "social-media-content-engine"
 source_type: "role-native"
 highlights: "Turns launches, customer wins, or founder memos into platform-native X threads, LinkedIn carousels, and Reels/Shorts scripts with hook scoring."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop cross-posting the exact same robotic announcement paragraph across every social feed where it dies at 80 impressions. This skill transforms raw company signal (changelogs, customer stories, metrics, call transcripts, founder voice memos) into genuinely platform-native X/Twitter threads, LinkedIn carousels/text posts, and 30–60 second Reels/Shorts/TikTok scripts engineered for thumb-stop retention.
+Return drafts by channel with an audience, proof point and CTA. Hold any claim missing a publishable source.
 
 ## When to Use
 

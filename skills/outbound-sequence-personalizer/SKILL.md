@@ -1,5 +1,7 @@
 ---
-name: "Outbound Sequence Personalizer"
+name: "outbound-sequence-personalizer"
+description: "Use when prospect research needs a personalized outbound sequence. Return drafts by channel with a sourced opening and one ask."
+display_name: "Outbound Sequence Personalizer"
 slug: "outbound-sequence-personalizer"
 source_type: "role-native"
 primary_role: "sdr-bdr"
@@ -40,7 +42,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Write concise, research-backed multi-channel outbound sequences (email, LinkedIn voice/text note, and 20-second cold-call opener) that earn replies from busy executives by pairing a concrete company trigger with a sharp business hypothesis.
+Return drafts by channel with a sourced opening and one ask. Exclude opted-out contacts and leave messages unsent.
 
 ## When to Use
 

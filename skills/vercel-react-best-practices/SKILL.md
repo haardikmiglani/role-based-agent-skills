@@ -1,5 +1,7 @@
 ---
-name: "Vercel React & Next.js Best Practices"
+name: "vercel-react-best-practices"
+description: "Use when a React or Next.js screen needs a performance review. Return a ranked list of waterfalls and bundle costs with file references."
+display_name: "Vercel React & Next.js Best Practices"
 slug: "vercel-react-best-practices"
 source_type: "official-vendor"
 upstream_repo: "vercel-labs/agent-skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Ship sub-second React and Next.js interfaces by eliminating the exact performance bottlenecks Vercel engineers audit on production apps. Built on `vercel-labs/agent-skills`, this skill prioritizes impact-ranked fixes—starting with request waterfalls and bundle size before micro-optimizations—so frontend teams measurably improve LCP, INP, and user responsiveness.
+Return a ranked list of waterfalls and bundle costs with file references. Measure the same route before claiming a speedup.
 
 ## When to Use
 

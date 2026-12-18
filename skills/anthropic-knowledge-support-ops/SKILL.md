@@ -1,5 +1,7 @@
 ---
-name: "Anthropic Support & People Ops"
+name: "anthropic-knowledge-support-ops"
+description: "Use when a support case needs an engineering handoff or KB draft. Return reproduction steps, expected and observed behavior and a redacted reply."
+display_name: "Anthropic Support & People Ops"
 slug: "anthropic-knowledge-support-ops"
 source_type: "official-vendor"
 upstream_repo: "anthropics/knowledge-work-plugins"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Anthropic Support & People Ops
 
 ## Purpose
-Streamline customer support, Customer Success, and internal People/EA operations by triaging incoming requests, packaging reproducible escalations, drafting accurate replies grounded in policy docs, and turning solved issues into reusable knowledge base entries.
+
+Return reproduction steps, expected and observed behavior and a redacted reply. Keep an unverified cause out of the reply.
 
 ## When to Use
 - When triaging high-priority customer escalations that need crisp handoff briefs for Engineering or Product.

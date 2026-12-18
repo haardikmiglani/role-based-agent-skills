@@ -1,5 +1,7 @@
 ---
-name: "Social Viral Hook & Analytics Auditor"
+name: "social-viral-hook-analyzer"
+description: "Use when post analytics need a hook retention comparison. Return a ranked table of opening lines, sample size and retention window."
+display_name: "Social Viral Hook & Analytics Auditor"
 slug: "social-viral-hook-analyzer"
 source_type: "role-native"
 highlights: "Audits X, LinkedIn, and Reels/Shorts analytics CSVs to isolate winning hook archetypes, 3-second hold-rate drop-offs, and dead content formats."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop guessing what your audience wants based on vanity likes. This skill audits real platform analytics exports (X, LinkedIn, YouTube Studio, Instagram/TikTok) to isolate the exact hook structures, formats, and topics that drive **saves, shares, completion rate, and qualified profile/link clicks**—and ruthlessly cuts low-signal formats burning creator hours.
+Return a ranked table of opening lines, sample size and retention window. Compare only matching formats and time windows.
 
 ## When to Use
 

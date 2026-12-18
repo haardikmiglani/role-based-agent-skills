@@ -1,5 +1,7 @@
 ---
-name: "Firecrawl Live Web & Prospect Intel"
+name: "firecrawl-web-intel"
+description: "Use when public company pages need structured research with Firecrawl. Return dated facts with canonical URLs and supporting excerpts."
+display_name: "Firecrawl Live Web & Prospect Intel"
 slug: "firecrawl-web-intel"
 source_type: "official-vendor"
 upstream_repo: "firecrawl/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Give sales, marketing, and operations agents reliable live web intelligence instead of hallucinated company facts or stale training-cutoff assumptions. Based on Firecrawl's official `firecrawl/skills`, this workflow picks the lowest-cost Firecrawl primitive (`search`, `map`, `scrape`, `crawl`, or structured JSON `extract`) to turn live JS-rendered websites into clean, citation-backed Markdown and JSON.
+Return dated facts with canonical URLs and supporting excerpts. Mark inaccessible pages as gaps and respect access limits.
 
 ## When to Use
 

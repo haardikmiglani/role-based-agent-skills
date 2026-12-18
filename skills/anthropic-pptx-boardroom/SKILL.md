@@ -1,5 +1,7 @@
 ---
-name: "Anthropic PPTX Boardroom Decks"
+name: "anthropic-pptx-boardroom"
+description: "Use when a briefing needs an editable PowerPoint deck. Return a slide outline keyed to decisions and a PPTX when supported."
+display_name: "Anthropic PPTX Boardroom Decks"
 slug: "anthropic-pptx-boardroom"
 source_type: "official-vendor"
 upstream_repo: "anthropics/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Deliver presentation-ready `.pptx` files that open cleanly in PowerPoint, Keynote, and Google Slides without overlapping text boxes, wall-of-text bullets, or broken slide masters. Grounded in Anthropic's official `pptx` skill from `anthropics/skills`, this workflow pairs programmatic deck generation (`pptxgenjs` / `python-pptx` / OOXML) with mandatory rendered-slide visual QA.
+Return a slide outline keyed to decisions and a PPTX when supported. Flag any slide whose source data or rendered layout remains unchecked.
 
 ## When to Use
 

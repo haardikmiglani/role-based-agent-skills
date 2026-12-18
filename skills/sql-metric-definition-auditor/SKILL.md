@@ -1,5 +1,7 @@
 ---
-name: "SQL Metric Logic & Funnel Query Auditor"
+name: "sql-metric-definition-auditor"
+description: "Use when a SQL metric disagrees across reports. Return a metric contract with grain, filters, timezone and a tie-out query."
+display_name: "SQL Metric Logic & Funnel Query Auditor"
 slug: "sql-metric-definition-auditor"
 source_type: "role-native"
 highlights: "Catches many-to-many join fan-outs, UTC timezone drift, survivorship bias, and denominator leaks across dbt and BI SQL models."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Eliminate silent dashboard errors by auditing SQL queries and dbt transformations for subtle join fan-outs, timezone drift, filter leaks, and denominator mismatches before executive decisions rely on them.
+Return a metric contract with grain, filters, timezone and a tie-out query. Compare distinct keys before and after joins to isolate fan-out.
 
 ## When to Use
 

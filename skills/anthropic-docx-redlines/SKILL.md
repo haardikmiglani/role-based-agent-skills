@@ -1,5 +1,7 @@
 ---
-name: "Anthropic DOCX Legal Redlines"
+name: "anthropic-docx-redlines"
+description: "Use when counsel needs tracked edits in a DOCX agreement. Return a copy with tracked edits and a clause log."
+display_name: "Anthropic DOCX Legal Redlines"
 slug: "anthropic-docx-redlines"
 source_type: "official-vendor"
 upstream_repo: "anthropics/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Counterparty counsel will immediately reject a contract returned as a pasted markdown summary or a silently overwritten Word file without Tracked Changes. Based on Anthropic's official `docx` skill in `anthropics/skills`, this workflow manipulates Word OpenXML (`word/document.xml`, `word/comments.xml`) directly so every clause edit appears as genuine Microsoft Word Tracked Changes (`<w:ins>` / `<w:del>`) with attributed margin comments.
+Return a copy with tracked edits and a clause log. If revisions cannot be preserved, supply proposed text keyed to section numbers.
 
 ## When to Use
 
