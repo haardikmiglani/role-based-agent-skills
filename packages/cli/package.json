@@ -18,13 +18,16 @@
     }
   },
   "bin": {
-    "roles-skills": "./bin/cli.mjs"
+    "roles-skills": "bin/cli.mjs"
   },
   "files": [
     "bin",
     "src",
     "README.md",
-    "skills", "registry.json", "roles.json", "LICENSE",
+    "skills",
+    "registry.json",
+    "roles.json",
+    "LICENSE",
     "CHANGELOG.md"
   ],
   "engines": {
@@ -38,7 +41,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/haardikmiglani/role-based-agent-skills.git",
+    "url": "git+https://github.com/haardikmiglani/role-based-agent-skills.git",
     "directory": "packages/cli"
   },
   "homepage": "https://www.haardik.in/tools/agent-skills",
