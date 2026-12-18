@@ -1,5 +1,7 @@
 ---
-name: "Anthropic Weighted Sales Forecast"
+name: "anthropic-sales-forecast"
+description: "Use when a CRM export needs a commit and upside forecast. Return a forecast by period and category with deal IDs."
+display_name: "Anthropic Weighted Sales Forecast"
 slug: "anthropic-sales-forecast"
 source_type: "official-vendor"
 upstream_repo: "anthropics/knowledge-work-plugins"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop walking into board and executive forecast calls with gut-feel spreadsheet guesses that miss the quarter by 35%. Grounded in Anthropic's official `sales/skills/forecast` workflow in `anthropics/knowledge-work-plugins`, this skill applies evidence-weighted pipeline math, historical stage conversion rates, and slip-risk penalties to produce an executive-grade quarterly forecast.
+Return a forecast by period and category with deal IDs. Count each opportunity once and isolate deals missing currency or close date.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "Anthropic XLSX Financial Modeler"
+name: "anthropic-xlsx-finance"
+description: "Use when a financial workbook needs formula edits or reconciliation. Return a workbook copy and changed-cell log."
+display_name: "Anthropic XLSX Financial Modeler"
 slug: "anthropic-xlsx-finance"
 source_type: "official-vendor"
 upstream_repo: "anthropics/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Generate real, living Excel workbooks that CFOs and auditors actually trust—never static value dumps where changing one growth assumption fails to recalculate downstream tabs. Based on Anthropic's official `xlsx` skill in `anthropics/skills`, this workflow enforces formula-first workbook architecture, institutional color/number formatting, and mandatory LibreOffice formula verification.
+Return a workbook copy and changed-cell log. If recalculation is unavailable, label cached totals unverified and include a tie-out formula.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "Playwright Flake-Free E2E Automation"
+name: "playwright-e2e-automation"
+description: "Use when a user journey needs a repeatable Playwright test. Return a runnable spec with isolated state and visible assertions."
+display_name: "Playwright Flake-Free E2E Automation"
 slug: "playwright-e2e-automation"
 source_type: "curated-upstream"
 upstream_repo: "testdino-hq/playwright-skill"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Eliminate brittle, slow E2E suites that engineers mute or skip because tests flake every second CI run. Grounded in `testdino-hq/playwright-skill`, this skill enforces production Playwright patterns—accessible locators, auto-retrying web-first assertions, isolated browser contexts, and structured trace triage—so QA and engineering teams trust every green build.
+Return a runnable spec with isolated state and visible assertions. Replace fixed waits with a locator or a specific response condition.
 
 ## When to Use
 

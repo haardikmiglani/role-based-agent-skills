@@ -1,5 +1,7 @@
 ---
-name: "Customer Support Ticket Triager & VoC Digest"
+name: "customer-support-ticket-triager"
+description: "Use when a ticket backlog needs severity and duplicate triage. Return clusters with ticket IDs, impact, owner and next response."
+display_name: "Customer Support Ticket Triager & VoC Digest"
 slug: "customer-support-ticket-triager"
 source_type: "role-native"
 primary_role: "customer-success"
@@ -41,7 +43,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Transform raw support ticket exports (Zendesk, Intercom, Freshdesk, Linear, Jira Service Management) into structured root-cause clusters weighted by customer ARR, SLA urgency, and churn risk—bridging Customer Success, Product, and QA without manual tagging marathons.
+Return clusters with ticket IDs, impact, owner and next response. Keep separate incidents when symptoms match but onset differs.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "GDPR & SOC 2 Compliance Gap Auditor"
+name: "privacy-compliance-gap-audit"
+description: "Use when data flows need comparison with privacy commitments. Return a data-flow register with purpose, retention and evidence gaps."
+display_name: "GDPR & SOC 2 Compliance Gap Auditor"
 slug: "privacy-compliance-gap-audit"
 source_type: "role-native"
 highlights: "Audits actual repo code, infra configs, and privacy policies side-by-side against SOC 2 Trust Services Criteria and GDPR deletion rules."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Bridge Legal and Engineering by auditing actual code, infrastructure definitions, and written policies side-by-side to pinpoint concrete SOC 2 and GDPR compliance gaps before an external auditor arrives.
+Return a data-flow register with purpose, retention and evidence gaps. Escalate undocumented transfers for legal review.
 
 ## When to Use
 

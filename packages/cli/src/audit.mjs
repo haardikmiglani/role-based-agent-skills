@@ -150,7 +150,7 @@ export function auditSkillContent(filePath, rawContent) {
   return {
     file: filePath,
     slug: frontmatter?.slug || path.basename(path.dirname(filePath)),
-    name: frontmatter?.name || '(unnamed skill)',
+    name: frontmatter?.display_name || frontmatter?.name || '(unnamed skill)',
     risk_level: frontmatter?.risk_level || 'unknown',
     token_count,
     word_count,

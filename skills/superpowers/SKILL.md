@@ -1,5 +1,7 @@
 ---
-name: "Superpowers (Spec-Driven TDD)"
+name: "superpowers"
+description: "Use when a feature needs a test-first implementation plan. Return an acceptance test, minimal implementation and test result for each behavior."
+display_name: "Superpowers (Spec-Driven TDD)"
 slug: "superpowers"
 source_type: "curated-upstream"
 upstream_repo: "obra/superpowers"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Prevent coding agents from charging straight into sprawling, untested edits that drift away from the actual requirement. Modeled on Jesse Vincent's `obra/superpowers` methodology, this skill imposes a strict four-phase engineering loop—Brainstorming, Spec & Plan, Red-Green-Refactor TDD, and Two-Stage Review—so multi-hour agent sessions ship reliable, maintainable code.
+Return an acceptance test, minimal implementation and test result for each behavior. Confirm the initial failure matches the intended gap.
 
 ## When to Use
 

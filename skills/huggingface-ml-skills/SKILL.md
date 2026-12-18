@@ -1,5 +1,7 @@
 ---
-name: "Hugging Face ML & Data Skills"
+name: "huggingface-ml-skills"
+description: "Use when a Hugging Face dataset or model needs reproducible evaluation. Return a run manifest with revisions, split, seed and metric."
+display_name: "Hugging Face ML & Data Skills"
 slug: "huggingface-ml-skills"
 source_type: "official-vendor"
 upstream_repo: "huggingface/skills"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Hugging Face ML & Data Skills
 
 ## Purpose
-Bring disciplined ML engineering and data evaluation workflows to AI product teams—enabling Data Analysts, Engineers, and CTOs to inspect Hub datasets, run reproducible model evals, and compare open-weight vs. hosted models with transparent quality and cost metrics.
+
+Return a run manifest with revisions, split, seed and metric. Withhold comparisons across overlapping train and test samples.
 
 ## When to Use
 - When evaluating open-weight models or fine-tuned checkpoints against a golden business benchmark.

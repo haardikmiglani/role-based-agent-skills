@@ -1,5 +1,7 @@
 ---
-name: "Supabase Postgres & RLS Skills"
+name: "supabase-postgres-skills"
+description: "Use when a Supabase schema or RLS change needs review. Return a migration plan with allowed and denied cases per role."
+display_name: "Supabase Postgres & RLS Skills"
 slug: "supabase-postgres-skills"
 source_type: "official-vendor"
 upstream_repo: "supabase/agent-skills"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Supabase Postgres & RLS Skills
 
 ## Purpose
-Build secure, high-performance Postgres and Supabase backends by enforcing Row-Level Security (RLS) on every exposed table, writing reversible SQL migrations, indexing foreign keys and policy predicates, and wiring SSR authentication cleanly.
+
+Return a migration plan with allowed and denied cases per role. Withhold rollout until cross-tenant isolation has a test.
 
 ## When to Use
 - When designing new multi-tenant Postgres schemas, SQL migrations, or Supabase Edge Functions.

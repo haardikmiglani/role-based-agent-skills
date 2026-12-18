@@ -1,5 +1,7 @@
 ---
-name: "Karpathy LLM Coding Guidelines"
+name: "karpathy-coding-guidelines"
+description: "Use when a coding request risks unrelated refactors or hidden assumptions. Return the smallest patch and a verification step per requirement."
+display_name: "Karpathy LLM Coding Guidelines"
 slug: "karpathy-coding-guidelines"
 source_type: "curated-upstream"
 upstream_repo: "forrestchang/andrej-karpathy-skills"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Directly counter the four most expensive LLM coding failure modes highlighted by Andrej Karpathy: guessing silently on ambiguous specs, writing bloated speculative code, modifying unrelated lines in untouched files, and declaring victory without objective verification. Based on `forrestchang/andrej-karpathy-skills`, this lightweight skill keeps every engineering turn predictable and auditable.
+Return the smallest patch and a verification step per requirement. Surface ambiguous behavior before changing a public interface.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "User Interview & Usability Insight Synthesizer"
+name: "user-interview-synthesizer"
+description: "Use when research transcripts need a theme and evidence matrix. Return themes with anonymized quotes, participant counts and counterexamples."
+display_name: "User Interview & Usability Insight Synthesizer"
 slug: "user-interview-synthesizer"
 source_type: "role-native"
 highlights: "Separates observed user friction from polite hypothetical feature wishes across discovery transcripts with verbatim quote provenance."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Distill hours of qualitative customer interviews and usability sessions into evidence-backed themes, separating observed behavior from polite hypothetical feature requests.
+Return themes with anonymized quotes, participant counts and counterexamples. Count repeated mentions by one speaker once per theme.
 
 ## When to Use
 

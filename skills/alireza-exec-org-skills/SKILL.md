@@ -1,5 +1,7 @@
 ---
-name: "C-Level & Org Strategy Suite"
+name: "alireza-exec-org-skills"
+description: "Use when quarterly OKRs compete for the same budget. Return a ranked decision memo with cost, accountable executive and displaced goal."
+display_name: "C-Level & Org Strategy Suite"
 slug: "alireza-exec-org-skills"
 source_type: "curated-upstream"
 upstream_repo: "alirezarezvani/claude-skills"
@@ -26,7 +28,8 @@ updated_at: "2026-12-13"
 # C-Level & Org Strategy Suite
 
 ## Purpose
-Equip founders, CFOs, Product Managers, Growth leaders, and RevOps teams with structured, board-grade operating frameworks that connect capital allocation, unit economics, product bets, and go-to-market execution into one coherent plan.
+
+Return a ranked decision memo with cost, accountable executive and displaced goal. Mark unfunded priorities as proposals.
 
 ## When to Use
 - During quarterly OKR planning, annual budgeting, or monthly executive business reviews (EBRs).

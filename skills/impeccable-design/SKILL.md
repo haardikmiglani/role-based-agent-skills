@@ -1,5 +1,7 @@
 ---
-name: "Impeccable (Anti-AI-Slop Design)"
+name: "impeccable-design"
+description: "Use when a rendered UI needs visual hierarchy and interaction polish. Return a prioritized screen critique with a specific change and visual check per issue."
+display_name: "Impeccable (Anti-AI-Slop Design)"
 slug: "impeccable-design"
 source_type: "curated-upstream"
 upstream_repo: "pbakaus/impeccable"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop shipping unmistakable "AI-generated" interfaces plagued by purple-gradient hero boxes, generic Inter defaults, card-inside-card nesting, emoji bullet lists, and 5-badge pill soups. Adapted from Paul Bakaus's `pbakaus/impeccable`, this skill gives product designers, frontend engineers, and marketers a concrete design-director command vocabulary to turn rough screens into calm, intentional, production-grade software.
+Return a prioritized screen critique with a specific change and visual check per issue. Separate observed defects from untested breakpoints.
 
 ## When to Use
 

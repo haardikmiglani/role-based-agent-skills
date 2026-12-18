@@ -14,7 +14,9 @@ Great skills are **concrete, token-efficient, and safe**:
 
 ```yaml
 ---
-name: "Readable Skill Display Name"
+name: "your-skill-slug"
+description: "Use when a ledger export needs matching. Return matched IDs and unresolved entries."
+display_name: "Readable Skill Display Name"
 slug: "your-skill-slug"
 primary_role: "accountant"
 roles: ["accountant", "cfo-fpa"]

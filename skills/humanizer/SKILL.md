@@ -1,5 +1,7 @@
 ---
-name: "Humanizer (Anti-AI-Writing)"
+name: "humanizer"
+description: "Use when a draft needs a natural editorial rewrite. Return revised copy and a list of claims needing verification."
+display_name: "Humanizer (Anti-AI-Writing)"
 slug: "humanizer"
 source_type: "curated-upstream"
 upstream_repo: "blader/humanizer"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Readers immediately distrust founder memos, SEO articles, and sales emails that sound like raw LLM output ("delve into the evolving tapestry of...", "it's not just X — it's Y"). Built from Siqi Chen's `blader/humanizer` (grounded in Wikipedia's *Signs of AI Writing* catalog), this skill audits and rewrites business prose against 24+ specific structural and lexical tells.
+Return revised copy and a list of claims needing verification. Preserve quotations verbatim and flag unattributed statistics.
 
 ## When to Use
 
