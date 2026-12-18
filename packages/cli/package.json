@@ -1,6 +1,6 @@
 {
   "name": "roles-skills",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Zero-dependency CLI to install, update, list, and audit role-based AI Agent Skills (SKILL.md) for Claude Code, Cursor, Gemini CLI, Codex, and Windsurf.",
   "author": {
     "name": "Haardik",
