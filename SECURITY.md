@@ -4,10 +4,10 @@
 
 | Package / Component | Supported Versions |
 | :--- | :--- |
-| `role-skills` CLI (`packages/cli`) | `1.x` (latest) |
+| `roles-skills` CLI (`packages/cli`) | `1.x` (latest) |
 | Repository Registry & `SKILL.md` Catalog | `main` branch |
 
-## Security Architecture (`role-skills` CLI)
+## Security Architecture (`roles-skills` CLI)
 
 - **Zero Runtime Dependencies**: Uses only Node.js built-ins (`node:fs/promises`, `node:path`, `node:util`, global `fetch`).
 - **No Lifecycle Install Scripts**: Contains zero `preinstall`, `install`, or `postinstall` hooks.
@@ -21,7 +21,7 @@ npm audit signatures
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in `role-skills`, a `SKILL.md` playbook, or the build pipeline:
+If you discover a security vulnerability in `roles-skills`, a `SKILL.md` playbook, or the build pipeline:
 
 1. **Do not** open a public GitHub issue containing exploit details.
 2. Report it privately using GitHub Security Advisories at `https://github.com/haardikmiglani/role-based-agent-skills/security/advisories/new`.

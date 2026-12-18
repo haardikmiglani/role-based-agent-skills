@@ -1,5 +1,5 @@
 {
-  "name": "role-skills",
+  "name": "roles-skills",
   "version": "1.0.5",
   "description": "Zero-dependency CLI to install, update, list, and audit role-based AI Agent Skills (SKILL.md) for Claude Code, Cursor, Gemini CLI, Codex, and Windsurf.",
   "author": {
@@ -18,7 +18,7 @@
     }
   },
   "bin": {
-    "role-skills": "./bin/cli.mjs"
+    "roles-skills": "./bin/cli.mjs"
   },
   "files": [
     "bin",
@@ -53,13 +53,14 @@
   "keywords": [
     "ai-agent-skills",
     "agent-skills",
-    "role-skills",
+    "roles-skills",
     "claude-code",
     "cursor",
     "gemini-cli",
     "codex",
     "windsurf",
     "skill-md",
-    "cli"
+    "cli",
+    "role-skills"
   ]
 }
