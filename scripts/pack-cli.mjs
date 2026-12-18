@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const stage = mkdtempSync(join(tmpdir(), 'role-skills-'));
+const stage = mkdtempSync(join(tmpdir(), 'roles-skills-'));
 const downloads = join(root, 'downloads');
 try {
   mkdirSync(downloads, { recursive: true });

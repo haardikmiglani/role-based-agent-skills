@@ -33,7 +33,7 @@ function createBufferStream() {
 }
 
 async function withTempDir(fn) {
-  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'role-skills-test-'));
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'roles-skills-test-'));
   try {
     return await fn(tmpDir);
   } finally {

@@ -43,8 +43,8 @@
 ## ✨ What's New & Key Features
 
 - **12 New Ultra-High-Star Org Skills Added (57 Total · 33 Viral & Official)** — Expanded every department with flagship open-source & official vendor repositories: [@affaan-m](https://github.com/affaan-m) (`everything-claude-code`), [@msitarzewski](https://github.com/msitarzewski) (`agency-agents`), [@nextlevelbuilder](https://github.com/nextlevelbuilder) (`ui-ux-pro-max-skill`), [@cloudflare](https://github.com/cloudflare) (`security-audit-skill`), [@wshobson](https://github.com/wshobson) (`agents`), [@davila7](https://github.com/davila7) (`claude-code-templates`), [@alirezarezvani](https://github.com/alirezarezvani) (`claude-skills`), [@huggingface](https://github.com/huggingface) (`skills`), [@supabase](https://github.com/supabase) (`agent-skills`), and [@anthropics](https://github.com/anthropics) (`pdf`, `legal`, and `customer-support` plugins).
-- **Hardened Zero-Dependency `role-skills` CLI (`packages/cli` v1.0.5)** — Install role starter packs (`npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz install --role cto`), full role bundles (`--all`), or specific skills in one command with automatic agent-folder detection (`.claude`, `.cursor`, `.gemini`, `.agents`, `.windsurf`), strict HTTPS raw-GitHub origin allowlisting, path-traversal confinement, TypeScript declarations.
-- **Built-In CI Skill Auditor (`npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz audit --max-tokens <n>`)** — Scans local `SKILL.md` directories, validates YAML frontmatter and required sections, enforces total context token budgets, and catches risk-tier mismatches (such as shell execution or `curl`/HTTP patterns inside a `read-only` skill) with exit code `1` for GitHub Actions.
+- **Hardened Zero-Dependency `roles-skills` CLI (`packages/cli` v1.0.5)** — Install role starter packs (`npx roles-skills install --role cto`), full role bundles (`--all`), or specific skills in one command with automatic agent-folder detection (`.claude`, `.cursor`, `.gemini`, `.agents`, `.windsurf`), strict HTTPS raw-GitHub origin allowlisting, path-traversal confinement, TypeScript declarations.
+- **Built-In CI Skill Auditor (`npx roles-skills audit --max-tokens <n>`)** — Scans local `SKILL.md` directories, validates YAML frontmatter and required sections, enforces total context token budgets, and catches risk-tier mismatches (such as shell execution or `curl`/HTTP patterns inside a `read-only` skill) with exit code `1` for GitHub Actions.
 - **Full Revenue, Social Media, Finance, Legal & Data Coverage** — Every one of the 25 roles across Executive, Finance & Legal, Product & Design, Engineering & Data, Marketing, Sales & CS, and People & Ops now has 5–17 curated skills and a 3–4 skill Day-1 starter pack.
 - **Single Source of Truth Feed** — Every merge validates all 57 skills and auto-generates `registry.json` & `sitemap-data.json` (90 SSG routes) powering <a href="https://www.haardik.in/tools/agent-skills" target="_blank" rel="noopener noreferrer"><strong>https://www.haardik.in/tools/agent-skills</strong></a>.
 
@@ -56,7 +56,7 @@ Most `awesome-agent-skills` lists dump 500–1,000+ unsorted developer prompts i
 
 1. **Organized by Company Role, Not Random Folders** — Whether you are a **CEO, CFO, Accountant, Legal Counsel, PM, Product Designer, Social Media Creator, Sales AE, SDR, RevOps Lead, Data Analyst, Engineer, or QA**, you get an opinionated 3–4 skill starter pack on Day 1.
 2. **Highest-Star Open-Source & Official Skills + Deep Business Playbooks** — Combines 33 flagship community & official agent skill repos (`everything-claude-code`, `agency-agents`, `ui-ux-pro-max`, `cloudflare/security-audit-skill`, `anthropics/skills`, `wshobson/agents`, `ponytail`, `graphify`, `gstack`, `superpowers`, `huggingface/skills`, `supabase/agent-skills`) with 24 real GTM & back-office workflows.
-3. **Zero-Dep CLI, Token-Audited & Risk-Tagged** — Every `SKILL.md` is stored **once** (mapped many-to-many across roles), audited for exact context token cost (`token_count`), labeled with `risk_level` (`read-only`, `file-write`, `shell-exec`, `external-api`), installable via `npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz`, and compiled into `registry.json` + `sitemap-data.json`.
+3. **Zero-Dep CLI, Token-Audited & Risk-Tagged** — Every `SKILL.md` is stored **once** (mapped many-to-many across roles), audited for exact context token cost (`token_count`), labeled with `risk_level` (`read-only`, `file-write`, `shell-exec`, `external-api`), installable via `npx roles-skills`, and compiled into `registry.json` + `sitemap-data.json`.
 
 ---
 
@@ -72,9 +72,9 @@ Most `awesome-agent-skills` lists dump 500–1,000+ unsorted developer prompts i
 | :--- | :--- | :--- |
 | **Curation Bar** | 500–1,000+ overlapping prompt links | **57 high-leverage skills**: 33 viral/official upstream + 24 deep role-native playbooks |
 | **Scope** | Engineering-only coding prompts | **Entire Company**: 7 departments × 25 real roles (`CEO`, `CFO`, `Legal`, `Social`, `AE`, `Data`, `PM`, `Eng`...) |
-| **Install & Updates** | Manual copy-paste from raw URLs | **Zero-Dep CLI (`npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz`)**: role starter packs, auto-detected agent folders, `--dry-run`, and `update` |
+| **Install & Updates** | Manual copy-paste from raw URLs | **Zero-Dep CLI (`npx roles-skills`)**: role starter packs, auto-detected agent folders, `--dry-run`, and `update` |
 | **Deduplication** | Repeated or buried across folders | **Many-to-Many Mapping**: Stored once at `skills/<slug>/SKILL.md`, surfaced under every relevant role |
-| **Safety & Cost** | Unknown token bloat & tool permissions | **CI Token-Audited (`token_count`)** + explicit `risk_level` + `role-skills audit --max-tokens` mismatch guard |
+| **Safety & Cost** | Unknown token bloat & tool permissions | **CI Token-Audited (`token_count`)** + explicit `risk_level` + `roles-skills audit --max-tokens` mismatch guard |
 | **Owner Credit** | Inconsistent links | **Creator-First**: 28 credited owners with GitHub `@handle`, X `@handle`, live stars & native CLI command |
 | **Web & SEO Feed** | Manual Markdown only | **Auto-generated `registry.json` & `sitemap-data.json`** powering <a href="https://www.haardik.in/tools/agent-skills" target="_blank" rel="noopener noreferrer"><code>https://www.haardik.in/tools/agent-skills</code></a> |
 
@@ -130,19 +130,19 @@ These 33 flagship skills come directly from the community's highest-starred open
 
 ## 📦 30-Second Quick Install
 
-Install role starter packs, individual skills, or run CI token/safety audits with our zero-dependency **`role-skills`** CLI (Node.js 18+):
+Install role starter packs, individual skills, or run CI token/safety audits with our zero-dependency **`roles-skills`** CLI (Node.js 18+):
 
 ```bash
 # 1. Install a curated starter pack for any of the 25 roles (auto-detects your AI agent folder)
-npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz install --role cto
-npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz install --role sales-ae --agent claude,cursor
+npx roles-skills install --role cto
+npx roles-skills install --role sales-ae --agent claude,cursor
 
 # 2. Install specific skills by slug (or add --dry-run to preview token cost first)
-npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz install ponytail graphify
-npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz install --role product-manager --all --dry-run
+npx roles-skills install ponytail graphify
+npx roles-skills install --role product-manager --all --dry-run
 
 # 3. Audit local SKILL.md files for frontmatter, risk mismatches & context token budget
-npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz audit --max-tokens 4000
+npx roles-skills audit --max-tokens 4000
 ```
 
 > **All CLI commands:** `install` (`--role`, `--all`, `--agent`, `--dry-run`, `--registry`) · `list` (`--roles`, `--role`, `--json`) · `update` (`--agent`, `--dry-run`) · `audit` (`[dir]`, `--max-tokens`, `--json`)
@@ -159,7 +159,7 @@ npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/mai
 
 ```yaml
 - name: Audit installed AI Agent Skills
-  run: npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz audit --max-tokens 4000
+  run: npx roles-skills audit --max-tokens 4000
 ```
 
 ### Install Upstream Powerhouses Directly via Native CLI
@@ -419,7 +419,7 @@ role-based-agent-skills/
 ├── departments.json             # 7 company departments with display order
 ├── roles.json                   # 25 business roles, SEO metadata & starter packs
 ├── skills/<skill-slug>/SKILL.md # 57 skills stored once, mapped many-to-many
-├── packages/cli/                # Publishable zero-dep npm CLI (npx https://raw.githubusercontent.com/haardikmiglani/role-based-agent-skills/main/downloads/role-skills-1.0.5.tgz)
+├── packages/cli/                # Publishable zero-dep npm CLI (npx roles-skills)
 ├── scripts/
 │   ├── registry-lib.mjs         # Zero-dependency YAML parser, validator & generators
 │   ├── build-registry.mjs       # CLI validator + artifact builder

@@ -15,14 +15,14 @@ import { loadRegistryAndRoles, loadSkillMarkdown } from './registry.mjs';
 
 export const CLI_VERSION = '1.0.5';
 
-export const HELP_TEXT = `role-skills v${CLI_VERSION} — Role-Based AI Agent Skills CLI
+export const HELP_TEXT = `roles-skills v${CLI_VERSION} — Role-Based AI Agent Skills CLI
 
 Usage:
-  role-skills install --role <role-slug> [--all] [--agent <list>] [--dry-run] [--registry <dir>]
-  role-skills install <skill-slug...> [--agent <list>] [--dry-run] [--registry <dir>]
-  role-skills list [--role <role-slug>] [--roles] [--json] [--registry <dir>]
-  role-skills update [--agent <list>] [--dry-run] [--registry <dir>]
-  role-skills audit [dir] [--max-tokens <n>] [--agent <list>] [--json]
+  roles-skills install --role <role-slug> [--all] [--agent <list>] [--dry-run] [--registry <dir>]
+  roles-skills install <skill-slug...> [--agent <list>] [--dry-run] [--registry <dir>]
+  roles-skills list [--role <role-slug>] [--roles] [--json] [--registry <dir>]
+  roles-skills update [--agent <list>] [--dry-run] [--registry <dir>]
+  roles-skills audit [dir] [--max-tokens <n>] [--agent <list>] [--json]
 
 Options:
   --role <slug>        Target role slug (e.g., cto, sales-ae, accountant)
@@ -148,7 +148,7 @@ async function handleInstall(args, options, ctx) {
 
   if (targetSlugs.length === 0) {
     writeErr(
-      'Error: Specify --role <role-slug> or one or more <skill-slug> arguments.\nRun "role-skills --help" for usage.\n',
+      'Error: Specify --role <role-slug> or one or more <skill-slug> arguments.\nRun "roles-skills --help" for usage.\n',
     );
     return 1;
   }
@@ -156,7 +156,7 @@ async function handleInstall(args, options, ctx) {
   const missingSlugs = targetSlugs.filter((slug) => !skillBySlug.has(slug));
   if (missingSlugs.length > 0) {
     writeErr(
-      `Error: Unknown skill slug(s): ${missingSlugs.join(', ')}.\nRun "role-skills list" to see available skills.\n`,
+      `Error: Unknown skill slug(s): ${missingSlugs.join(', ')}.\nRun "roles-skills list" to see available skills.\n`,
     );
     return 1;
   }
@@ -259,7 +259,7 @@ async function handleList(options, ctx) {
     const role = roles.find((r) => r.slug === options.role);
     if (!role) {
       writeErr(
-        `Error: Unknown role "${options.role}". Run "role-skills list --roles" to see valid role slugs.\n`,
+        `Error: Unknown role "${options.role}". Run "roles-skills list --roles" to see valid role slugs.\n`,
       );
       return 1;
     }
@@ -309,7 +309,7 @@ async function handleUpdate(options, ctx) {
   if (skillDirs.length === 0) {
     writeOut(
       `No existing agent skill folders found in ${cwd}.\n` +
-        `Install skills first with: role-skills install --role <role-slug>\n`,
+        `Install skills first with: roles-skills install --role <role-slug>\n`,
     );
     return 0;
   }
@@ -399,7 +399,7 @@ async function handleAudit(args, options, ctx) {
     writeOut(
       targetDir
         ? `No SKILL.md files found in "${targetDir}".\n`
-        : `No installed agent SKILL.md files found in ${cwd}.\nPass a directory (e.g., "role-skills audit skills") or install skills first.\n`,
+        : `No installed agent SKILL.md files found in ${cwd}.\nPass a directory (e.g., "roles-skills audit skills") or install skills first.\n`,
     );
     return 0;
   }
@@ -463,7 +463,7 @@ export async function runCli(
   try {
     parsed = parseCliArgs(argv);
   } catch (err) {
-    writeErr(`Error: ${err.message}\nRun "role-skills --help" for usage.\n`);
+    writeErr(`Error: ${err.message}\nRun "roles-skills --help" for usage.\n`);
     return 1;
   }
 
@@ -490,7 +490,7 @@ export async function runCli(
       case 'audit':
         return await handleAudit(args, options, ctx);
       default:
-        writeErr(`Error: Unknown command "${command}".\nRun "role-skills --help" for usage.\n`);
+        writeErr(`Error: Unknown command "${command}".\nRun "roles-skills --help" for usage.\n`);
         return 1;
     }
   } catch (err) {

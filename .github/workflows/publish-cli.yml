@@ -1,4 +1,4 @@
-name: Publish role-skills CLI to npm
+name: Publish roles-skills CLI to npm
 
 on:
   push:
@@ -51,7 +51,7 @@ jobs:
             echo "already_published=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Publish role-skills to npm with provenance
+      - name: Publish roles-skills to npm with provenance
         if: steps.check_npm.outputs.already_published != 'true'
         working-directory: packages/cli
         run: npm publish --provenance --access public
