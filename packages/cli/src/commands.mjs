@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
+import { CLI_VERSION } from './meta.mjs';
 import {
   AGENT_MAP,
   VALID_AGENT_IDS,
@@ -13,7 +14,7 @@ import {
 import { runAudit } from './audit.mjs';
 import { loadRegistryAndRoles, loadSkillMarkdown } from './registry.mjs';
 
-export const CLI_VERSION = '1.0.5';
+export { CLI_VERSION };
 
 export const HELP_TEXT = `roles-skills v${CLI_VERSION} — Role-Based AI Agent Skills CLI
 

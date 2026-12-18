@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { CLI_VERSION } from './meta.mjs';
 import { SLUG_REGEX } from './skill-parser.mjs';
 
 export const REPO_SLUG = 'haardikmiglani/role-based-agent-skills';
@@ -34,7 +35,7 @@ export function assertTrustedRegistryUrl(rawUrl) {
 
 function buildFetchOptions() {
   const options = {
-    headers: { 'User-Agent': 'roles-skills-cli/1.0.5' },
+    headers: { 'User-Agent': `roles-skills-cli/${CLI_VERSION}` },
     redirect: 'error',
   };
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {
