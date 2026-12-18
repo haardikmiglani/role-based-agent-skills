@@ -1,5 +1,7 @@
 ---
-name: "Month-End Close Variance & Journal Prep"
+name: "month-end-close-checklist"
+description: "Use when a trial balance needs month-end close review. Return a close tracker with account variance, supporting schedule and owner."
+display_name: "Month-End Close Variance & Journal Prep"
 slug: "month-end-close-checklist"
 source_type: "role-native"
 highlights: "Runs P&L and balance-sheet flux analysis to catch missing SaaS/payroll accruals and prepaid amortization errors before Day 5 close."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Catch missing accruals, miscoded expenses, and unusual balance sheet swings before closing the books so financial statements are accurate on Day 5 instead of restated on Day 20.
+Return a close tracker with account variance, supporting schedule and owner. Keep the period open for unreconciled control totals.
 
 ## When to Use
 

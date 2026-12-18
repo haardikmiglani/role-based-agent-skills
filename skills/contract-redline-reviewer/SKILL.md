@@ -1,5 +1,7 @@
 ---
-name: "Commercial MSA & DPA Redline Reviewer"
+name: "contract-redline-reviewer"
+description: "Use when a vendor MSA or DPA needs proposed fallback language. Return a clause-by-clause issue log with exact text, exposure and fallback."
+display_name: "Commercial MSA & DPA Redline Reviewer"
 slug: "contract-redline-reviewer"
 source_type: "role-native"
 highlights: "Scores incoming MSAs and DPAs against 10 high-risk clauses (uncapped liability, AI training rights, auto-renewal) with fallback wording."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Cut enterprise contract turnaround time by surfacing high-risk legal clauses, summarizing commercial exposure in plain English, and proposing exact fallback wording aligned with company policy.
+Return a clause-by-clause issue log with exact text, exposure and fallback. Flag missing negotiation authority for counsel.
 
 ## When to Use
 

@@ -1,5 +1,7 @@
 ---
-name: "Competitive Battlecard Builder"
+name: "competitive-battlecard-builder"
+description: "Use when sales needs a competitor-specific objection guide. Return a claim, dated source, discovery question and response per objection."
+display_name: "Competitive Battlecard Builder"
 slug: "competitive-battlecard-builder"
 source_type: "role-native"
 primary_role: "product-marketer"
@@ -43,7 +45,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Synthesize verified competitor documentation, public customer reviews, pricing sheets, and internal win-loss call transcripts into scannable, rep-ready battlecards that win head-to-head evaluations without trash-talking rivals.
+Return a claim, dated source, discovery question and response per objection. Omit price comparisons across unlike plans.
 
 ## When to Use
 

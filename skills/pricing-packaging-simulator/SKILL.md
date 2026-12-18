@@ -1,5 +1,7 @@
 ---
-name: "SaaS Pricing & Packaging Simulator"
+name: "pricing-packaging-simulator"
+description: "Use when a SaaS pricing change needs margin and customer impact modeling. Return a cohort table of current bill, proposed bill and gross margin."
+display_name: "SaaS Pricing & Packaging Simulator"
 slug: "pricing-packaging-simulator"
 source_type: "role-native"
 primary_role: "product-manager"
@@ -42,7 +44,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Analyze real customer usage distributions, unit economics, and willingness-to-pay inputs to design SaaS pricing tiers, simulate revenue and gross-margin sensitivity across cohorts, and craft a low-friction customer migration playbook.
+Return a cohort table of current bill, proposed bill and gross margin. Show a range when usage distribution is missing.
 
 ## When to Use
 

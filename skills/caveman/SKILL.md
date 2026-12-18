@@ -1,5 +1,7 @@
 ---
-name: "Caveman (Ultra-Concise Token Mode)"
+name: "caveman"
+description: "Use when a verbose technical answer needs compression. Return a short answer preserving runnable commands, constraints and caveats."
+display_name: "Caveman (Ultra-Concise Token Mode)"
 slug: "caveman"
 source_type: "curated-upstream"
 upstream_repo: "JuliusBrussee/caveman"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Eliminate the 60–75% of LLM output tokens wasted on pleasantries, restated prompts, hedging, and padded transitions. Adapted from `JuliusBrussee/caveman`, this skill enforces ultra-dense, signal-only communication so executives scan daily briefings in seconds and engineers debug faster at a fraction of the token cost.
+Return a short answer preserving runnable commands, constraints and caveats. Keep any warning that would change the decision.
 
 ## When to Use
 

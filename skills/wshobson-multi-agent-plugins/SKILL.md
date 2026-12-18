@@ -1,5 +1,7 @@
 ---
-name: "Multi-Harness Agent Orchestrator"
+name: "wshobson-multi-agent-plugins"
+description: "Use when a workflow needs independent agent handoffs. Return a dependency graph with one writer per artifact and acceptance checks."
+display_name: "Multi-Harness Agent Orchestrator"
 slug: "wshobson-multi-agent-plugins"
 source_type: "curated-upstream"
 upstream_repo: "wshobson/agents"
@@ -26,7 +28,8 @@ updated_at: "2026-12-13"
 # Multi-Harness Agent Orchestrator
 
 ## Purpose
-Design and govern modular, single-purpose agent skills and sub-agent orchestration plans that load strictly on demand—keeping context budgets lean and behavior consistent across Claude Code, Cursor, Codex, and Gemini CLI.
+
+Return a dependency graph with one writer per artifact and acceptance checks. Serialize steps that share mutable state.
 
 ## When to Use
 - When a single mega-prompt or sprawling `.cursorrules` file starts causing instruction drift and high token costs.

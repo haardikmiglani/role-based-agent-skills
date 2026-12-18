@@ -1,5 +1,7 @@
 ---
-name: "Remotion Programmatic Social Video"
+name: "remotion-social-video"
+description: "Use when launch assets need a Remotion composition. Return a frame-timed shot list, composition and render command."
+display_name: "Remotion Programmatic Social Video"
 slug: "remotion-social-video"
 source_type: "official-vendor"
 upstream_repo: "remotion-dev/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Replace hours of repetitive Premiere/CapCut timeline editing with version-controlled, data-driven video compositions built in React. Grounded in Remotion's official `remotion-dev/skills`, this skill teaches agents how to architect frame-accurate animations, clean multi-format compositions (`1080x1920` vertical + `1920x1080` widescreen), and crisp kinetic captions ready to render to `.mp4`.
+Return a frame-timed shot list, composition and render command. Check aspect ratio and safe areas before export.
 
 ## When to Use
 

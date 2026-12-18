@@ -1,5 +1,7 @@
 ---
-name: "Risk-Based QA Test Matrix & Edge-Case Generator"
+name: "e2e-test-plan-generator"
+description: "Use when a feature spec needs prioritized end-to-end coverage. Return a matrix of preconditions, actions and observable assertions."
+display_name: "Risk-Based QA Test Matrix & Edge-Case Generator"
 slug: "e2e-test-plan-generator"
 source_type: "role-native"
 highlights: "Builds 5-category release test matrices targeting P0 auth/billing paths, IDOR isolation, boundary inputs, and failure recovery."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Replace superficial happy-path checklists with risk-weighted test plans that systematically catch permission leaks, race conditions, empty/overflow states, and cross-browser regressions before users do.
+Return a matrix of preconditions, actions and observable assertions. Flag any ambiguous acceptance criterion before assigning pass or fail.
 
 ## When to Use
 

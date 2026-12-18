@@ -1,5 +1,7 @@
 ---
-name: "API Schema & Zero-Downtime Migration Reviewer"
+name: "api-contract-migration-guard"
+description: "Use when an OpenAPI or database change may break existing clients. Return a compatibility matrix by consumer with a failing example and migration order."
+display_name: "API Schema & Zero-Downtime Migration Reviewer"
 slug: "api-contract-migration-guard"
 source_type: "role-native"
 highlights: "Catches ACCESS EXCLUSIVE table locks, non-null migration traps, and breaking REST/GraphQL payload changes before production deploy."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Prevent production outages and broken client integrations by catching destructive database locks and backwards-incompatible API contract changes during code review before deployment.
+Return a compatibility matrix by consumer with a failing example and migration order. Block a new required field until old writes still succeed.
 
 ## When to Use
 

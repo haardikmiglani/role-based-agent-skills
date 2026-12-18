@@ -516,7 +516,7 @@ export function buildRegistryPayload({
       const source_type = frontmatter.source_type || 'role-native';
       const upstream_repo = frontmatter.upstream_repo || undefined;
       return {
-        name: frontmatter.name,
+        name: frontmatter.display_name || frontmatter.name,
         slug: frontmatter.slug,
         source_type,
         ...(upstream_repo

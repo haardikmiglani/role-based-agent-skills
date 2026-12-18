@@ -1,5 +1,7 @@
 ---
-name: "Buyer Intent Analyzer & Account Prioritizer"
+name: "buyer-intent-analyzer"
+description: "Use when account signals need prioritizing for sales outreach. Return ranked accounts with event dates and source links."
+display_name: "Buyer Intent Analyzer & Account Prioritizer"
 slug: "buyer-intent-analyzer"
 source_type: "role-native"
 primary_role: "sdr-bdr"
@@ -43,7 +45,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Convert fragmented first-party engagement logs and third-party market triggers into a transparent, evidence-backed Buyer Intent Score (0–100), Tier ranking, and concrete "Why You, Why Now" entry point for sales and ABM teams.
+Return ranked accounts with event dates and source links. Without a recent attributable event, mark intent unknown.
 
 ## When to Use
 

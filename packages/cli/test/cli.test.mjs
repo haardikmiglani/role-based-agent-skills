@@ -433,3 +433,32 @@ test('bin/cli.mjs exits cleanly without EPIPE crash when stdout closes early', a
   assert.equal(result.code, 0);
   assert.equal(result.stderr, '');
 });
+
+test('every installed skill has a portable name and a task-specific trigger', async () => {
+  const descriptions = new Set();
+  for (const slug of await fs.readdir(path.join(REPO_ROOT, 'skills'))) {
+    const raw = await fs.readFile(path.join(REPO_ROOT, 'skills', slug, 'SKILL.md'), 'utf8');
+    const { frontmatter: fm, body } = parseSkillMarkdown(raw);
+    assert.equal(fm.name, slug);
+    assert.match(fm.description, /^Use when .+\. Return .+\.$/);
+    assert.ok(fm.description.length <= 1024 && !descriptions.has(fm.description));
+    descriptions.add(fm.description);
+    assert.match(body, /## Purpose\s+Return /);
+  }
+});
+
+test('all agent installs use the same skill and reject symlinked directories', async () => {
+  await withTempDir(async cwd => {
+    const ctx = { cwd, stdout: createBufferStream().stream, stderr: createBufferStream().stream };
+    const args = ['install', 'ponytail', '--agent', 'all', '--registry', REPO_ROOT];
+    assert.equal(await runCli(args, ctx), 0);
+    const original = await fs.readFile(path.join(REPO_ROOT, 'skills/ponytail/SKILL.md'), 'utf8');
+    for (const agent of ['claude', 'cursor', 'gemini', 'codex', 'windsurf']) {
+      assert.equal(await fs.readFile(getSkillInstallPath(cwd, agent, 'ponytail'), 'utf8'), original);
+    }
+    const nested = path.join(cwd, 'nested');
+    await fs.mkdir(nested);
+    await fs.symlink(cwd, path.join(nested, '.claude'), 'dir');
+    assert.equal(await runCli(args, { ...ctx, cwd: nested }), 1);
+  });
+});

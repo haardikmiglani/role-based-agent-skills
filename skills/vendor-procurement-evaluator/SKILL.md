@@ -1,5 +1,7 @@
 ---
-name: "SaaS Vendor Evaluation & Renewal Negotiation Brief"
+name: "vendor-procurement-evaluator"
+description: "Use when vendor quotes need a comparable cost and renewal analysis. Return a normalized three-year cost table with exclusions and renewal deadlines."
+display_name: "SaaS Vendor Evaluation & Renewal Negotiation Brief"
 slug: "vendor-procurement-evaluator"
 source_type: "role-native"
 highlights: "Models 3-year SaaS TCO, exposes auto-renewal uplift and overage traps, and builds a CFO-ready negotiation brief with walk-away levers."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Prevent SaaS sprawl and punitive renewal uplifts by comparing vendor proposals on true 3-year Total Cost of Ownership (TCO), security readiness, switching costs, and concrete commercial negotiation levers.
+Return a normalized three-year cost table with exclusions and renewal deadlines. Treat undisclosed charges as unknown.
 
 ## When to Use
 

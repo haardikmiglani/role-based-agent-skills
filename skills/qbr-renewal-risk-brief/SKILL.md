@@ -1,5 +1,7 @@
 ---
-name: "QBR Value Deck & Churn Risk Diagnoser"
+name: "qbr-renewal-risk-brief"
+description: "Use when usage and contract data need a renewal review. Return an internal risk brief and separate customer deck outline."
+display_name: "QBR Value Deck & Churn Risk Diagnoser"
 slug: "qbr-renewal-risk-brief"
 source_type: "role-native"
 highlights: "Detects silent 90-day churn triggers (seat contraction, champion exit, ticket spikes) and turns usage CSVs into ROI-backed QBR briefs."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Equip Customer Success Managers to walk into every QBR and 90-day renewal check with undeniable proof of realized value, early warning on silent churn signals, and clear expansion plays.
+Return an internal risk brief and separate customer deck outline. If baseline usage is absent, omit percentage change and request the prior period.
 
 ## When to Use
 

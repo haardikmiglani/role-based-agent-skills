@@ -1,5 +1,7 @@
 ---
-name: "Role Scorecard & Structured Interview Rubric Builder"
+name: "structured-interview-rubric"
+description: "Use when a job description needs a structured interview loop. Return a rubric with observable scoring anchors and one question per competency."
+display_name: "Role Scorecard & Structured Interview Rubric Builder"
 slug: "structured-interview-rubric"
 source_type: "role-native"
 highlights: "Converts vague job descriptions into non-overlapping interview loops with concrete 1–4 behavioral and work-sample grading anchors."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Raise hiring signal and reduce gut-feel bias by converting vague job descriptions into outcome-anchored role scorecards, coordinated multi-stage interview loops, and unambiguous grading rubrics.
+Return a rubric with observable scoring anchors and one question per competency. Mark missing evidence unassessed.
 
 ## When to Use
 

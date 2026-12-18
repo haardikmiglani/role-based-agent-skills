@@ -1,5 +1,7 @@
 ---
-name: "Anthropic Legal & Compliance Ops"
+name: "anthropic-knowledge-legal-ops"
+description: "Use when an NDA or contract needs routing against a legal playbook. Return a clause routing table with policy citations."
+display_name: "Anthropic Legal & Compliance Ops"
 slug: "anthropic-knowledge-legal-ops"
 source_type: "official-vendor"
 upstream_repo: "anthropics/knowledge-work-plugins"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Anthropic Legal & Compliance Ops
 
 ## Purpose
-Accelerate in-house legal intake and commercial deal velocity by triaging NDAs, surfacing non-standard contract deviations against your approved playbook, and drafting clear escalation briefs for counsel sign-off.
+
+Return a clause routing table with policy citations. Escalate unmapped language to counsel and leave approval pending.
 
 ## When to Use
 - When Sales or Procurement submits an inbound mutual/one-way NDA, DPA, or vendor order form for first-pass triage.

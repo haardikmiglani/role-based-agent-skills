@@ -1,5 +1,7 @@
 ---
-name: "Anthropic PDF Document Workflows"
+name: "anthropic-pdf-workflows"
+description: "Use when PDF tables, forms or packets need extraction or assembly. Return a page manifest and extracted fields with page references."
+display_name: "Anthropic PDF Document Workflows"
 slug: "anthropic-pdf-workflows"
 source_type: "official-vendor"
 upstream_repo: "anthropics/skills"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Anthropic PDF Document Workflows
 
 ## Purpose
-Handle high-stakes business PDF workflows reliably—extracting structured tables from invoices and statements, filling interactive PDF forms accurately, merging clean leadership packets, and validating extracted totals so zero rounding or OCR errors slip into accounting or legal records.
+
+Return a page manifest and extracted fields with page references. Flag unreadable cells and reconcile totals before reuse.
 
 ## When to Use
 - When Accountants or FP&A teams extract line items from vendor invoices, tax filings, or bank statement PDFs.

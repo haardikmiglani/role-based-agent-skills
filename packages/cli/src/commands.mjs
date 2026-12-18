@@ -107,6 +107,30 @@ function padLeft(str, width) {
   return s.length >= width ? s : ' '.repeat(width - s.length) + s;
 }
 
+// Lexical containment alone cannot protect an install through a symlinked agent directory.
+async function writeSkill(cwd, file, content) {
+  const parts = path.relative(cwd, file).split(path.sep)
+  let dir = cwd
+  for (const part of parts.slice(0, -1)) {
+    dir = path.join(dir, part)
+    try {
+      await fs.mkdir(dir)
+    } catch (error) {
+      if (error.code !== 'EEXIST') throw error
+      if (!(await fs.lstat(dir)).isDirectory()) throw new Error('Expected a local directory at ' + dir)
+    }
+  }
+  // Rename a complete file into place so a link at SKILL.md cannot redirect the write.
+  const stage = await fs.mkdtemp(path.join(dir, '.install-'))
+  try {
+    const staged = path.join(stage, 'SKILL.md')
+    await fs.writeFile(staged, content, 'utf8')
+    await fs.rename(staged, file)
+  } finally {
+    await fs.rm(stage, { recursive: true, force: true })
+  }
+}
+
 async function handleInstall(args, options, ctx) {
   const { cwd, writeOut, writeErr, fetchImpl } = ctx;
   const { registry, roles } = await loadRegistryAndRoles({
@@ -200,8 +224,7 @@ async function handleInstall(args, options, ctx) {
       const destPath = getSkillInstallPath(cwd, agentId, skill.slug);
       const relPath = path.relative(cwd, destPath);
       if (!options.dryRun) {
-        await fs.mkdir(path.dirname(destPath), { recursive: true });
-        await fs.writeFile(destPath, markdown, 'utf8');
+        await writeSkill(cwd, destPath, markdown);
       }
       filesWritten += 1;
       writeOut(
@@ -364,7 +387,7 @@ async function handleUpdate(options, ctx) {
         writeOut(`  = ${relPath} (up to date)\n`);
       } else {
         if (!options.dryRun) {
-          await fs.writeFile(skillFile, latestContent, 'utf8');
+          await writeSkill(cwd, skillFile, latestContent);
         }
         updatedCount += 1;
         writeOut(
