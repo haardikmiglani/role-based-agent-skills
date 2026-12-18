@@ -1,5 +1,7 @@
 ---
-name: "General Ledger & Bank Reconciliation Auditor"
+name: "ledger-reconciliation-auditor"
+description: "Use when bank and ledger exports need matching. Return a reconciliation by currency with matched IDs, residual and exceptions."
+display_name: "General Ledger & Bank Reconciliation Auditor"
 slug: "ledger-reconciliation-auditor"
 source_type: "role-native"
 highlights: "Runs a 4-tier cent-level tie-out matching Stripe/Mercury/Brex payouts, processing fees, duplicates, and timing variances against GL exports."
@@ -24,7 +26,7 @@ updated_at: "2026-12-10"
 
 ## Purpose
 
-Accelerate monthly bank and credit card reconciliations by systematically matching transactions, flagging penny-level discrepancies, and producing a reviewable tie-out schedule for the controller or CPA.
+Return a reconciliation by currency with matched IDs, residual and exceptions. A bank line with two equal candidates stays unmatched.
 
 ## When to Use
 

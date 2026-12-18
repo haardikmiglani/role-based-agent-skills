@@ -1,5 +1,7 @@
 ---
-name: "Role-Specific 30-60-90 Day Onboarding Plan"
+name: "employee-onboarding-plan"
+description: "Use when a new hire needs a 30/60/90-day plan. Return milestones with an owner, dependency and evidence of completion."
+display_name: "Role-Specific 30-60-90 Day Onboarding Plan"
 slug: "employee-onboarding-plan"
 source_type: "role-native"
 highlights: "Turns job scorecards and active OKRs into Day-0 IT provisioning checklists, stakeholder intro maps, and measurable 30-60-90 ramp gates."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Accelerate new-hire time-to-productivity and retention by replacing ad-hoc Week 1 shadowing with a concrete, role-specific 30-60-90 day plan that clarifies ownership, tools, relationships, and early wins.
+Return milestones with an owner, dependency and evidence of completion. Put blocked access ahead of work that depends on it.
 
 ## When to Use
 

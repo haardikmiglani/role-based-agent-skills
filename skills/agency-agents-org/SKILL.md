@@ -1,5 +1,7 @@
 ---
-name: "Agency Agents (Org Personas)"
+name: "agency-agents-org"
+description: "Use when a project needs work split across business teams. Return a handoff table with one accountable role, input and acceptance check per deliverable."
+display_name: "Agency Agents (Org Personas)"
 slug: "agency-agents-org"
 source_type: "curated-upstream"
 upstream_repo: "msitarzewski/agency-agents"
@@ -26,7 +28,8 @@ updated_at: "2026-12-13"
 # Agency Agents (Org Personas)
 
 ## Purpose
-Run high-clarity, role-specialized reviews and deliverables across non-engineering and GTM functions by assigning explicit departmental personas with concrete outputs, success metrics, and cross-team handoff checklists.
+
+Return a handoff table with one accountable role, input and acceptance check per deliverable. Merge overlapping mandates before assigning work.
 
 ## When to Use
 - When planning a launch that requires coordinated positioning, social distribution, sales enablement, and operational readiness.

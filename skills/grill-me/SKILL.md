@@ -1,5 +1,7 @@
 ---
-name: "Grill Me (Spec Interrogation)"
+name: "grill-me"
+description: "Use when a proposal needs its assumptions challenged before approval. Return a decision log with the weakest assumption, counterexample and next question."
+display_name: "Grill Me (Spec Interrogation)"
 slug: "grill-me"
 source_type: "curated-upstream"
 upstream_repo: "mattpocock/skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop building the wrong thing fast. Inspired by Matt Pocock's viral `grill-me` skill from `mattpocock/skills`, this workflow flips the AI from an agreeable yes-man into a relentless, structured interviewer that walks every branch of your plan—resolving hidden trade-offs, failure modes, and edge cases *before* you commit code, budget, or headcount.
+Return a decision log with the weakest assumption, counterexample and next question. Pause when the answer changes scope.
 
 ## When to Use
 

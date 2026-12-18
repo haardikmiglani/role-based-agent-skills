@@ -1,5 +1,7 @@
 ---
-name: "gstack CEO & Startup Office"
+name: "gstack-ceo-office"
+description: "Use when a product idea needs a founder review before committing resources. Return a decision memo with customer evidence, cheapest experiment and stop condition."
+display_name: "gstack CEO & Startup Office"
 slug: "gstack-ceo-office"
 source_type: "curated-upstream"
 upstream_repo: "garrytan/gstack"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Operate like a high-velocity YC founding team instead of producing polite corporate memos. Adapted from Garry Tan's `garrytan/gstack` workflow, this skill brings structured founder-mode reviews—forcing sharp market wedges, ruthless scope cuts, concrete UX verification, and explicit launch risk checks before a single sprint burns cash.
+Return a decision memo with customer evidence, cheapest experiment and stop condition. Separate stated interest from paid demand.
 
 ## When to Use
 

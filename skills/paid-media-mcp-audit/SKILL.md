@@ -1,5 +1,7 @@
 ---
-name: "Paid Media & AI-Search Audit"
+name: "paid-media-mcp-audit"
+description: "Use when Google or Meta campaign reports need a spend audit. Return campaign-level spend, conversions and proposed actions."
+display_name: "Paid Media & AI-Search Audit"
 slug: "paid-media-mcp-audit"
 source_type: "curated-upstream"
 upstream_repo: "Ryze-AI-Adgent/marketing-engineering-skills"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Stop leaking 20–40% of paid acquisition budgets to broad-match bleed, audience overlap, stale ad creatives, and broken conversion attribution. Inspired by `Ryze-AI-Adgent/marketing-engineering-skills`, this skill gives growth teams, analysts, and CFOs a structured, data-backed audit engine across Google Ads, Meta Ads, and emerging AI-search citation channels.
+Return campaign-level spend, conversions and proposed actions. Align attribution windows before ranking channels and leave budgets unchanged.
 
 ## When to Use
 

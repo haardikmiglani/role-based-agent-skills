@@ -1,5 +1,7 @@
 ---
-name: "Everything Claude Code (ECC)"
+name: "everything-claude-code"
+description: "Use when a Claude Code project needs smaller context or safer hooks. Return a before-and-after context budget and proposed hook changes."
+display_name: "Everything Claude Code (ECC)"
 slug: "everything-claude-code"
 source_type: "curated-upstream"
 upstream_repo: "affaan-m/everything-claude-code"
@@ -27,7 +29,8 @@ updated_at: "2026-12-13"
 # Everything Claude Code (ECC)
 
 ## Purpose
-Transform ad-hoc AI coding sessions into a disciplined, repeatable engineering harness with explicit context budgets, research-first planning, automated verification hooks, and persistent session memory.
+
+Return a before-and-after context budget and proposed hook changes. Disable automation without a bounded trigger and clear rollback.
 
 ## When to Use
 - When onboarding an engineering organization onto Claude Code, Cursor, or Codex with shared guardrails.

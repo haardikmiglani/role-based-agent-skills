@@ -1,5 +1,7 @@
 ---
-name: "CRM Pipeline Hygiene & Deal Risk Auditor"
+name: "crm-pipeline-hygiene-auditor"
+description: "Use when a pipeline export needs stale or duplicate deal cleanup. Return a queue by opportunity ID with reason and suggested owner action."
+display_name: "CRM Pipeline Hygiene & Deal Risk Auditor"
 slug: "crm-pipeline-hygiene-auditor"
 source_type: "role-native"
 primary_role: "revops-sales-ops"
@@ -41,7 +43,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Detect inflated pipeline, zombie opportunities, forecast sandbagging, and stage-gate violations in raw HubSpot or Salesforce CRM exports so CROs, CFOs, and RevOps leaders walk into forecast reviews with clean numbers.
+Return a queue by opportunity ID with reason and suggested owner action. Keep suspected duplicates separate until IDs and account match.
 
 ## When to Use
 

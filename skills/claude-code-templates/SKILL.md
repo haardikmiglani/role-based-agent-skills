@@ -1,5 +1,7 @@
 ---
-name: "Claude Code Templates Registry"
+name: "claude-code-templates"
+description: "Use when a team needs a repeatable Claude Code setup. Return a minimal config diff with permission impact and undo steps."
+display_name: "Claude Code Templates Registry"
 slug: "claude-code-templates"
 source_type: "curated-upstream"
 upstream_repo: "davila7/claude-code-templates"
@@ -26,7 +28,8 @@ updated_at: "2026-12-13"
 # Claude Code Templates Registry
 
 ## Purpose
-Accelerate team-wide AI agent adoption by assembling clean, auditable workspace templates—combining scoped slash commands, least-privilege MCP configurations, and stack-specific workflow checklists tailored to each department's repository.
+
+Return a minimal config diff with permission impact and undo steps. Leave unreviewed hooks disabled.
 
 ## When to Use
 - When bootstrapping a new service, analytics repo, or operations workspace and wanting production-ready agent scaffolding in minutes.

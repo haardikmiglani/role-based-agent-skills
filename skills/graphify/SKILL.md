@@ -1,5 +1,7 @@
 ---
-name: "Graphify (AST Knowledge Graph)"
+name: "graphify"
+description: "Use when a code change needs dependency impact traced across files. Return a path from each changed symbol to affected callers and tests."
+display_name: "Graphify (AST Knowledge Graph)"
 slug: "graphify"
 source_type: "curated-upstream"
 upstream_repo: "Graphify-Labs/graphify"
@@ -25,7 +27,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Eliminate blind `grep`/`glob` loops that blow through 100k+ context tokens on medium-to-large repositories. Grounded in `Graphify-Labs/graphify`, this skill directs AI agents to build and query a structured local AST + documentation knowledge graph (`graphify-out/`) so architectural questions, blast-radius analysis, and onboarding run with deterministic structural precision.
+Return a path from each changed symbol to affected callers and tests. Verify inferred edges in source before declaring a dependency.
 
 ## When to Use
 

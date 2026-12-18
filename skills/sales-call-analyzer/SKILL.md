@@ -1,5 +1,7 @@
 ---
-name: "Sales Call Analyzer (MEDDPICC & Coaching)"
+name: "sales-call-analyzer"
+description: "Use when a sales call transcript needs coaching. Return a coaching scorecard with timestamped quotes and follow-ups."
+display_name: "Sales Call Analyzer (MEDDPICC & Coaching)"
 slug: "sales-call-analyzer"
 source_type: "role-native"
 primary_role: "sales-ae"
@@ -43,7 +45,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Turn raw sales call transcripts (Gong, Chorus, Fireflies, Zoom, Google Meet) into rigorous deal-qualification scorecards, coaching diagnostics, and immediately usable CRM notes and buyer follow-up emails.
+Return a coaching scorecard with timestamped quotes and follow-ups. Omit talk ratios if speaker labels or timestamps are unreliable.
 
 ## When to Use
 

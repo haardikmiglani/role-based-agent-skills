@@ -1,5 +1,7 @@
 ---
-name: "Obsidian Vault & Knowledge Ops"
+name: "obsidian-vault-ops"
+description: "Use when an Obsidian vault needs link or note cleanup. Return a proposed rename map and broken-link list."
+display_name: "Obsidian Vault & Knowledge Ops"
 slug: "obsidian-vault-ops"
 source_type: "official-vendor"
 upstream_repo: "kepano/obsidian-skills"
@@ -26,7 +28,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Turn scattered meeting notes, SOP drafts, and project trackers into a durable, local-first company operating system that both humans and AI agents can query cleanly. Built on Obsidian CEO Stephan Ango's official `kepano/obsidian-skills`, this skill enforces valid Obsidian Flavored Markdown, `.base` database schemas, and `.canvas` visual maps.
+Return a proposed rename map and broken-link list. If aliases collide, preserve both notes until the target is confirmed.
 
 ## When to Use
 

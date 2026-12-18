@@ -1,5 +1,7 @@
 ---
-name: "Enterprise Sales Pitch Deck Builder"
+name: "sales-pitch-deck-builder"
+description: "Use when account research needs a buyer-specific pitch deck. Return a slide plan tied to buyer pains and a single next decision."
+display_name: "Enterprise Sales Pitch Deck Builder"
 slug: "sales-pitch-deck-builder"
 source_type: "role-native"
 highlights: "Builds prospect-tailored sales pitch decks from discovery notes—mapping their exact pain, cost of inaction, solution architecture, ROI math, and timeline."
@@ -24,7 +26,7 @@ updated_at: "2026-12-12"
 
 ## Purpose
 
-Kill the dreaded 35-slide generic "About Us / Our History / Our Awards" corporate deck that puts enterprise buyers to sleep in slide 2. This skill builds tight, buyer-centric sales pitch decks engineered to get forwarded internally to the Economic Buyer—grounding every slide in the prospect's own verbatim pain, quantified cost of inaction, tailored architecture, and transparent ROI payback math.
+Return a slide plan tied to buyer pains and a single next decision. Label ROI hypothetical until the buyer confirms inputs.
 
 ## When to Use
 
