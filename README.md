@@ -4,6 +4,14 @@ Install a focused starter pack for your job, preview its context cost and see ex
 
 [![CI](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml) [![CLI 1.0.7](https://img.shields.io/badge/CLI-1.0.7-315e9c)](packages/cli/package.json) [![MIT license](https://img.shields.io/badge/license-MIT-35705f)](LICENSE)
 
+## Documentation & Quick Links
+
+- [Quickstart Guide](docs/QUICKSTART.md)
+- [Role-Based Agent Skills Guide](docs/GUIDE.md)
+- [Role-Based Agent Skills for AI Coding Agents](AGENTS.md)
+- [Changelog](CHANGELOG.md) · [Latest Releases](https://github.com/haardikmiglani/role-based-agent-skills/releases)
+- [Live Agent Skills Directory](https://www.haardik.in/tools/agent-skills)
+
 **57 skills · 25 roles · 7 departments** · [Browse by role](#browse-by-role) · [Search the directory](https://www.haardik.in/tools/agent-skills)
 
 ## Try one skill in a temporary project
@@ -258,4 +266,4 @@ The [registry](registry.json) and index are generated from [skills](skills), [ro
 
 - [Skill Auditor Linter](https://github.com/haardikmiglani/skill-auditor-linter) checks SKILL.md files before installation.
 - [API Rehearsal](https://github.com/haardikmiglani/api-rehearsal) turns reviewed API plans into local Python tests.
-- [API Rehearsal MCP](https://github.com/haardikmiglani/api-rehearsal#connect-your-assistant) validates a plan and packages a kit for a connected assistant.
+- [API Rehearsal MCP setup](https://github.com/haardikmiglani/api-rehearsal#connect-your-assistant) explains how to validate plans and connect an assistant to the hosted endpoint.
