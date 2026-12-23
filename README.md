@@ -1,4 +1,4 @@
-<a href="https://www.haardik.in/tools/agent-skills"><img src="docs/hero.svg" width="100%" alt="Agent Skills. Pick a job title such as CTO, PM, SDR, QA or CFO, and four skills for that role light up."></a>
+<a href="https://www.haardik.in/tools/agent-skills"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/hero-still.webp"><img src="docs/hero.webp" width="100%" alt="Agent Skills: a robot between two shelves of job cartridges holds one marked CTO, then PM, then QA."></picture></a>
 
 # Agent skills by role for Claude Code, Codex, Cursor, Gemini CLI and Windsurf
 
@@ -48,7 +48,7 @@ Some skills were written for this repository. Others are adapted from community 
 
 ## One skill, five coding agents
 
-![One SKILL.md file of 534 tokens installs into Claude Code, Codex, Cursor, Gemini CLI and Windsurf](docs/agents.svg)
+![Five robots named Claude Code, Codex, Cursor, Gemini CLI and Windsurf, each holding the same SKILL.md](docs/agents.webp)
 
 | Agent | `--agent` | Installs to |
 | --- | --- | --- |
