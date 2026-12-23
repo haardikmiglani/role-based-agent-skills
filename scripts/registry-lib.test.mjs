@@ -33,7 +33,7 @@ risk_level: "read-only"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
+  x: "example_handle"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["accounting", "reconciliation", "audit"]
 updated_at: "2026-12-10"
@@ -116,7 +116,7 @@ test('parseSkillMarkdown parses inline arrays, block arrays, upstream metadata, 
     'Duplicate vendor detection',
   ]);
   assert.equal(frontmatter.creator.github, 'haardikmiglani');
-  assert.equal(frontmatter.creator.x, 'thehaardik');
+  assert.equal(frontmatter.creator.x, 'example_handle');
   assert.ok(body.includes('## Purpose'));
 });
 
@@ -215,7 +215,7 @@ test('buildRegistryPayload, buildSitemapPayload, Hall of Fame, and README inject
 
   const creatorsMd = renderReadmeCreators(registry);
   assert.ok(creatorsMd.includes('[@haardikmiglani](https://github.com/haardikmiglani)'));
-  assert.ok(creatorsMd.includes('[X @thehaardik](https://x.com/thehaardik)'));
+  assert.ok(creatorsMd.includes('[X @example_handle](https://x.com/example_handle)'));
 
   const indexMd = renderReadmeRoleIndex(registry);
   assert.ok(indexMd.includes('[**Finance & Legal**](docs/SKILLS.md#finance--legal)'));

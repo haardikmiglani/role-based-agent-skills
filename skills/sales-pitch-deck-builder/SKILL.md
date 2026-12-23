@@ -18,7 +18,6 @@ risk_level: "file-write"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["sales-deck", "pitch-deck", "enterprise-sales", "roi-case", "sales-enablement"]
 updated_at: "2026-12-12"

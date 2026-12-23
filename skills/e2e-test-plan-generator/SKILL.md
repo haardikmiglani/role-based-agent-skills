@@ -18,7 +18,6 @@ risk_level: "file-write"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["qa", "testing", "e2e", "playwright", "edge-cases"]
 updated_at: "2026-12-10"

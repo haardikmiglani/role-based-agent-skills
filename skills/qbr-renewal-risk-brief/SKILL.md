@@ -18,7 +18,6 @@ risk_level: "read-only"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["customer-success", "qbr", "churn-prevention", "renewals", "expansion"]
 updated_at: "2026-12-12"

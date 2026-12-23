@@ -18,7 +18,6 @@ risk_level: "file-write"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["social-media", "content-creator", "linkedin", "twitter-x", "short-form-video"]
 updated_at: "2026-12-12"

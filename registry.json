@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T13:27:14.586Z",
+  "generated_at": "2026-12-23T14:18:46.663Z",
   "repo": "haardikmiglani/role-based-agent-skills",
   "website_base_url": "https://www.haardik.in/tools/agent-skills",
   "stats": {
@@ -855,7 +855,6 @@
     {
       "name": "Haardik",
       "github": "haardikmiglani",
-      "x": "thehaardik",
       "source_url": "https://github.com/haardikmiglani/role-based-agent-skills",
       "skill_count": 24,
       "skill_slugs": [
@@ -1730,7 +1729,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -1784,7 +1782,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2008,7 +2005,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2059,7 +2055,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2111,7 +2106,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2163,7 +2157,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2215,7 +2208,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2267,7 +2259,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2318,7 +2309,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2826,7 +2816,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -2932,7 +2921,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3041,7 +3029,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3149,7 +3136,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3369,7 +3355,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3421,7 +3406,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3473,7 +3457,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3584,7 +3567,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3638,7 +3620,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3692,7 +3673,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3743,7 +3723,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3795,7 +3774,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -3846,7 +3824,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -4123,7 +4100,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [
@@ -4176,7 +4152,6 @@
       "creator": {
         "name": "Haardik",
         "github": "haardikmiglani",
-        "x": "thehaardik",
         "source_url": "https://github.com/haardikmiglani/role-based-agent-skills"
       },
       "tags": [

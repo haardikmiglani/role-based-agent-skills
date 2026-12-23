@@ -18,7 +18,6 @@ risk_level: "file-write"
 creator:
   name: "Haardik"
   github: "haardikmiglani"
-  x: "thehaardik"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
 tags: ["onboarding", "people-ops", "hr", "30-60-90", "ramp-plan"]
 updated_at: "2026-12-12"
