@@ -66,10 +66,10 @@ Before opening a Pull Request, run:
 npm run validate
 ```
 
-To preview regenerated `registry.json`, `sitemap-data.json`, and `README.md` locally:
+To preview regenerated `registry.json`, `sitemap-data.json`, `README.md` and `docs/SKILLS.md` locally:
 
 ```bash
 npm run build:registry
 ```
 
-Note: You do **not** need to hand-edit `registry.json`, `sitemap-data.json`, or the auto-generated `README.md` index table in your PR—our GitHub Action rebuilds them automatically upon merge to `main`.
+Note: You do **not** need to hand-edit `registry.json`, `sitemap-data.json`, or the generated tables in `README.md` and `docs/SKILLS.md` in your PR—our GitHub Action rebuilds them automatically upon merge to `main`.

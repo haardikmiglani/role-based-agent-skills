@@ -4,14 +4,13 @@ import {
   buildRegistryPayload,
   buildSitemapPayload,
   computeMetrics,
-  injectReadmeCreators,
-  injectReadmeHallOfFame,
   injectReadmeRoleIndex,
   isValidIsoDate,
   parseSkillMarkdown,
   renderReadmeCreators,
   renderReadmeHallOfFame,
   renderReadmeRoleIndex,
+  renderSkillsPage,
   validateRepositoryData,
 } from './registry-lib.mjs';
 
@@ -214,32 +213,19 @@ test('buildRegistryPayload, buildSitemapPayload, Hall of Fame, and README inject
   assert.ok(hofMd.includes('anthropics/skills'));
   assert.ok(!hofMd.includes('close-check'));
 
-  const updatedHof = injectReadmeHallOfFame(
-    'Top\n<!-- HALL_OF_FAME:START -->\nold-hof\n<!-- HALL_OF_FAME:END -->\nBottom',
-    hofMd,
-  );
-  assert.ok(updatedHof.includes('DietrichGebert/ponytail'));
-  assert.ok(!updatedHof.includes('old-hof'));
-
   const creatorsMd = renderReadmeCreators(registry);
   assert.ok(creatorsMd.includes('[@haardikmiglani](https://github.com/haardikmiglani)'));
   assert.ok(creatorsMd.includes('[X @thehaardik](https://x.com/thehaardik)'));
 
-  const updatedCreators = injectReadmeCreators(
-    'Top\n<!-- CREATORS:START -->\nold-creators\n<!-- CREATORS:END -->\nBottom',
-    creatorsMd,
-  );
-  assert.ok(updatedCreators.includes('[@haardikmiglani](https://github.com/haardikmiglani)'));
-  assert.ok(!updatedCreators.includes('old-creators'));
-
   const indexMd = renderReadmeRoleIndex(registry);
-  assert.ok(indexMd.includes('<details open>'));
-  assert.ok(indexMd.includes('Finance & Legal'));
-  assert.ok(
-    indexMd.includes(
-      '<a href="https://www.haardik.in/tools/agent-skills/role/accountant" target="_blank" rel="noopener noreferrer">Browse CPA ↗</a>',
-    ),
-  );
+  assert.ok(indexMd.includes('[**Finance & Legal**](docs/SKILLS.md#finance--legal)'));
+  assert.ok(!indexMd.includes('SKILL.md)'), 'the README lists departments only');
+
+  const page = renderSkillsPage(registry);
+  assert.ok(page.includes('## Finance & Legal'));
+  assert.ok(page.includes('](https://www.haardik.in/tools/agent-skills/role/accountant)'));
+  assert.ok(page.includes('](../skills/close-check/SKILL.md)'));
+  assert.ok(!page.includes('](skills/'));
 
   const updated = injectReadmeRoleIndex(
     'Header\n<!-- ROLE_INDEX:START -->\nold\n<!-- ROLE_INDEX:END -->\nFooter',

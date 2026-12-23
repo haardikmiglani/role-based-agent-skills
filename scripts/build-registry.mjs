@@ -5,13 +5,10 @@ import { fileURLToPath } from 'node:url';
 import {
   buildRegistryPayload,
   buildSitemapPayload,
-  injectReadmeCreators,
-  injectReadmeHallOfFame,
   injectReadmeRoleIndex,
   parseSkillMarkdown,
-  renderReadmeCreators,
-  renderReadmeHallOfFame,
   renderReadmeRoleIndex,
+  renderSkillsPage,
   validateRepositoryData,
 } from './registry-lib.mjs';
 
@@ -122,21 +119,12 @@ function main() {
   );
 
   if (fs.existsSync(readmePath)) {
-    let readmeRaw = fs.readFileSync(readmePath, 'utf8');
-    if (readmeRaw.includes('<!-- HALL_OF_FAME:START -->')) {
-      const hallOfFameMd = renderReadmeHallOfFame(registry);
-      readmeRaw = injectReadmeHallOfFame(readmeRaw, hallOfFameMd);
-    }
-    if (readmeRaw.includes('<!-- CREATORS:START -->')) {
-      const creatorsMd = renderReadmeCreators(registry);
-      readmeRaw = injectReadmeCreators(readmeRaw, creatorsMd);
-    }
+    const readmeRaw = fs.readFileSync(readmePath, 'utf8');
     const roleIndexMd = renderReadmeRoleIndex(registry);
     const updatedReadme = injectReadmeRoleIndex(readmeRaw, roleIndexMd);
     fs.writeFileSync(readmePath, updatedReadme, 'utf8');
-    console.log(
-      `Updated ${path.relative(ROOT_DIR, readmePath)} Hall of Fame, creators & role index`,
-    );
+    fs.writeFileSync(path.join(ROOT_DIR, 'docs', 'SKILLS.md'), renderSkillsPage(registry), 'utf8');
+    console.log('Updated the README department table and docs/SKILLS.md');
   } else {
     console.error('README.md not found — cannot update role index.');
     process.exit(1);
