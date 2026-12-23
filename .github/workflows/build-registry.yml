@@ -49,18 +49,20 @@ jobs:
             echo "Registry artifacts are already up to date."
           fi
 
-      # Optional: Trigger static rebuild of haardikmiglani/haardik-site whenever skills change.
-      # Create a Fine-Grained PAT with Contents: Read & Write on haardikmiglani/haardik-site
-      # and store it as repository secret HAARDIK_SITE_DISPATCH_TOKEN, then uncomment below:
-      #
-      # - name: Trigger haardik-site SSG rebuild
-      #   if: ${{ secrets.HAARDIK_SITE_DISPATCH_TOKEN != '' }}
-      #   env:
-      #     DISPATCH_TOKEN: ${{ secrets.HAARDIK_SITE_DISPATCH_TOKEN }}
-      #   run: |
-      #     curl -fsSL -X POST \
-      #       -H "Accept: application/vnd.github+json" \
-      #       -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
-      #       -H "X-GitHub-Api-Version: 2022-11-28" \
-      #       https://api.github.com/repos/haardikmiglani/haardik-site/dispatches \
-      #       -d '{"event_type":"agent_skills_registry_updated","client_payload":{"repo":"haardikmiglani/role-based-agent-skills","sha":"'"${GITHUB_SHA}"'"}}'
+  # Bring haardik.in up to date once a push to main has passed. Pull requests never see the token.
+  update-site:
+    needs: build-registry
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Start the site update
+        env:
+          GH_TOKEN: ${{ secrets.HAARDIK_SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::HAARDIK_SITE_DISPATCH_TOKEN is not set. The site will pick this up within six hours."
+            exit 0
+          fi
+          gh api -X POST repos/haardikmiglani/haardik-site/actions/workflows/sync-tool-sources.yml/dispatches -f ref=main
