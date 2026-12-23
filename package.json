@@ -1,6 +1,6 @@
 {
   "name": "role-based-agent-skills",
-  "description": "57 token-audited AI Agent Skills (SKILL.md) for 25 business roles (Sales, Marketing, Finance, Legal, Product, Data & Eng) — Claude Code, Cursor, Gemini CLI, Codex & Windsurf. Curated from @affaan-m, @msitarzewski, @nextlevelbuilder, @cloudflare, @anthropics, @garrytan, @wshobson & more · https://www.haardik.in/tools/agent-skills",
+  "description": "Agent skills (SKILL.md) for 25 job roles. Install role packs in Claude Code, Codex, Cursor, Gemini CLI and Windsurf.",
   "homepage": "https://www.haardik.in/tools/agent-skills",
   "license": "MIT",
   "repository": {
