@@ -1,4 +1,6 @@
-<a href="https://www.haardik.in/tools/agent-skills"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/hero-still.webp"><img src="docs/hero.webp" width="100%" alt="Agent Skills: a robot between two shelves of job cartridges holds one marked CTO, then PM, then QA."></picture></a>
+<p align="center">
+<a href="https://www.haardik.in/tools/agent-skills"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/hero-still.webp"><img src="docs/hero.webp" width="100%" alt="Agent Skills: an astronaut in the dark. The visor lights up with a job title: CTO, PM, QA, then SDR."></picture></a>
+</p>
 
 # Agent skills by role for Claude Code, Codex, Cursor, Gemini CLI and Windsurf
 
@@ -10,7 +12,7 @@ npx roles-skills install --role cto --dry-run
 
 **[Search the skills](https://www.haardik.in/tools/agent-skills)** · [Full list](docs/SKILLS.md) · [CLI reference](packages/cli/README.md) · [Quickstart](docs/QUICKSTART.md)
 
-[![CI](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml) [![npm](https://img.shields.io/npm/v/roles-skills?color=35c8ff&labelColor=0b1030)](https://www.npmjs.com/package/roles-skills) [![57 skills](https://img.shields.io/badge/skills-57-35e8b8?labelColor=0b1030)](docs/SKILLS.md) [![25 roles](https://img.shields.io/badge/roles-25-d8ff8a?labelColor=0b1030)](#find-agent-skills-for-your-job) [![MIT license](https://img.shields.io/badge/license-MIT-5b8cff?labelColor=0b1030)](LICENSE)
+[![CI](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/haardikmiglani/role-based-agent-skills/actions/workflows/validate-pr.yml) [![npm](https://img.shields.io/npm/v/roles-skills?color=1b2436&labelColor=05070d)](https://www.npmjs.com/package/roles-skills) [![57 skills](https://img.shields.io/badge/skills-57-1b2436?labelColor=05070d)](docs/SKILLS.md) [![25 roles](https://img.shields.io/badge/roles-25-1b2436?labelColor=05070d)](#find-agent-skills-for-your-job) [![MIT license](https://img.shields.io/badge/license-MIT-1b2436?labelColor=05070d)](LICENSE)
 
 ## Install agent skills with one command
 
@@ -48,7 +50,7 @@ Some skills were written for this repository. Others are adapted from community 
 
 ## One skill, five coding agents
 
-![Five robots named Claude Code, Codex, Cursor, Gemini CLI and Windsurf, each holding the same SKILL.md](docs/agents.webp)
+<img src="docs/agents.webp" width="100%" alt="Five astronauts side by side: Claude Code, Codex, Cursor, Gemini CLI and Windsurf.">
 
 | Agent | `--agent` | Installs to |
 | --- | --- | --- |
