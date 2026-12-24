@@ -110,6 +110,6 @@ npm --prefix packages/cli test
 
 - **[Skill Auditor Linter](https://github.com/haardikmiglani/skill-auditor-linter)**: a linter and security scanner for `SKILL.md` files.
 - **[API Rehearsal](https://github.com/haardikmiglani/api-rehearsal)**: contract tests from your API docs.
-- **[24 free developer tools](https://www.haardik.in/tools)** that run in your browser.
+- **[26 free developer tools](https://www.haardik.in/tools)** that run in your browser.
 
 [Guide](docs/GUIDE.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Notes for coding agents](AGENTS.md) · Built by [Haardik Miglani](https://www.haardik.in)
