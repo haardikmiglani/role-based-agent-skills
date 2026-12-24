@@ -40,8 +40,8 @@ jobs:
       - name: Commit updated registry, sitemap, and README if changed
         run: |
           if [[ -n "$(git status --porcelain registry.json sitemap-data.json README.md docs/SKILLS.md)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git config user.name "Haardik Miglani"
+            git config user.email "370452452+haardikmiglani@users.noreply.github.com"
             git add registry.json sitemap-data.json README.md docs/SKILLS.md
             git commit -m "chore(registry): rebuild registry.json, sitemap-data.json & README index [skip ci]"
             git push
