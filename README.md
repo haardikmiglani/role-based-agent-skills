@@ -98,7 +98,9 @@ Yes. Each file follows the [Agent Skills specification](https://agentskills.io/s
 
 ### Will skills fill up my context window?
 
-The preview gives a token count for each skill. Counts are estimates for comparing packs, and your model may count differently.
+The preview gives a token count for each skill. It covers the instructions below the frontmatter, because that is what an agent loads when it uses the skill. Counts are estimates (characters divided by four) for comparing packs, and your model may count differently.
+
+[Skill Auditor](https://github.com/haardikmiglani/skill-auditor-linter) shows this number as **Body**. Its first number, `Tokens`, is for the whole file with all directory details, so it is higher: about 4,150 for the CTO pack, compared with about 2,730 here.
 
 ## Contribute a skill
 

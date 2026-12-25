@@ -52,7 +52,7 @@ npx roles-skills audit --max-tokens 4000
 | `roles-skills install <slug...>` | Installs one or more specific skills by slug from `registry.json`. | `--agent`, `--global`, `--dry-run`, `--registry` |
 | `roles-skills list` | Lists all 57 skills (or all 25 roles with `--roles`) with token cost & risk level. | `--roles`, `--role`, `--json`, `--registry` |
 | `roles-skills update` | Scans detected agent folders and refreshes installed skills matching the registry. | `--agent`, `--global`, `--dry-run`, `--registry` |
-| `roles-skills audit [dir]` | Validates frontmatter, required sections, risk-tier mismatches, and token budgets. Skills from elsewhere need only a name and description. | `--max-tokens <n>`, `--agent`, `--global`, `--json` |
+| `roles-skills audit [dir]` | Validates frontmatter, required sections, risk-tier mismatches, and token budgets. Tokens cover the text below the frontmatter. Skills from elsewhere need only a name and description. | `--max-tokens <n>`, `--agent`, `--global`, `--json` |
 
 ### Exit Codes
 
