@@ -1,26 +1,22 @@
 ---
-name: "api-contract-migration-guard"
+name: api-contract-migration-guard
 description: "Use when an OpenAPI or database change may break existing clients. Return a compatibility matrix by consumer with a failing example and migration order."
-display_name: "API Schema & Zero-Downtime Migration Reviewer"
-slug: "api-contract-migration-guard"
-source_type: "role-native"
-highlights: "Catches ACCESS EXCLUSIVE table locks, non-null migration traps, and breaking REST/GraphQL payload changes before production deploy."
-primary_role: "backend-engineer"
-roles: ["backend-engineer", "frontend-engineer", "cto", "qa-engineer"]
-summary: "Review OpenAPI specs, SQL migrations, and backend diffs to catch breaking API changes, table locks, and unsafe rollouts before deploy."
-use_cases:
-  - "Reviewing a PR that alters REST/GraphQL payloads to guarantee backwards compatibility with mobile and web clients"
-  - "Auditing PostgreSQL or MySQL migrations for full-table locks, non-null column traps, and missing concurrent indexes"
-  - "Generating an expand-and-contract rollout sequence for zero-downtime column renames or type changes"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "api", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "API Schema & Zero-Downtime Migration Reviewer"
+  primary_role: "backend-engineer"
+  roles: "backend-engineer, frontend-engineer, cto, qa-engineer"
+  summary: "Review OpenAPI specs, SQL migrations, and backend diffs to catch breaking API changes, table locks, and unsafe rollouts before deploy."
+  highlights: "Catches ACCESS EXCLUSIVE table locks, non-null migration traps, and breaking REST/GraphQL payload changes before production deploy."
+  use_cases: "Reviewing a PR that alters REST/GraphQL payloads to guarantee backwards compatibility with mobile and web clients | Auditing PostgreSQL or MySQL migrations for full-table locks, non-null column traps, and missing concurrent indexes | Generating an expand-and-contract rollout sequence for zero-downtime column renames or type changes"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, api, markdown"
+  risk_level: "read-only"
+  tags: "api-design, database-migrations, zero-downtime, backend, postgres"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["api-design", "database-migrations", "zero-downtime", "backend", "postgres"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

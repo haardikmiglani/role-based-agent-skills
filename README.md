@@ -25,10 +25,10 @@ npx roles-skills install --role cto --agent codex            # install the start
 npx roles-skills audit --max-tokens 4000                     # check what you have installed
 ```
 
-The CTO starter pack is four skills and about 2,730 tokens. Add `--all` for every skill mapped to the role, or name single skills: `npx roles-skills install grill-me humanizer`.
+The CTO starter pack is four skills and about 2,730 tokens. Add `--all` for every skill mapped to the role, or name single skills: `npx roles-skills install grill-me humanizer`. Add `--global` to install into your personal folders, so the skills work in every project.
 
-> [!IMPORTANT]
-> Installing or updating a skill replaces the file with the same name, including any edits you made to it. Commit your changes first.
+> [!NOTE]
+> Installing or updating a skill replaces the file with the same name. If you edited yours, the CLI saves your copy beside it as `SKILL.md.bak`.
 
 ## Find agent skills for your job
 
@@ -90,7 +90,11 @@ The install preview shows the risk level of each one, and every file is plain te
 
 ### Can I scan a skill before I install it?
 
-Yes, with [Skill Auditor Linter](https://github.com/haardikmiglani/skill-auditor-linter). It will also warn that directory fields such as `roles` and `tags` are outside the core Agent Skills spec. That is expected here, and every skill passes `roles-skills audit`.
+Yes, with [Skill Auditor Linter](https://github.com/haardikmiglani/skill-auditor-linter). Every skill here passes it with no warnings, and CI checks that on each change.
+
+### Can I use these skills in claude.ai?
+
+Yes. Each file follows the [Agent Skills specification](https://agentskills.io/specification), so you can zip a skill’s folder and upload it. Directory details such as roles and tags sit under `metadata`, where every client accepts them.
 
 ### Will skills fill up my context window?
 

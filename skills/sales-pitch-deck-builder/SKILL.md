@@ -1,26 +1,22 @@
 ---
-name: "sales-pitch-deck-builder"
+name: sales-pitch-deck-builder
 description: "Use when account research needs a buyer-specific pitch deck. Return a slide plan tied to buyer pains and a single next decision."
-display_name: "Enterprise Sales Pitch Deck Builder"
-slug: "sales-pitch-deck-builder"
-source_type: "role-native"
-highlights: "Builds prospect-tailored sales pitch decks from discovery notes—mapping their exact pain, cost of inaction, solution architecture, ROI math, and timeline."
-primary_role: "sales-ae"
-roles: ["sales-ae", "product-marketer", "sdr-bdr", "customer-success", "ceo"]
-summary: "Generate account-specific enterprise sales pitch decks and ROI business cases from discovery transcripts, prospect intel, and case studies."
-use_cases:
-  - "Building a tailored 10-slide executive proposal deck for a VP/CFO champion after a discovery call"
-  - "Converting raw discovery notes and pricing tiers into a clean ROI business-case slide deck ready to export to .pptx or Slidev"
-  - "Customizing a master sales narrative for a specific vertical (FinTech, Healthcare, DevTools) with relevant proof and security slides"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "csv", "pptx", "pdf"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Enterprise Sales Pitch Deck Builder"
+  primary_role: "sales-ae"
+  roles: "sales-ae, product-marketer, sdr-bdr, customer-success, ceo"
+  summary: "Generate account-specific enterprise sales pitch decks and ROI business cases from discovery transcripts, prospect intel, and case studies."
+  highlights: "Builds prospect-tailored sales pitch decks from discovery notes—mapping their exact pain, cost of inaction, solution architecture, ROI math, and timeline."
+  use_cases: "Building a tailored 10-slide executive proposal deck for a VP/CFO champion after a discovery call | Converting raw discovery notes and pricing tiers into a clean ROI business-case slide deck ready to export to .pptx or Slidev | Customizing a master sales narrative for a specific vertical (FinTech, Healthcare, DevTools) with relevant proof and security slides"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, pptx, pdf"
+  risk_level: "file-write"
+  tags: "sales-deck, pitch-deck, enterprise-sales, roi-case, sales-enablement"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["sales-deck", "pitch-deck", "enterprise-sales", "roi-case", "sales-enablement"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

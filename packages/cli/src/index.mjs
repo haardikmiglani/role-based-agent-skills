@@ -22,5 +22,6 @@ export {
   REQUIRED_SECTIONS,
   SLUG_REGEX,
   computeMetrics,
+  expandMetadata,
   parseSkillMarkdown,
 } from './skill-parser.mjs';

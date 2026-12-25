@@ -180,7 +180,47 @@ export function parseSkillMarkdown(rawContent) {
     }
   }
 
-  return { frontmatter: data, body };
+  return { frontmatter: expandMetadata(data), body };
+}
+
+/** The top-level fields that claude.ai uploads and the Agent Skills specification accept. */
+export const PORTABLE_FIELDS = ['name', 'description', 'license', 'compatibility', 'metadata', 'allowed-tools'];
+
+/** Top-level fields in a SKILL.md that belong under metadata. */
+export function misplacedFields(rawContent) {
+  const block = rawContent.replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
+  return [...block.matchAll(/^([\w-]+):/gm)].map((match) => match[1]).filter((key) => !PORTABLE_FIELDS.includes(key));
+}
+
+const LIST_FIELDS = ['roles', 'agents', 'inputs', 'tags'];
+
+/**
+ * SKILL.md allows only a few top-level fields, so directory details are strings under `metadata`.
+ * This turns them back into the lists and objects used by the registry. Files in the older layout,
+ * with every detail at the top level, are returned as they are.
+ */
+export function expandMetadata(frontmatter) {
+  const { metadata, ...fields } = frontmatter;
+  if (!metadata || typeof metadata !== 'object' || Array.isArray(metadata) || !metadata.primary_role) {
+    return frontmatter;
+  }
+  const { creator_name, creator_github, creator_x, source_url, use_cases, ...rest } = metadata;
+  const split = (value, separator) => String(value).split(separator).map((item) => item.trim()).filter(Boolean);
+  for (const field of LIST_FIELDS) {
+    if (rest[field] !== undefined) rest[field] = split(rest[field], ',');
+  }
+  return {
+    ...fields,
+    slug: fields.name,
+    ...rest,
+    ...(use_cases !== undefined ? { use_cases: split(use_cases, ' | ') } : {}),
+    creator: {
+      ...(creator_name !== undefined ? { name: creator_name } : {}),
+      ...(creator_github !== undefined ? { github: creator_github } : {}),
+      ...(creator_x !== undefined ? { x: creator_x } : {}),
+      ...(source_url !== undefined ? { source_url } : {}),
+    },
+  };
 }
 
 export function isValidIsoDate(dateStr) {

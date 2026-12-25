@@ -1,6 +1,8 @@
 name: Validate PR Skills & Schema
 
 on:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
     paths:
@@ -40,3 +42,9 @@ jobs:
 
       - name: Run CLI unit tests
         run: node --test packages/cli/test/*.test.mjs
+
+      - name: Lint every skill against the Agent Skills specification
+        uses: haardikmiglani/skill-auditor-linter@156460a77a8eb88d628abc88addf99382ee77dd6 # v1.3.0
+        with:
+          path: skills
+          fail-on: warn

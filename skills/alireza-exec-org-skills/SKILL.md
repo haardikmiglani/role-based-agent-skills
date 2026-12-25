@@ -1,28 +1,24 @@
 ---
-name: "alireza-exec-org-skills"
+name: alireza-exec-org-skills
 description: "Use when quarterly OKRs compete for the same budget. Return a ranked decision memo with cost, accountable executive and displaced goal."
-display_name: "C-Level & Org Strategy Suite"
-slug: "alireza-exec-org-skills"
-source_type: "curated-upstream"
-upstream_repo: "alirezarezvani/claude-skills"
-install_cmd: "npx skills add alirezarezvani/claude-skills"
-highlights: "31k+ star cross-company skill suite spanning C-level advisory, OKR alignment, financial planning, product strategy, SEO, and RevOps."
-primary_role: "ceo"
-roles: ["ceo", "cfo-fpa", "accountant", "product-manager", "seo-content-marketer", "performance-marketer", "revops-sales-ops"]
-summary: "Run structured C-suite advisory, quarterly OKR alignment, GTM unit economics, and cross-functional operating reviews."
-use_cases:
-  - "Prepare quarterly executive operating reviews aligning Finance, Product, Growth, and RevOps KPIs"
-  - "Pressure-test expansion bets, hiring plans, and channel CAC payback before committing annual budget"
-  - "Translate company-level strategic priorities into measurable departmental OKRs and weekly scorecards"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["quarterly KPIs", "financial actuals", "roadmap & GTM goals"]
-risk_level: "read-only"
-creator:
-  name: "Alireza Rezvani"
-  github: "alirezarezvani"
+metadata:
+  display_name: "C-Level & Org Strategy Suite"
+  primary_role: "ceo"
+  roles: "ceo, cfo-fpa, accountant, product-manager, seo-content-marketer, performance-marketer, revops-sales-ops"
+  summary: "Run structured C-suite advisory, quarterly OKR alignment, GTM unit economics, and cross-functional operating reviews."
+  highlights: "31k+ star cross-company skill suite spanning C-level advisory, OKR alignment, financial planning, product strategy, SEO, and RevOps."
+  use_cases: "Prepare quarterly executive operating reviews aligning Finance, Product, Growth, and RevOps KPIs | Pressure-test expansion bets, hiring plans, and channel CAC payback before committing annual budget | Translate company-level strategic priorities into measurable departmental OKRs and weekly scorecards"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "quarterly KPIs, financial actuals, roadmap & GTM goals"
+  risk_level: "read-only"
+  tags: "executive-strategy, okrs, finance, revops, growth"
+  source_type: "curated-upstream"
+  upstream_repo: "alirezarezvani/claude-skills"
+  install_cmd: "npx skills add alirezarezvani/claude-skills"
+  creator_name: "Alireza Rezvani"
+  creator_github: "alirezarezvani"
   source_url: "https://github.com/alirezarezvani/claude-skills"
-tags: ["executive-strategy", "okrs", "finance", "revops", "growth"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # C-Level & Org Strategy Suite

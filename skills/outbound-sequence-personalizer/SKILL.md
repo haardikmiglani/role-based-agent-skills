@@ -1,42 +1,22 @@
 ---
-name: "outbound-sequence-personalizer"
+name: outbound-sequence-personalizer
 description: "Use when prospect research needs a personalized outbound sequence. Return drafts by channel with a sourced opening and one ask."
-display_name: "Outbound Sequence Personalizer"
-slug: "outbound-sequence-personalizer"
-source_type: "role-native"
-primary_role: "sdr-bdr"
-roles:
-  - "sdr-bdr"
-  - "sales-ae"
-  - "marketing-executive"
-summary: "Generate multi-channel outbound email, LinkedIn, and call-opener sequences anchored to real account triggers and persona pain."
-highlights: "Builds 4-touch hyper-relevant outbound sequences using verified company triggers—zero generic fluff, AI clichés, or spammy filler."
-use_cases:
-  - "Crafting a 4-touch email + LinkedIn + cold-call opener sequence for 10 Tier-1 target accounts"
-  - "Rewriting a low-reply (<1%) SDR cadence into trigger-led, under-90-word executive emails"
-  - "Building a warm re-engagement sequence for closed-lost opportunities 6 months after an original evaluation"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "csv"
-  - "markdown"
-  - "json"
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Outbound Sequence Personalizer"
+  primary_role: "sdr-bdr"
+  roles: "sdr-bdr, sales-ae, marketing-executive"
+  summary: "Generate multi-channel outbound email, LinkedIn, and call-opener sequences anchored to real account triggers and persona pain."
+  highlights: "Builds 4-touch hyper-relevant outbound sequences using verified company triggers—zero generic fluff, AI clichés, or spammy filler."
+  use_cases: "Crafting a 4-touch email + LinkedIn + cold-call opener sequence for 10 Tier-1 target accounts | Rewriting a low-reply (<1%) SDR cadence into trigger-led, under-90-word executive emails | Building a warm re-engagement sequence for closed-lost opportunities 6 months after an original evaluation"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, markdown, json"
+  risk_level: "file-write"
+  tags: "outbound, cold-email, sdr, sales-sequences, prospecting"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "outbound"
-  - "cold-email"
-  - "sdr"
-  - "sales-sequences"
-  - "prospecting"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

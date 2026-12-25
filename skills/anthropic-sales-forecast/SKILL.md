@@ -1,29 +1,25 @@
 ---
-name: "anthropic-sales-forecast"
+name: anthropic-sales-forecast
 description: "Use when a CRM export needs a commit and upside forecast. Return a forecast by period and category with deal IDs."
-display_name: "Anthropic Weighted Sales Forecast"
-slug: "anthropic-sales-forecast"
-source_type: "official-vendor"
-upstream_repo: "anthropics/knowledge-work-plugins"
-install_cmd: "npx skills add anthropics/knowledge-work-plugins"
-highlights: "Anthropic's official Knowledge Work sales forecasting skill—weights pipeline deals by evidence, flags slip risk, and outputs Commit/Best-Case/Upside calls."
-primary_role: "revops-sales-ops"
-roles: ["revops-sales-ops", "sales-ae", "cfo-fpa", "ceo"]
-summary: "Audit CRM opportunity exports into weighted Commit, Best-Case, and Upside quarterly revenue forecasts with deal-by-deal slip risk."
-use_cases:
-  - "Generating a Monday morning CRO/CFO forecast rollup separating verified Commit from optimistic sandbag or hope-cast deals"
-  - "Running deal-level slippage diagnostics across stage age, close-date pushes, and missing economic buyer sign-offs"
-  - "Modeling quarterly pipeline coverage ratios (3x–4x) and pull-forward scenarios to hit board ARR targets"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic Weighted Sales Forecast"
+  primary_role: "revops-sales-ops"
+  roles: "revops-sales-ops, sales-ae, cfo-fpa, ceo"
+  summary: "Audit CRM opportunity exports into weighted Commit, Best-Case, and Upside quarterly revenue forecasts with deal-by-deal slip risk."
+  highlights: "Anthropic's official Knowledge Work sales forecasting skill—weights pipeline deals by evidence, flags slip risk, and outputs Commit/Best-Case/Upside calls."
+  use_cases: "Generating a Monday morning CRO/CFO forecast rollup separating verified Commit from optimistic sandbag or hope-cast deals | Running deal-level slippage diagnostics across stage age, close-date pushes, and missing economic buyer sign-offs | Modeling quarterly pipeline coverage ratios (3x–4x) and pull-forward scenarios to hit board ARR targets"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, markdown"
+  risk_level: "read-only"
+  tags: "sales-forecast, revops, pipeline, arr, anthropic-official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/knowledge-work-plugins"
+  install_cmd: "npx skills add anthropics/knowledge-work-plugins"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/knowledge-work-plugins"
-tags: ["sales-forecast", "revops", "pipeline", "arr", "anthropic-official"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

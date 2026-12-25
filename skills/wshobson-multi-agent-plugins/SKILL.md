@@ -1,28 +1,24 @@
 ---
-name: "wshobson-multi-agent-plugins"
+name: wshobson-multi-agent-plugins
 description: "Use when a workflow needs independent agent handoffs. Return a dependency graph with one writer per artifact and acceptance checks."
-display_name: "Multi-Harness Agent Orchestrator"
-slug: "wshobson-multi-agent-plugins"
-source_type: "curated-upstream"
-upstream_repo: "wshobson/agents"
-install_cmd: "/plugin marketplace add wshobson/agents"
-highlights: "43.5k+ star composable multi-harness plugin architecture for lean sub-agent delegation across Claude Code, Cursor, and Codex."
-primary_role: "cto"
-roles: ["cto", "backend-engineer", "devops-sre", "product-manager", "data-analyst"]
-summary: "Compose granular, single-purpose agent plugins and sub-agent handoffs without bloating workspace context windows."
-use_cases:
-  - "Break a complex migration or platform initiative into modular, single-responsibility agent workflows"
-  - "Design portable Markdown skills that work identically across Claude Code, Cursor, and Codex"
-  - "Reduce context token consumption by decomposing monolithic system prompts into composable plugins"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["system architecture", "monolithic prompts or rules", "workflow requirements"]
-risk_level: "read-only"
-creator:
-  name: "Seth Hobson"
-  github: "wshobson"
+metadata:
+  display_name: "Multi-Harness Agent Orchestrator"
+  primary_role: "cto"
+  roles: "cto, backend-engineer, devops-sre, product-manager, data-analyst"
+  summary: "Compose granular, single-purpose agent plugins and sub-agent handoffs without bloating workspace context windows."
+  highlights: "43.5k+ star composable multi-harness plugin architecture for lean sub-agent delegation across Claude Code, Cursor, and Codex."
+  use_cases: "Break a complex migration or platform initiative into modular, single-responsibility agent workflows | Design portable Markdown skills that work identically across Claude Code, Cursor, and Codex | Reduce context token consumption by decomposing monolithic system prompts into composable plugins"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "system architecture, monolithic prompts or rules, workflow requirements"
+  risk_level: "read-only"
+  tags: "multi-agent, plugins, orchestration, architecture, context-budget"
+  source_type: "curated-upstream"
+  upstream_repo: "wshobson/agents"
+  install_cmd: "/plugin marketplace add wshobson/agents"
+  creator_name: "Seth Hobson"
+  creator_github: "wshobson"
   source_url: "https://github.com/wshobson/agents"
-tags: ["multi-agent", "plugins", "orchestration", "architecture", "context-budget"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Multi-Harness Agent Orchestrator

@@ -151,7 +151,10 @@ test('buildSingleSkillInstallCommand outputs agent-specific target directories',
   assert.ok(claude.includes('.claude/skills/ledger-reconciliation-auditor/SKILL.md'));
 
   const cursor = buildSingleSkillInstallCommand(SKILLS[0], 'cursor');
-  assert.ok(cursor.includes('.cursor/rules/ledger-reconciliation-auditor.mdc'));
+  assert.ok(cursor.includes('.cursor/skills/ledger-reconciliation-auditor/SKILL.md'));
+
+  const codex = buildSingleSkillInstallCommand(SKILLS[0], 'codex');
+  assert.ok(codex.includes('.agents/skills/ledger-reconciliation-auditor/SKILL.md'));
 
   const gemini = buildSingleSkillInstallCommand(SKILLS[0], 'gemini-cli');
   assert.ok(gemini.includes('.gemini/skills/ledger-reconciliation-auditor/SKILL.md'));

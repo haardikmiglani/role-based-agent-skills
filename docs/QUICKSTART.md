@@ -25,4 +25,4 @@ npx roles-skills install --role cto --agent codex
 npx roles-skills audit --max-tokens 4000
 ```
 
-Codex skills are written under `.agents/skills/`. Review existing files before installing: matching skill paths can be replaced. See the [full guide](GUIDE.md) for agent directories, package selection and registry maintenance.
+Codex skills are written under `.agents/skills/`. If you edited an installed skill, your copy is saved as `SKILL.md.bak`. See the [full guide](GUIDE.md) for agent directories, package selection and registry maintenance.

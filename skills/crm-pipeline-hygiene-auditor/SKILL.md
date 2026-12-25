@@ -1,43 +1,22 @@
 ---
-name: "crm-pipeline-hygiene-auditor"
+name: crm-pipeline-hygiene-auditor
 description: "Use when a pipeline export needs stale or duplicate deal cleanup. Return a queue by opportunity ID with reason and suggested owner action."
-display_name: "CRM Pipeline Hygiene & Deal Risk Auditor"
-slug: "crm-pipeline-hygiene-auditor"
-source_type: "role-native"
-primary_role: "revops-sales-ops"
-roles:
-  - "revops-sales-ops"
-  - "sales-ae"
-  - "cfo-fpa"
-  - "business-ops"
-summary: "Audit CRM opportunity exports for stale deals, slipped close dates, single-threaded risk, and inflated commit forecasts."
-highlights: "Flags zombie pipeline, missing champion contacts, stage-duration anomalies, and push-rate red flags across HubSpot or Salesforce exports."
-use_cases:
-  - "Running a pre-forecast hygiene audit on a Salesforce or HubSpot opportunities CSV before Monday's CRO review"
-  - "Quantifying real weighted pipeline coverage after stripping out ghosted or slipped-3x deals"
-  - "Generating per-rep action checklists to clean up missing close plans, next steps, and buying-committee gaps"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "csv"
-  - "xlsx"
-  - "json"
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "CRM Pipeline Hygiene & Deal Risk Auditor"
+  primary_role: "revops-sales-ops"
+  roles: "revops-sales-ops, sales-ae, cfo-fpa, business-ops"
+  summary: "Audit CRM opportunity exports for stale deals, slipped close dates, single-threaded risk, and inflated commit forecasts."
+  highlights: "Flags zombie pipeline, missing champion contacts, stage-duration anomalies, and push-rate red flags across HubSpot or Salesforce exports."
+  use_cases: "Running a pre-forecast hygiene audit on a Salesforce or HubSpot opportunities CSV before Monday's CRO review | Quantifying real weighted pipeline coverage after stripping out ghosted or slipped-3x deals | Generating per-rep action checklists to clean up missing close plans, next steps, and buying-committee gaps"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, json"
+  risk_level: "read-only"
+  tags: "revops, crm-hygiene, pipeline-audit, salesforce, hubspot"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "revops"
-  - "crm-hygiene"
-  - "pipeline-audit"
-  - "salesforce"
-  - "hubspot"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

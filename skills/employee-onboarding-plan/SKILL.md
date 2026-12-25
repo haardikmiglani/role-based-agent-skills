@@ -1,26 +1,22 @@
 ---
-name: "employee-onboarding-plan"
+name: employee-onboarding-plan
 description: "Use when a new hire needs a 30/60/90-day plan. Return milestones with an owner, dependency and evidence of completion."
-display_name: "Role-Specific 30-60-90 Day Onboarding Plan"
-slug: "employee-onboarding-plan"
-source_type: "role-native"
-highlights: "Turns job scorecards and active OKRs into Day-0 IT provisioning checklists, stakeholder intro maps, and measurable 30-60-90 ramp gates."
-primary_role: "hr-recruiter"
-roles: ["hr-recruiter", "coo", "business-ops", "executive-assistant"]
-summary: "Generate a tailored 30-60-90 day onboarding roadmap with day-one IT access, key stakeholder intros, and measurable ramp milestones."
-use_cases:
-  - "Building a structured 90-day ramp plan for a newly hired engineering, sales, or operations leader"
-  - "Coordinating IT provisioning, buddy assignments, and Week 1 reading lists before a new hire's start date"
-  - "Giving managers clear 30/60/90 check-in criteria to detect ramp friction early"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "csv", "pdf"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Role-Specific 30-60-90 Day Onboarding Plan"
+  primary_role: "hr-recruiter"
+  roles: "hr-recruiter, coo, business-ops, executive-assistant"
+  summary: "Generate a tailored 30-60-90 day onboarding roadmap with day-one IT access, key stakeholder intros, and measurable ramp milestones."
+  highlights: "Turns job scorecards and active OKRs into Day-0 IT provisioning checklists, stakeholder intro maps, and measurable 30-60-90 ramp gates."
+  use_cases: "Building a structured 90-day ramp plan for a newly hired engineering, sales, or operations leader | Coordinating IT provisioning, buddy assignments, and Week 1 reading lists before a new hire's start date | Giving managers clear 30/60/90 check-in criteria to detect ramp friction early"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, pdf"
+  risk_level: "file-write"
+  tags: "onboarding, people-ops, hr, 30-60-90, ramp-plan"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["onboarding", "people-ops", "hr", "30-60-90", "ramp-plan"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

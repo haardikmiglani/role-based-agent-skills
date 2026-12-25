@@ -1,28 +1,24 @@
 ---
-name: "claude-code-templates"
+name: claude-code-templates
 description: "Use when a team needs a repeatable Claude Code setup. Return a minimal config diff with permission impact and undo steps."
-display_name: "Claude Code Templates Registry"
-slug: "claude-code-templates"
-source_type: "curated-upstream"
-upstream_repo: "davila7/claude-code-templates"
-install_cmd: "npx claude-code-templates@latest"
-highlights: "34.5k+ star open-source component registry of battle-tested agent templates, hooks, MCP presets, and slash commands across stacks."
-primary_role: "devops-sre"
-roles: ["devops-sre", "frontend-engineer", "backend-engineer", "data-analyst", "business-ops"]
-summary: "Bootstrap standardized team agent setups with vetted commands, MCP presets, hooks, and workflow templates."
-use_cases:
-  - "Stand up consistent AI agent templates across frontend, backend, data, and DevOps repositories"
-  - "Audit and cherry-pick verified slash commands and MCP server configs instead of writing from scratch"
-  - "Package internal company workflows into repeatable, version-controlled starter templates"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["project stack details", "existing agent configs", "desired automation hooks"]
-risk_level: "shell-exec"
-creator:
-  name: "Daniel Avila"
-  github: "davila7"
+metadata:
+  display_name: "Claude Code Templates Registry"
+  primary_role: "devops-sre"
+  roles: "devops-sre, frontend-engineer, backend-engineer, data-analyst, business-ops"
+  summary: "Bootstrap standardized team agent setups with vetted commands, MCP presets, hooks, and workflow templates."
+  highlights: "34.5k+ star open-source component registry of battle-tested agent templates, hooks, MCP presets, and slash commands across stacks."
+  use_cases: "Stand up consistent AI agent templates across frontend, backend, data, and DevOps repositories | Audit and cherry-pick verified slash commands and MCP server configs instead of writing from scratch | Package internal company workflows into repeatable, version-controlled starter templates"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "project stack details, existing agent configs, desired automation hooks"
+  risk_level: "shell-exec"
+  tags: "templates, mcp, devops, slash-commands, developer-experience"
+  source_type: "curated-upstream"
+  upstream_repo: "davila7/claude-code-templates"
+  install_cmd: "npx claude-code-templates@latest"
+  creator_name: "Daniel Avila"
+  creator_github: "davila7"
   source_url: "https://github.com/davila7/claude-code-templates"
-tags: ["templates", "mcp", "devops", "slash-commands", "developer-experience"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Claude Code Templates Registry

@@ -1,29 +1,25 @@
 ---
-name: "everything-claude-code"
+name: everything-claude-code
 description: "Use when a Claude Code project needs smaller context or safer hooks. Return a before-and-after context budget and proposed hook changes."
-display_name: "Everything Claude Code (ECC)"
-slug: "everything-claude-code"
-source_type: "curated-upstream"
-upstream_repo: "affaan-m/everything-claude-code"
-install_cmd: "/plugin marketplace add https://github.com/affaan-m/everything-claude-code && /plugin install ecc@ecc"
-highlights: "Viral 320k+ star agent harness optimization system with memory persistence, hooks, context budgets, and research-first workflows."
-primary_role: "cto"
-roles: ["cto", "backend-engineer", "frontend-engineer", "devops-sre", "qa-engineer"]
-summary: "Optimize agent harness context windows, persistent memory, hooks, and verification gates across engineering teams."
-use_cases:
-  - "Standardize team-wide coding agent hooks, context compaction rules, and verification checkpoints"
-  - "Audit slow or bloated multi-agent sessions to eliminate redundant tool calls and token waste"
-  - "Roll out research-first architecture and security guardrails across Claude Code, Cursor, and Codex"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["repository layout", "agent config files", "team engineering standards"]
-risk_level: "shell-exec"
-creator:
-  name: "Affaan Mustafa"
-  github: "affaan-m"
-  x: "affaan_m"
+metadata:
+  display_name: "Everything Claude Code (ECC)"
+  primary_role: "cto"
+  roles: "cto, backend-engineer, frontend-engineer, devops-sre, qa-engineer"
+  summary: "Optimize agent harness context windows, persistent memory, hooks, and verification gates across engineering teams."
+  highlights: "Viral 320k+ star agent harness optimization system with memory persistence, hooks, context budgets, and research-first workflows."
+  use_cases: "Standardize team-wide coding agent hooks, context compaction rules, and verification checkpoints | Audit slow or bloated multi-agent sessions to eliminate redundant tool calls and token waste | Roll out research-first architecture and security guardrails across Claude Code, Cursor, and Codex"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "repository layout, agent config files, team engineering standards"
+  risk_level: "shell-exec"
+  tags: "harness-optimization, context-budget, hooks, memory, engineering"
+  source_type: "curated-upstream"
+  upstream_repo: "affaan-m/everything-claude-code"
+  install_cmd: "/plugin marketplace add https://github.com/affaan-m/everything-claude-code && /plugin install ecc@ecc"
+  creator_name: "Affaan Mustafa"
+  creator_github: "affaan-m"
+  creator_x: "affaan_m"
   source_url: "https://github.com/affaan-m/everything-claude-code"
-tags: ["harness-optimization", "context-budget", "hooks", "memory", "engineering"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Everything Claude Code (ECC)

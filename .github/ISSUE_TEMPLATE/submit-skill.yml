@@ -103,7 +103,7 @@ body:
     id: creator-github
     attributes:
       label: Creator GitHub Handle (without @)
-      placeholder: "haardikmiglani"
+      placeholder: "your-github-handle"
     validations:
       required: true
 
@@ -111,7 +111,7 @@ body:
     id: creator-x
     attributes:
       label: Creator X / Twitter Handle (optional, without @)
-      placeholder: "haardikmiglani"
+      placeholder: "your-handle"
 
   - type: input
     id: source-url

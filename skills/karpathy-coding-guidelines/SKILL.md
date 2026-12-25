@@ -1,28 +1,24 @@
 ---
-name: "karpathy-coding-guidelines"
+name: karpathy-coding-guidelines
 description: "Use when a coding request risks unrelated refactors or hidden assumptions. Return the smallest patch and a verification step per requirement."
-display_name: "Karpathy LLM Coding Guidelines"
-slug: "karpathy-coding-guidelines"
-source_type: "curated-upstream"
-upstream_repo: "forrestchang/andrej-karpathy-skills"
-install_cmd: "npx skills add forrestchang/andrej-karpathy-skills"
-highlights: "Codifies Andrej Karpathy's 4 anti-hallucination engineering rules: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution."
-primary_role: "frontend-engineer"
-roles: ["frontend-engineer", "backend-engineer", "cto", "qa-engineer"]
-summary: "Eliminate silent assumptions, drive-by refactors, and over-engineering by enforcing Andrej Karpathy's four LLM coding principles."
-use_cases:
-  - "Keeping coding agents laser-focused on surgical diffs inside legacy or high-churn production repositories"
-  - "Forcing agents to surface conflicting assumptions and trade-offs explicitly before writing code"
-  - "Converting vague tickets into explicit, machine-verifiable success criteria before implementation starts"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "git-diff", "markdown"]
-risk_level: "file-write"
-creator:
-  name: "Forrest Chang"
-  github: "forrestchang"
+metadata:
+  display_name: "Karpathy LLM Coding Guidelines"
+  primary_role: "frontend-engineer"
+  roles: "frontend-engineer, backend-engineer, cto, qa-engineer"
+  summary: "Eliminate silent assumptions, drive-by refactors, and over-engineering by enforcing Andrej Karpathy's four LLM coding principles."
+  highlights: "Codifies Andrej Karpathy's 4 anti-hallucination engineering rules: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution."
+  use_cases: "Keeping coding agents laser-focused on surgical diffs inside legacy or high-churn production repositories | Forcing agents to surface conflicting assumptions and trade-offs explicitly before writing code | Converting vague tickets into explicit, machine-verifiable success criteria before implementation starts"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, git-diff, markdown"
+  risk_level: "file-write"
+  tags: "karpathy, surgical-diffs, guardrails, code-quality, verification"
+  source_type: "curated-upstream"
+  upstream_repo: "forrestchang/andrej-karpathy-skills"
+  install_cmd: "npx skills add forrestchang/andrej-karpathy-skills"
+  creator_name: "Forrest Chang"
+  creator_github: "forrestchang"
   source_url: "https://github.com/forrestchang/andrej-karpathy-skills"
-tags: ["karpathy", "surgical-diffs", "guardrails", "code-quality", "verification"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

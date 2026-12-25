@@ -1,28 +1,24 @@
 ---
-name: "ponytail"
+name: ponytail
 description: "Use when a small request is turning into a large implementation. Return the simplest viable change and a check proving it works."
-display_name: "Ponytail (Lazy Senior Dev)"
-slug: "ponytail"
-source_type: "curated-upstream"
-upstream_repo: "DietrichGebert/ponytail"
-install_cmd: "npx skills add DietrichGebert/ponytail --skill ponytail"
-highlights: "Enforces a 4-step YAGNI ladder (Delete -> Reuse -> Simplify -> Add) to stop AI agents from bloating codebases with premature abstractions."
-primary_role: "backend-engineer"
-roles: ["backend-engineer", "frontend-engineer", "cto", "qa-engineer"]
-summary: "Apply the Ponytail YAGNI decision ladder to cut over-engineered abstractions, dead layers, and speculative code before shipping."
-use_cases:
-  - "Reviewing an AI-generated feature PR before merge to strip unnecessary factories, wrappers, and speculative helpers"
-  - "Running a codebase complexity audit to quantify dead code and abstraction debt across services"
-  - "Constraining an agent to the smallest reversible diff when implementing a production bugfix or new endpoint"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "git-diff", "markdown"]
-risk_level: "file-write"
-creator:
-  name: "Dietrich Gebert"
-  github: "DietrichGebert"
+metadata:
+  display_name: "Ponytail (Lazy Senior Dev)"
+  primary_role: "backend-engineer"
+  roles: "backend-engineer, frontend-engineer, cto, qa-engineer"
+  summary: "Apply the Ponytail YAGNI decision ladder to cut over-engineered abstractions, dead layers, and speculative code before shipping."
+  highlights: "Enforces a 4-step YAGNI ladder (Delete -> Reuse -> Simplify -> Add) to stop AI agents from bloating codebases with premature abstractions."
+  use_cases: "Reviewing an AI-generated feature PR before merge to strip unnecessary factories, wrappers, and speculative helpers | Running a codebase complexity audit to quantify dead code and abstraction debt across services | Constraining an agent to the smallest reversible diff when implementing a production bugfix or new endpoint"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, git-diff, markdown"
+  risk_level: "file-write"
+  tags: "yagni, code-review, refactoring, simplicity, complexity"
+  source_type: "curated-upstream"
+  upstream_repo: "DietrichGebert/ponytail"
+  install_cmd: "npx skills add DietrichGebert/ponytail --skill ponytail"
+  creator_name: "Dietrich Gebert"
+  creator_github: "DietrichGebert"
   source_url: "https://github.com/DietrichGebert/ponytail"
-tags: ["yagni", "code-review", "refactoring", "simplicity", "complexity"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

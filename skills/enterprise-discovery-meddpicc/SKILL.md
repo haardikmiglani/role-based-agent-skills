@@ -1,26 +1,22 @@
 ---
-name: "enterprise-discovery-meddpicc"
+name: enterprise-discovery-meddpicc
 description: "Use when an enterprise opportunity needs MEDDPICC qualification. Return a scorecard with buyer quotes, gaps and next questions."
-display_name: "Enterprise Deal Qualification & MEDDPICC Coach"
-slug: "enterprise-discovery-meddpicc"
-source_type: "role-native"
-highlights: "Audits call transcripts against all 8 MEDDPICC pillars citing verbatim buyer quotes to kill happy-ears pipeline forecasting."
-primary_role: "sales-ae"
-roles: ["sales-ae", "customer-success", "marketing-executive"]
-summary: "Score active enterprise deals from call transcripts and CRM notes against MEDDPICC to expose gaps and build mutual action plans."
-use_cases:
-  - "Auditing a $100K+ pipeline deal before forecast call to expose single-threaded champion or procurement risks"
-  - "Generating tailored discovery questions and executive business-case memos from initial call transcripts"
-  - "Drafting a crisp Mutual Action Plan (MAP) working backwards from the buyer's target go-live date"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "csv", "pdf"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Enterprise Deal Qualification & MEDDPICC Coach"
+  primary_role: "sales-ae"
+  roles: "sales-ae, customer-success, marketing-executive"
+  summary: "Score active enterprise deals from call transcripts and CRM notes against MEDDPICC to expose gaps and build mutual action plans."
+  highlights: "Audits call transcripts against all 8 MEDDPICC pillars citing verbatim buyer quotes to kill happy-ears pipeline forecasting."
+  use_cases: "Auditing a $100K+ pipeline deal before forecast call to expose single-threaded champion or procurement risks | Generating tailored discovery questions and executive business-case memos from initial call transcripts | Drafting a crisp Mutual Action Plan (MAP) working backwards from the buyer's target go-live date"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, pdf"
+  risk_level: "read-only"
+  tags: "sales, meddpicc, enterprise-sales, deal-review, discovery"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["sales", "meddpicc", "enterprise-sales", "deal-review", "discovery"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

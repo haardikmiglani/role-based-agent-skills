@@ -1,28 +1,24 @@
 ---
-name: "caveman"
+name: caveman
 description: "Use when a verbose technical answer needs compression. Return a short answer preserving runnable commands, constraints and caveats."
-display_name: "Caveman (Ultra-Concise Token Mode)"
-slug: "caveman"
-source_type: "curated-upstream"
-upstream_repo: "JuliusBrussee/caveman"
-install_cmd: "npx skills add JuliusBrussee/caveman"
-highlights: "Cuts AI output tokens by 60–75% while preserving 100% of technical facts, numbers, commands, and action items—built for dense ops briefings."
-primary_role: "executive-assistant"
-roles: ["executive-assistant", "ceo", "coo", "backend-engineer", "devops-sre"]
-summary: "Strip filler, preamble, and verbosity to slash agent output tokens by 60–75% while keeping every fact, number, and command intact."
-use_cases:
-  - "Compressing noisy daily Slack, email, and calendar threads into a 20-second scannable executive briefing"
-  - "Cutting token burn and latency during long debugging, log-triage, and incident-response terminal sessions"
-  - "Turning sprawling operational status updates into ultra-dense bullet summaries with zero corporate fluff"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "logs", "csv", "codebase"]
-risk_level: "read-only"
-creator:
-  name: "Julius Brussee"
-  github: "JuliusBrussee"
+metadata:
+  display_name: "Caveman (Ultra-Concise Token Mode)"
+  primary_role: "executive-assistant"
+  roles: "executive-assistant, ceo, coo, backend-engineer, devops-sre"
+  summary: "Strip filler, preamble, and verbosity to slash agent output tokens by 60–75% while keeping every fact, number, and command intact."
+  highlights: "Cuts AI output tokens by 60–75% while preserving 100% of technical facts, numbers, commands, and action items—built for dense ops briefings."
+  use_cases: "Compressing noisy daily Slack, email, and calendar threads into a 20-second scannable executive briefing | Cutting token burn and latency during long debugging, log-triage, and incident-response terminal sessions | Turning sprawling operational status updates into ultra-dense bullet summaries with zero corporate fluff"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, logs, csv, codebase"
+  risk_level: "read-only"
+  tags: "token-compression, concise, briefings, latency, productivity"
+  source_type: "curated-upstream"
+  upstream_repo: "JuliusBrussee/caveman"
+  install_cmd: "npx skills add JuliusBrussee/caveman"
+  creator_name: "Julius Brussee"
+  creator_github: "JuliusBrussee"
   source_url: "https://github.com/JuliusBrussee/caveman"
-tags: ["token-compression", "concise", "briefings", "latency", "productivity"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

@@ -1,29 +1,25 @@
 ---
-name: "gstack-ceo-office"
+name: gstack-ceo-office
 description: "Use when a product idea needs a founder review before committing resources. Return a decision memo with customer evidence, cheapest experiment and stop condition."
-display_name: "gstack CEO & Startup Office"
-slug: "gstack-ceo-office"
-source_type: "curated-upstream"
-upstream_repo: "garrytan/gstack"
-install_cmd: "npx skills add garrytan/gstack"
-highlights: "Garry Tan's YC startup operating stack—runs CEO product taste reviews, /autoplan execution pipelines, and /careful release safety checks."
-primary_role: "ceo"
-roles: ["ceo", "coo", "cto", "product-manager", "product-designer"]
-summary: "Run YC-grade CEO product reviews, cross-functional /autoplan roadmaps, and pre-launch /careful safety audits across your startup."
-use_cases:
-  - "Stress-testing a founder product pitch or roadmap bet through an uncompromising CEO taste & wedge review"
-  - "Chaining product strategy, UX critique, and engineering sequencing into a single /autoplan execution brief"
-  - "Running a /careful pre-release operational sweep before launching a pricing change, migration, or flagship feature"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "codebase", "url", "csv"]
-risk_level: "read-only"
-creator:
-  name: "Garry Tan"
-  github: "garrytan"
-  x: "garrytan"
+metadata:
+  display_name: "gstack CEO & Startup Office"
+  primary_role: "ceo"
+  roles: "ceo, coo, cto, product-manager, product-designer"
+  summary: "Run YC-grade CEO product reviews, cross-functional /autoplan roadmaps, and pre-launch /careful safety audits across your startup."
+  highlights: "Garry Tan's YC startup operating stack—runs CEO product taste reviews, /autoplan execution pipelines, and /careful release safety checks."
+  use_cases: "Stress-testing a founder product pitch or roadmap bet through an uncompromising CEO taste & wedge review | Chaining product strategy, UX critique, and engineering sequencing into a single /autoplan execution brief | Running a /careful pre-release operational sweep before launching a pricing change, migration, or flagship feature"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, codebase, url, csv"
+  risk_level: "read-only"
+  tags: "yc, ceo-review, startup-ops, product-strategy, autoplan"
+  source_type: "curated-upstream"
+  upstream_repo: "garrytan/gstack"
+  install_cmd: "npx skills add garrytan/gstack"
+  creator_name: "Garry Tan"
+  creator_github: "garrytan"
+  creator_x: "garrytan"
   source_url: "https://github.com/garrytan/gstack"
-tags: ["yc", "ceo-review", "startup-ops", "product-strategy", "autoplan"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

@@ -1,26 +1,22 @@
 ---
-name: "privacy-compliance-gap-audit"
+name: privacy-compliance-gap-audit
 description: "Use when data flows need comparison with privacy commitments. Return a data-flow register with purpose, retention and evidence gaps."
-display_name: "GDPR & SOC 2 Compliance Gap Auditor"
-slug: "privacy-compliance-gap-audit"
-source_type: "role-native"
-highlights: "Audits actual repo code, infra configs, and privacy policies side-by-side against SOC 2 Trust Services Criteria and GDPR deletion rules."
-primary_role: "legal-counsel"
-roles: ["legal-counsel", "cto", "devops-sre", "product-manager"]
-summary: "Map repository architecture, subprocessor lists, and policy docs against SOC 2 Trust Services Criteria and GDPR obligations."
-use_cases:
-  - "Running a pre-audit SOC 2 Type I/II readiness check across infrastructure configs and written policies"
-  - "Verifying GDPR data-subject deletion workflows, retention schedules, and PII logging hygiene in code"
-  - "Answering enterprise security questionnaires accurately using verified repository evidence"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "markdown", "pdf"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "GDPR & SOC 2 Compliance Gap Auditor"
+  primary_role: "legal-counsel"
+  roles: "legal-counsel, cto, devops-sre, product-manager"
+  summary: "Map repository architecture, subprocessor lists, and policy docs against SOC 2 Trust Services Criteria and GDPR obligations."
+  highlights: "Audits actual repo code, infra configs, and privacy policies side-by-side against SOC 2 Trust Services Criteria and GDPR deletion rules."
+  use_cases: "Running a pre-audit SOC 2 Type I/II readiness check across infrastructure configs and written policies | Verifying GDPR data-subject deletion workflows, retention schedules, and PII logging hygiene in code | Answering enterprise security questionnaires accurately using verified repository evidence"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, markdown, pdf"
+  risk_level: "read-only"
+  tags: "soc2, gdpr, compliance, privacy, security-audit"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["soc2", "gdpr", "compliance", "privacy", "security-audit"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

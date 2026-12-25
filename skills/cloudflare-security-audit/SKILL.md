@@ -1,29 +1,25 @@
 ---
-name: "cloudflare-security-audit"
+name: cloudflare-security-audit
 description: "Use when a team needs a defensive review of its Cloudflare configuration. Return a control checklist with configuration evidence, owner and remediation."
-display_name: "Cloudflare Security Audit"
-slug: "cloudflare-security-audit"
-source_type: "official-vendor"
-upstream_repo: "cloudflare/security-audit-skill"
-install_cmd: "npx skills add cloudflare/security-audit-skill"
-highlights: "Official 84k+ star Cloudflare multi-phase AppSec harness with codebase mapping, isolated threat analysis, and false-positive filtering."
-primary_role: "devops-sre"
-roles: ["devops-sre", "cto", "backend-engineer", "legal-counsel", "qa-engineer"]
-summary: "Run multi-phase security audits with architecture mapping, isolated vulnerability hunting, and verified severity triage."
-use_cases:
-  - "Perform pre-release security reviews on authentication, API gateways, and edge workers"
-  - "Produce machine-readable vulnerability reports for SOC 2 and enterprise security questionnaires"
-  - "Eliminate noisy static-analysis false positives with independent proof-of-exploit verification"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["application codebase", "auth and IAM policies", "deployment architecture"]
-risk_level: "read-only"
-creator:
-  name: "Cloudflare"
-  github: "cloudflare"
-  x: "CloudflareDev"
+metadata:
+  display_name: "Cloudflare Security Audit"
+  primary_role: "devops-sre"
+  roles: "devops-sre, cto, backend-engineer, legal-counsel, qa-engineer"
+  summary: "Run multi-phase security audits with architecture mapping, isolated vulnerability hunting, and verified severity triage."
+  highlights: "Official 84k+ star Cloudflare multi-phase AppSec harness with codebase mapping, isolated threat analysis, and false-positive filtering."
+  use_cases: "Perform pre-release security reviews on authentication, API gateways, and edge workers | Produce machine-readable vulnerability reports for SOC 2 and enterprise security questionnaires | Eliminate noisy static-analysis false positives with independent proof-of-exploit verification"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "application codebase, auth and IAM policies, deployment architecture"
+  risk_level: "read-only"
+  tags: "security, appsec, cloudflare, vulnerability-audit, compliance"
+  source_type: "official-vendor"
+  upstream_repo: "cloudflare/security-audit-skill"
+  install_cmd: "npx skills add cloudflare/security-audit-skill"
+  creator_name: "Cloudflare"
+  creator_github: "cloudflare"
+  creator_x: "CloudflareDev"
   source_url: "https://github.com/cloudflare/security-audit-skill"
-tags: ["security", "appsec", "cloudflare", "vulnerability-audit", "compliance"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Cloudflare Security Audit

@@ -6,6 +6,7 @@ import {
   computeMetrics,
   injectReadmeRoleIndex,
   isValidIsoDate,
+  misplacedFields,
   parseSkillMarkdown,
   renderReadmeCreators,
   renderReadmeHallOfFame,
@@ -234,4 +235,48 @@ test('buildRegistryPayload, buildSitemapPayload, Hall of Fame, and README inject
   assert.ok(updated.includes('Header'));
   assert.ok(updated.includes('Footer'));
   assert.ok(!updated.includes('\nold\n'));
+});
+
+const PORTABLE_SKILL_MD = `---
+name: ledger-audit-test
+description: "Use when a ledger needs checking. Return the entries that differ."
+metadata:
+  display_name: "Ledger Audit Test"
+  primary_role: "accountant"
+  roles: "accountant, cfo-fpa"
+  summary: "Audit ledger CSVs."
+  use_cases: "Monthly close, with cut-off checks | Duplicate vendor detection"
+  agents: "claude-code, cursor"
+  inputs: "csv"
+  risk_level: "read-only"
+  tags: "ledger, audit, close"
+  creator_name: "Example"
+  creator_github: "example"
+  source_url: "https://github.com/example/skills"
+  updated_at: "2026-12-12"
+---
+
+## Purpose
+
+Check rows.
+`;
+
+test('directory details stored as metadata strings are read back as lists and objects', () => {
+  const { frontmatter } = parseSkillMarkdown(PORTABLE_SKILL_MD);
+  assert.equal(frontmatter.slug, 'ledger-audit-test');
+  assert.equal(frontmatter.display_name, 'Ledger Audit Test');
+  assert.deepEqual(frontmatter.roles, ['accountant', 'cfo-fpa']);
+  assert.deepEqual(frontmatter.use_cases, ['Monthly close, with cut-off checks', 'Duplicate vendor detection']);
+  assert.deepEqual(frontmatter.creator, { name: 'Example', github: 'example', source_url: 'https://github.com/example/skills' });
+  assert.equal(frontmatter.metadata, undefined);
+});
+
+test('metadata from another project is left as it is', () => {
+  const { frontmatter } = parseSkillMarkdown('---\nname: other\ndescription: Read rows.\nmetadata:\n  version: "1.0"\n---\nRead rows.');
+  assert.deepEqual(frontmatter, { name: 'other', description: 'Read rows.', metadata: { version: '1.0' } });
+});
+
+test('fields that an upload would reject are named', () => {
+  assert.deepEqual(misplacedFields(PORTABLE_SKILL_MD), []);
+  assert.deepEqual(misplacedFields('---\nname: a\nroles: ["cto"]\ncreator:\n  name: "x"\n---\nroles: text'), ['roles', 'creator']);
 });

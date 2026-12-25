@@ -1,26 +1,22 @@
 ---
-name: "month-end-close-checklist"
+name: month-end-close-checklist
 description: "Use when a trial balance needs month-end close review. Return a close tracker with account variance, supporting schedule and owner."
-display_name: "Month-End Close Variance & Journal Prep"
-slug: "month-end-close-checklist"
-source_type: "role-native"
-highlights: "Runs P&L and balance-sheet flux analysis to catch missing SaaS/payroll accruals and prepaid amortization errors before Day 5 close."
-primary_role: "accountant"
-roles: ["accountant", "cfo-fpa"]
-summary: "Review trial balance exports to spot month-over-month P&L anomalies, missing accruals, prepaid amortizations, and close blockers."
-use_cases:
-  - "Running a flux analysis comparing current month P&L accounts against prior month and budget"
-  - "Checking recurring SaaS, payroll, and contractor accruals to ensure expenses land in the right period"
-  - "Preparing a clean close sign-off binder for the controller or fractional CFO"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Month-End Close Variance & Journal Prep"
+  primary_role: "accountant"
+  roles: "accountant, cfo-fpa"
+  summary: "Review trial balance exports to spot month-over-month P&L anomalies, missing accruals, prepaid amortizations, and close blockers."
+  highlights: "Runs P&L and balance-sheet flux analysis to catch missing SaaS/payroll accruals and prepaid amortization errors before Day 5 close."
+  use_cases: "Running a flux analysis comparing current month P&L accounts against prior month and budget | Checking recurring SaaS, payroll, and contractor accruals to ensure expenses land in the right period | Preparing a clean close sign-off binder for the controller or fractional CFO"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, markdown"
+  risk_level: "read-only"
+  tags: "month-end-close, flux-analysis, accruals, trial-balance, accounting"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["month-end-close", "flux-analysis", "accruals", "trial-balance", "accounting"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

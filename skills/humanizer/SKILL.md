@@ -1,29 +1,25 @@
 ---
-name: "humanizer"
+name: humanizer
 description: "Use when a draft needs a natural editorial rewrite. Return revised copy and a list of claims needing verification."
-display_name: "Humanizer (Anti-AI-Writing)"
-slug: "humanizer"
-source_type: "curated-upstream"
-upstream_repo: "blader/humanizer"
-install_cmd: "npx skills add blader/humanizer"
-highlights: "Siqi Chen's viral Wikipedia-backed detector that scrubs 24+ AI-writing tells (em-dash spam, inflated symbolism, rule-of-three padding) from prose."
-primary_role: "seo-content-marketer"
-roles: ["seo-content-marketer", "social-media-creator", "marketing-executive", "sales-ae", "ceo", "executive-assistant"]
-summary: "Detect and strip 24+ telltale AI-writing patterns from founder memos, blog posts, and outbound emails to produce crisp, natural human prose."
-use_cases:
-  - "De-robotizing founder announcements, investor updates, and LinkedIn posts before publishing externally"
-  - "Scrubbing AI clichés, inflated significance, and mechanical rhythm from long-form SEO guides and case studies"
-  - "Rewriting cold outbound sales sequences and executive replies so they read like a sharp human colleague"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "docx", "url"]
-risk_level: "file-write"
-creator:
-  name: "Siqi Chen"
-  github: "blader"
-  x: "blader"
+metadata:
+  display_name: "Humanizer (Anti-AI-Writing)"
+  primary_role: "seo-content-marketer"
+  roles: "seo-content-marketer, social-media-creator, marketing-executive, sales-ae, ceo, executive-assistant"
+  summary: "Detect and strip 24+ telltale AI-writing patterns from founder memos, blog posts, and outbound emails to produce crisp, natural human prose."
+  highlights: "Siqi Chen's viral Wikipedia-backed detector that scrubs 24+ AI-writing tells (em-dash spam, inflated symbolism, rule-of-three padding) from prose."
+  use_cases: "De-robotizing founder announcements, investor updates, and LinkedIn posts before publishing externally | Scrubbing AI clichés, inflated significance, and mechanical rhythm from long-form SEO guides and case studies | Rewriting cold outbound sales sequences and executive replies so they read like a sharp human colleague"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, docx, url"
+  risk_level: "file-write"
+  tags: "copywriting, anti-ai-slop, editorial, content-marketing, executive-comms"
+  source_type: "curated-upstream"
+  upstream_repo: "blader/humanizer"
+  install_cmd: "npx skills add blader/humanizer"
+  creator_name: "Siqi Chen"
+  creator_github: "blader"
+  creator_x: "blader"
   source_url: "https://github.com/blader/humanizer"
-tags: ["copywriting", "anti-ai-slop", "editorial", "content-marketing", "executive-comms"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

@@ -4,6 +4,16 @@ All notable changes to `roles-skills` are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- `--global` (`-g`) for `install`, `update` and `audit` uses your personal skill folders, so a skill works in every project.
+- Edits are kept. When `install` or `update` replaces a skill you changed, your copy is saved as `SKILL.md.bak`.
+- Skills that store directory details under `metadata` are read, and so is the older layout. `expandMetadata` is exported.
+
+### Changed
+- `audit` asks for directory fields such as `primary_role` only in skills from this directory. Any other skill needs a name and a description.
+
 ## [1.0.7] - 2026-12-18
 
 ### Fixed

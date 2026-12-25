@@ -1,6 +1,0 @@
-{
-  "name": "Business Agent Skills",
-  "description": "57 token-audited AI Agent Skills (SKILL.md) for 25 business roles (Sales, Marketing, Finance, Legal, Product, Data & Eng) — Claude Code, Cursor, Gemini CLI, Codex & Windsurf · https://www.haardik.in/tools/agent-skills",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

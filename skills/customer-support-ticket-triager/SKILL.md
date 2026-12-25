@@ -1,43 +1,22 @@
 ---
-name: "customer-support-ticket-triager"
+name: customer-support-ticket-triager
 description: "Use when a ticket backlog needs severity and duplicate triage. Return clusters with ticket IDs, impact, owner and next response."
-display_name: "Customer Support Ticket Triager & VoC Digest"
-slug: "customer-support-ticket-triager"
-source_type: "role-native"
-primary_role: "customer-success"
-roles:
-  - "customer-success"
-  - "product-manager"
-  - "qa-engineer"
-  - "business-ops"
-summary: "Cluster support tickets by root cause, severity, and ARR impact to produce engineering bug digests and churn risk alerts."
-highlights: "Turns messy Zendesk, Intercom, or Linear exports into prioritized root-cause clusters, SLA breach warnings, and exec-ready VoC digests."
-use_cases:
-  - "Triaging 300 weekly Zendesk or Intercom tickets into ARR-weighted root-cause clusters for Product and Engineering"
-  - "Detecting silent churn signals when key enterprise accounts open repeated severity-2 workflow friction tickets"
-  - "Identifying the top 5 self-serve Help Center docs or product UX fixes that will deflect 30%+ of ticket volume"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "csv"
-  - "json"
-  - "markdown"
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Customer Support Ticket Triager & VoC Digest"
+  primary_role: "customer-success"
+  roles: "customer-success, product-manager, qa-engineer, business-ops"
+  summary: "Cluster support tickets by root cause, severity, and ARR impact to produce engineering bug digests and churn risk alerts."
+  highlights: "Turns messy Zendesk, Intercom, or Linear exports into prioritized root-cause clusters, SLA breach warnings, and exec-ready VoC digests."
+  use_cases: "Triaging 300 weekly Zendesk or Intercom tickets into ARR-weighted root-cause clusters for Product and Engineering | Detecting silent churn signals when key enterprise accounts open repeated severity-2 workflow friction tickets | Identifying the top 5 self-serve Help Center docs or product UX fixes that will deflect 30%+ of ticket volume"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, json, markdown"
+  risk_level: "read-only"
+  tags: "customer-support, ticket-triage, voice-of-customer, churn-risk, zendesk"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "customer-support"
-  - "ticket-triage"
-  - "voice-of-customer"
-  - "churn-risk"
-  - "zendesk"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

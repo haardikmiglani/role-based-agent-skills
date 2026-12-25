@@ -1,29 +1,25 @@
 ---
-name: "trailofbits-security-audit"
+name: trailofbits-security-audit
 description: "Use when a code owner needs a defensive review of trust boundaries. Return a map of protected operations, intended checks and evidence gaps."
-display_name: "Trail of Bits Security Audit"
-slug: "trailofbits-security-audit"
-source_type: "official-vendor"
-upstream_repo: "trailofbits/skills"
-install_cmd: "npx skills add trailofbits/skills"
-highlights: "Trail of Bits's official security engineering toolkit—maps untrusted entry points, hunts insecure defaults, and runs differential security PR reviews."
-primary_role: "devops-sre"
-roles: ["devops-sre", "cto", "backend-engineer", "qa-engineer", "legal-counsel"]
-summary: "Run security-researcher entry-point mapping, insecure-defaults hunting, and differential PR security reviews before code deploys."
-use_cases:
-  - "Mapping all public API routes, webhooks, and auth boundaries into an attack-surface inventory before a penetration test"
-  - "Running a differential security review on a high-risk PR touching authentication, billing, RBAC, or SQL queries"
-  - "Detecting fail-open defaults, hardcoded secrets, SSRF vectors, and broken tenant isolation across backend services"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "git-diff", "yaml", "json"]
-risk_level: "read-only"
-creator:
-  name: "Trail of Bits"
-  github: "trailofbits"
-  x: "trailofbits"
+metadata:
+  display_name: "Trail of Bits Security Audit"
+  primary_role: "devops-sre"
+  roles: "devops-sre, cto, backend-engineer, qa-engineer, legal-counsel"
+  summary: "Run security-researcher entry-point mapping, insecure-defaults hunting, and differential PR security reviews before code deploys."
+  highlights: "Trail of Bits's official security engineering toolkit—maps untrusted entry points, hunts insecure defaults, and runs differential security PR reviews."
+  use_cases: "Mapping all public API routes, webhooks, and auth boundaries into an attack-surface inventory before a penetration test | Running a differential security review on a high-risk PR touching authentication, billing, RBAC, or SQL queries | Detecting fail-open defaults, hardcoded secrets, SSRF vectors, and broken tenant isolation across backend services"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, git-diff, yaml, json"
+  risk_level: "read-only"
+  tags: "security-audit, appsec, threat-modeling, code-review, trailofbits"
+  source_type: "official-vendor"
+  upstream_repo: "trailofbits/skills"
+  install_cmd: "npx skills add trailofbits/skills"
+  creator_name: "Trail of Bits"
+  creator_github: "trailofbits"
+  creator_x: "trailofbits"
   source_url: "https://github.com/trailofbits/skills"
-tags: ["security-audit", "appsec", "threat-modeling", "code-review", "trailofbits"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

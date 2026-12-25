@@ -118,22 +118,21 @@ export function filterSkills(
   });
 }
 
+/** The same project folders as packages/cli/src/agents.mjs. */
+const SKILLS_DIRS: Record<AgentId, string> = {
+  'claude-code': '.claude/skills',
+  cursor: '.cursor/skills',
+  'gemini-cli': '.gemini/skills',
+  codex: '.agents/skills',
+  windsurf: '.windsurf/skills',
+};
+
 export function buildSingleSkillInstallCommand(
   skill: Pick<SkillRecord, 'slug' | 'raw_url'>,
   agent: AgentId,
 ): string {
-  switch (agent) {
-    case 'claude-code':
-      return `mkdir -p .claude/skills/${skill.slug} && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o .claude/skills/${skill.slug}/SKILL.md`;
-    case 'cursor':
-      return `mkdir -p .cursor/rules && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o .cursor/rules/${skill.slug}.mdc`;
-    case 'gemini-cli':
-      return `mkdir -p .gemini/skills/${skill.slug} && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o .gemini/skills/${skill.slug}/SKILL.md`;
-    case 'codex':
-      return `mkdir -p .codex/skills/${skill.slug} && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o .codex/skills/${skill.slug}/SKILL.md`;
-    case 'windsurf':
-      return `mkdir -p .windsurf/rules && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o .windsurf/rules/${skill.slug}.md`;
-  }
+  const file = `${SKILLS_DIRS[agent]}/${skill.slug}`;
+  return `mkdir -p ${file} && \\\ncurl -fsSL ${skill.raw_url} \\\n  -o ${file}/SKILL.md`;
 }
 
 export function buildRoleStarterPackCommand(
@@ -143,21 +142,7 @@ export function buildRoleStarterPackCommand(
 ): string {
   const slugs = role.starter_pack.join(' ');
   const baseRaw = `https://raw.githubusercontent.com/${repo}/main/skills`;
-
-  if (agent === 'cursor') {
-    return `# ${role.name} Starter Pack for Cursor\nmkdir -p .cursor/rules\nfor skill in ${slugs}; do\n  curl -fsSL "${baseRaw}/$skill/SKILL.md" -o ".cursor/rules/$skill.mdc"\ndone`;
-  }
-
-  if (agent === 'windsurf') {
-    return `# ${role.name} Starter Pack for Windsurf\nmkdir -p .windsurf/rules\nfor skill in ${slugs}; do\n  curl -fsSL "${baseRaw}/$skill/SKILL.md" -o ".windsurf/rules/$skill.md"\ndone`;
-  }
-
-  const rootDir =
-    agent === 'claude-code'
-      ? '.claude/skills'
-      : agent === 'gemini-cli'
-        ? '.gemini/skills'
-        : '.codex/skills';
+  const rootDir = SKILLS_DIRS[agent];
 
   return `# ${role.name} Starter Pack for ${AGENT_OPTIONS.find((a) => a.id === agent)?.label ?? agent}\nfor skill in ${slugs}; do\n  mkdir -p "${rootDir}/$skill"\n  curl -fsSL "${baseRaw}/$skill/SKILL.md" -o "${rootDir}/$skill/SKILL.md"\ndone`;
 }

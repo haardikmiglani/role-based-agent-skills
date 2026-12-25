@@ -1,26 +1,22 @@
 ---
-name: "e2e-test-plan-generator"
+name: e2e-test-plan-generator
 description: "Use when a feature spec needs prioritized end-to-end coverage. Return a matrix of preconditions, actions and observable assertions."
-display_name: "Risk-Based QA Test Matrix & Edge-Case Generator"
-slug: "e2e-test-plan-generator"
-source_type: "role-native"
-highlights: "Builds 5-category release test matrices targeting P0 auth/billing paths, IDOR isolation, boundary inputs, and failure recovery."
-primary_role: "qa-engineer"
-roles: ["qa-engineer", "frontend-engineer", "backend-engineer", "product-manager"]
-summary: "Derive a prioritized E2E, integration, and boundary-value test matrix directly from a PRD or git diff before release sign-off."
-use_cases:
-  - "Generating a release QA test matrix covering auth roles, boundary inputs, and failure recovery from a PR diff"
-  - "Translating a PRD into Playwright E2E test cases and unit test edge cases"
-  - "Identifying high-risk regression zones before shipping billing, permissions, or data-import changes"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "markdown", "api"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Risk-Based QA Test Matrix & Edge-Case Generator"
+  primary_role: "qa-engineer"
+  roles: "qa-engineer, frontend-engineer, backend-engineer, product-manager"
+  summary: "Derive a prioritized E2E, integration, and boundary-value test matrix directly from a PRD or git diff before release sign-off."
+  highlights: "Builds 5-category release test matrices targeting P0 auth/billing paths, IDOR isolation, boundary inputs, and failure recovery."
+  use_cases: "Generating a release QA test matrix covering auth roles, boundary inputs, and failure recovery from a PR diff | Translating a PRD into Playwright E2E test cases and unit test edge cases | Identifying high-risk regression zones before shipping billing, permissions, or data-import changes"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, markdown, api"
+  risk_level: "file-write"
+  tags: "qa, testing, e2e, playwright, edge-cases"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["qa", "testing", "e2e", "playwright", "edge-cases"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

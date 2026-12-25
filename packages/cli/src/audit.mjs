@@ -73,7 +73,15 @@ export function auditSkillContent(filePath, rawContent) {
 
   const { token_count, word_count } = computeMetrics(body);
 
-  if (frontmatter) {
+  // An ordinary skill from somewhere else has none of the directory's own fields, and needs none of them.
+  const fromDirectory =
+    !frontmatter || ['slug', 'primary_role', 'risk_level'].some((field) => frontmatter[field] !== undefined);
+
+  if (frontmatter && !fromDirectory) {
+    for (const field of ['name', 'description']) {
+      if (!frontmatter[field]) errors.push(`Missing required frontmatter field "${field}".`);
+    }
+  } else if (frontmatter) {
     const requiredFields = ['name', 'slug', 'primary_role', 'roles', 'summary', 'risk_level'];
     for (const field of requiredFields) {
       const val = frontmatter[field];
@@ -163,7 +171,7 @@ export function auditSkillContent(filePath, rawContent) {
 /**
  * Runs a full directory or agent-folder audit and enforces optional --max-tokens budget.
  */
-export async function runAudit({ dir, cwd = process.cwd(), maxTokens = null, agentArg } = {}) {
+export async function runAudit({ dir, cwd = process.cwd(), maxTokens = null, agentArg, isGlobal = false } = {}) {
   const scannedDirs = [];
   const discoveredFiles = [];
 
@@ -184,7 +192,7 @@ export async function runAudit({ dir, cwd = process.cwd(), maxTokens = null, age
       await collectSkillFilesRecursive(resolvedTarget, discoveredFiles);
     }
   } else {
-    const agentDirs = await findExistingSkillDirs(cwd, agentArg);
+    const agentDirs = await findExistingSkillDirs(cwd, agentArg, isGlobal);
     for (const entry of agentDirs) {
       scannedDirs.push(entry.dir);
       await collectSkillFilesRecursive(entry.dir, discoveredFiles);

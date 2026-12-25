@@ -1,26 +1,22 @@
 ---
-name: "qbr-renewal-risk-brief"
+name: qbr-renewal-risk-brief
 description: "Use when usage and contract data need a renewal review. Return an internal risk brief and separate customer deck outline."
-display_name: "QBR Value Deck & Churn Risk Diagnoser"
-slug: "qbr-renewal-risk-brief"
-source_type: "role-native"
-highlights: "Detects silent 90-day churn triggers (seat contraction, champion exit, ticket spikes) and turns usage CSVs into ROI-backed QBR briefs."
-primary_role: "customer-success"
-roles: ["customer-success", "sales-ae", "accountant", "business-ops"]
-summary: "Synthesize account usage CSVs, support tickets, and contract terms into a renewal risk score, save play, and executive QBR value brief."
-use_cases:
-  - "Preparing an executive Quarterly Business Review deck showing realized ROI and adoption benchmarks"
-  - "Diagnosing quiet churn signals (seat drop, champion departure, unresolved P1 tickets) 90 days before renewal"
-  - "Identifying high-usage expansion accounts ready for multi-year or seat-tier upsell conversations"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "QBR Value Deck & Churn Risk Diagnoser"
+  primary_role: "customer-success"
+  roles: "customer-success, sales-ae, accountant, business-ops"
+  summary: "Synthesize account usage CSVs, support tickets, and contract terms into a renewal risk score, save play, and executive QBR value brief."
+  highlights: "Detects silent 90-day churn triggers (seat contraction, champion exit, ticket spikes) and turns usage CSVs into ROI-backed QBR briefs."
+  use_cases: "Preparing an executive Quarterly Business Review deck showing realized ROI and adoption benchmarks | Diagnosing quiet churn signals (seat drop, champion departure, unresolved P1 tickets) 90 days before renewal | Identifying high-usage expansion accounts ready for multi-year or seat-tier upsell conversations"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, markdown"
+  risk_level: "read-only"
+  tags: "customer-success, qbr, churn-prevention, renewals, expansion"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["customer-success", "qbr", "churn-prevention", "renewals", "expansion"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

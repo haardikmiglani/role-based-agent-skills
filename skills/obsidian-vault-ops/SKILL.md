@@ -1,29 +1,25 @@
 ---
-name: "obsidian-vault-ops"
+name: obsidian-vault-ops
 description: "Use when an Obsidian vault needs link or note cleanup. Return a proposed rename map and broken-link list."
-display_name: "Obsidian Vault & Knowledge Ops"
-slug: "obsidian-vault-ops"
-source_type: "official-vendor"
-upstream_repo: "kepano/obsidian-skills"
-install_cmd: "npx skills add kepano/obsidian-skills"
-highlights: "Obsidian CEO Stephan Ango's official skills for operating company wikis with Wikilinks, Obsidian Bases (.base), JSON Canvas, and Obsidian CLI."
-primary_role: "business-ops"
-roles: ["business-ops", "executive-assistant", "coo", "product-manager", "hr-recruiter"]
-summary: "Maintain company knowledge bases, SOPs, and meeting graphs using Obsidian Markdown, .base databases, JSON Canvas, and CLI workflows."
-use_cases:
-  - "Compiling cross-team SOPs, meeting notes, and decision logs into linked Obsidian Markdown notes with clean YAML properties"
-  - "Building relational Obsidian Bases (.base) views to track company OKRs, vendor renewals, or onboarding checklists without SaaS lock-in"
-  - "Generating JSON Canvas (.canvas) architecture or process maps directly from markdown playbooks"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "json", "csv"]
-risk_level: "file-write"
-creator:
-  name: "Stephan Ango"
-  github: "kepano"
-  x: "kepano"
+metadata:
+  display_name: "Obsidian Vault & Knowledge Ops"
+  primary_role: "business-ops"
+  roles: "business-ops, executive-assistant, coo, product-manager, hr-recruiter"
+  summary: "Maintain company knowledge bases, SOPs, and meeting graphs using Obsidian Markdown, .base databases, JSON Canvas, and CLI workflows."
+  highlights: "Obsidian CEO Stephan Ango's official skills for operating company wikis with Wikilinks, Obsidian Bases (.base), JSON Canvas, and Obsidian CLI."
+  use_cases: "Compiling cross-team SOPs, meeting notes, and decision logs into linked Obsidian Markdown notes with clean YAML properties | Building relational Obsidian Bases (.base) views to track company OKRs, vendor renewals, or onboarding checklists without SaaS lock-in | Generating JSON Canvas (.canvas) architecture or process maps directly from markdown playbooks"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, json, csv"
+  risk_level: "file-write"
+  tags: "obsidian, knowledge-base, sop, json-canvas, obsidian-bases"
+  source_type: "official-vendor"
+  upstream_repo: "kepano/obsidian-skills"
+  install_cmd: "npx skills add kepano/obsidian-skills"
+  creator_name: "Stephan Ango"
+  creator_github: "kepano"
+  creator_x: "kepano"
   source_url: "https://github.com/kepano/obsidian-skills"
-tags: ["obsidian", "knowledge-base", "sop", "json-canvas", "obsidian-bases"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

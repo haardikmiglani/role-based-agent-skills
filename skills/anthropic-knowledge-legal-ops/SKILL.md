@@ -1,29 +1,25 @@
 ---
-name: "anthropic-knowledge-legal-ops"
+name: anthropic-knowledge-legal-ops
 description: "Use when an NDA or contract needs routing against a legal playbook. Return a clause routing table with policy citations."
-display_name: "Anthropic Legal & Compliance Ops"
-slug: "anthropic-knowledge-legal-ops"
-source_type: "official-vendor"
-upstream_repo: "anthropics/knowledge-work-plugins"
-install_cmd: "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install legal@knowledge-work-plugins"
-highlights: "Official 37k+ star Anthropic knowledge-work plugin for NDA triage, vendor contract risk classification, and legal playbook responses."
-primary_role: "legal-counsel"
-roles: ["legal-counsel", "coo", "cfo-fpa", "business-ops", "sales-ae"]
-summary: "Triage NDAs, classify commercial contract risks against company playbooks, and draft templated legal responses."
-use_cases:
-  - "Rapidly triage inbound customer NDAs into auto-approve, standard fallback, or counsel-escalation tiers"
-  - "Summarize non-standard indemnity, liability cap, and data-residency deviations for CFO and Deal Desk review"
-  - "Draft crisp, business-friendly legal response emails explaining fallback positions to counterparty counsel"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["NDA or commercial contract text", "company legal fallback playbook", "deal metadata"]
-risk_level: "read-only"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic Legal & Compliance Ops"
+  primary_role: "legal-counsel"
+  roles: "legal-counsel, coo, cfo-fpa, business-ops, sales-ae"
+  summary: "Triage NDAs, classify commercial contract risks against company playbooks, and draft templated legal responses."
+  highlights: "Official 37k+ star Anthropic knowledge-work plugin for NDA triage, vendor contract risk classification, and legal playbook responses."
+  use_cases: "Rapidly triage inbound customer NDAs into auto-approve, standard fallback, or counsel-escalation tiers | Summarize non-standard indemnity, liability cap, and data-residency deviations for CFO and Deal Desk review | Draft crisp, business-friendly legal response emails explaining fallback positions to counterparty counsel"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "NDA or commercial contract text, company legal fallback playbook, deal metadata"
+  risk_level: "read-only"
+  tags: "legal, nda-triage, compliance, contracts, official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/knowledge-work-plugins"
+  install_cmd: "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install legal@knowledge-work-plugins"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/knowledge-work-plugins"
-tags: ["legal", "nda-triage", "compliance", "contracts", "official"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Anthropic Legal & Compliance Ops

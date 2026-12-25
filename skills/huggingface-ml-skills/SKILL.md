@@ -1,29 +1,25 @@
 ---
-name: "huggingface-ml-skills"
+name: huggingface-ml-skills
 description: "Use when a Hugging Face dataset or model needs reproducible evaluation. Return a run manifest with revisions, split, seed and metric."
-display_name: "Hugging Face ML & Data Skills"
-slug: "huggingface-ml-skills"
-source_type: "official-vendor"
-upstream_repo: "huggingface/skills"
-install_cmd: "/plugin marketplace add huggingface/skills && /plugin install hf-cli@huggingface-skills"
-highlights: "Official 11.4k+ star Hugging Face skills for Hub dataset SQL queries, model evaluations, TRL fine-tuning, and experiment tracking."
-primary_role: "data-analyst"
-roles: ["data-analyst", "backend-engineer", "cto", "product-manager"]
-summary: "Query Hub datasets with SQL, run reproducible AI model evaluations, and manage fine-tuning pipelines cleanly."
-use_cases:
-  - "Benchmark open-weight models on custom business eval datasets before committing GPU spend"
-  - "Query and profile large Hugging Face Hub datasets with SQL to validate training data quality"
-  - "Compare latency, accuracy, and cost tradeoffs across candidate models for AI product features"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["evaluation dataset", "model candidate list", "accuracy & latency targets"]
-risk_level: "shell-exec"
-creator:
-  name: "Hugging Face"
-  github: "huggingface"
-  x: "huggingface"
+metadata:
+  display_name: "Hugging Face ML & Data Skills"
+  primary_role: "data-analyst"
+  roles: "data-analyst, backend-engineer, cto, product-manager"
+  summary: "Query Hub datasets with SQL, run reproducible AI model evaluations, and manage fine-tuning pipelines cleanly."
+  highlights: "Official 11.4k+ star Hugging Face skills for Hub dataset SQL queries, model evaluations, TRL fine-tuning, and experiment tracking."
+  use_cases: "Benchmark open-weight models on custom business eval datasets before committing GPU spend | Query and profile large Hugging Face Hub datasets with SQL to validate training data quality | Compare latency, accuracy, and cost tradeoffs across candidate models for AI product features"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "evaluation dataset, model candidate list, accuracy & latency targets"
+  risk_level: "shell-exec"
+  tags: "machine-learning, huggingface, evaluations, datasets, data-science"
+  source_type: "official-vendor"
+  upstream_repo: "huggingface/skills"
+  install_cmd: "/plugin marketplace add huggingface/skills && /plugin install hf-cli@huggingface-skills"
+  creator_name: "Hugging Face"
+  creator_github: "huggingface"
+  creator_x: "huggingface"
   source_url: "https://github.com/huggingface/skills"
-tags: ["machine-learning", "huggingface", "evaluations", "datasets", "data-science"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Hugging Face ML & Data Skills

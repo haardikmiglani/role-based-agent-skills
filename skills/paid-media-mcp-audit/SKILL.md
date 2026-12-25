@@ -1,28 +1,24 @@
 ---
-name: "paid-media-mcp-audit"
+name: paid-media-mcp-audit
 description: "Use when Google or Meta campaign reports need a spend audit. Return campaign-level spend, conversions and proposed actions."
-display_name: "Paid Media & AI-Search Audit"
-slug: "paid-media-mcp-audit"
-source_type: "curated-upstream"
-upstream_repo: "Ryze-AI-Adgent/marketing-engineering-skills"
-install_cmd: "npx skills add Ryze-AI-Adgent/marketing-engineering-skills"
-highlights: "Audits Google Ads, Meta Ads, and AI-search visibility with wasted-spend diagnostics, creative fatigue detection, and MCP ad-platform workflows."
-primary_role: "performance-marketer"
-roles: ["performance-marketer", "marketing-executive", "seo-content-marketer", "data-analyst", "cfo-fpa"]
-summary: "Diagnose Google & Meta wasted ad spend, creative fatigue, ROAS/CAC drift, and AI-search citation gaps from ad exports or MCP connectors."
-use_cases:
-  - "Running a weekly Google Ads & Meta Ads wasted-spend audit to isolate non-converting search terms and fatigued creatives"
-  - "Connecting campaign spend CSVs or ad MCP feeds to pipeline/LTV data to compute true blended CAC and payback period"
-  - "Auditing brand citation visibility across ChatGPT, Perplexity, and Google AI Overviews alongside organic SEO gaps"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "api", "markdown"]
-risk_level: "external-api"
-creator:
-  name: "Ryze AI"
-  github: "Ryze-AI-Adgent"
+metadata:
+  display_name: "Paid Media & AI-Search Audit"
+  primary_role: "performance-marketer"
+  roles: "performance-marketer, marketing-executive, seo-content-marketer, data-analyst, cfo-fpa"
+  summary: "Diagnose Google & Meta wasted ad spend, creative fatigue, ROAS/CAC drift, and AI-search citation gaps from ad exports or MCP connectors."
+  highlights: "Audits Google Ads, Meta Ads, and AI-search visibility with wasted-spend diagnostics, creative fatigue detection, and MCP ad-platform workflows."
+  use_cases: "Running a weekly Google Ads & Meta Ads wasted-spend audit to isolate non-converting search terms and fatigued creatives | Connecting campaign spend CSVs or ad MCP feeds to pipeline/LTV data to compute true blended CAC and payback period | Auditing brand citation visibility across ChatGPT, Perplexity, and Google AI Overviews alongside organic SEO gaps"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, api, markdown"
+  risk_level: "external-api"
+  tags: "paid-media, google-ads, meta-ads, roas, ai-search"
+  source_type: "curated-upstream"
+  upstream_repo: "Ryze-AI-Adgent/marketing-engineering-skills"
+  install_cmd: "npx skills add Ryze-AI-Adgent/marketing-engineering-skills"
+  creator_name: "Ryze AI"
+  creator_github: "Ryze-AI-Adgent"
   source_url: "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
-tags: ["paid-media", "google-ads", "meta-ads", "roas", "ai-search"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

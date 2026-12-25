@@ -1,26 +1,22 @@
 ---
-name: "structured-interview-rubric"
+name: structured-interview-rubric
 description: "Use when a job description needs a structured interview loop. Return a rubric with observable scoring anchors and one question per competency."
-display_name: "Role Scorecard & Structured Interview Rubric Builder"
-slug: "structured-interview-rubric"
-source_type: "role-native"
-highlights: "Converts vague job descriptions into non-overlapping interview loops with concrete 1–4 behavioral and work-sample grading anchors."
-primary_role: "hr-recruiter"
-roles: ["hr-recruiter", "cto", "coo", "product-manager"]
-summary: "Build a competency-based hiring scorecard, interview loop plan, and anchored 1–4 grading rubric from a job description and team context."
-use_cases:
-  - "Designing a calibrated, bias-reduced interview loop for a senior engineering, PM, or finance hire"
-  - "Aligning interviewers on non-overlapping focus areas so candidates are not asked the same questions four times"
-  - "Creating behavioral and work-sample grading rubrics with concrete Strong Hire vs. No Hire signals"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "pdf"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Role Scorecard & Structured Interview Rubric Builder"
+  primary_role: "hr-recruiter"
+  roles: "hr-recruiter, cto, coo, product-manager"
+  summary: "Build a competency-based hiring scorecard, interview loop plan, and anchored 1–4 grading rubric from a job description and team context."
+  highlights: "Converts vague job descriptions into non-overlapping interview loops with concrete 1–4 behavioral and work-sample grading anchors."
+  use_cases: "Designing a calibrated, bias-reduced interview loop for a senior engineering, PM, or finance hire | Aligning interviewers on non-overlapping focus areas so candidates are not asked the same questions four times | Creating behavioral and work-sample grading rubrics with concrete Strong Hire vs. No Hire signals"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, pdf"
+  risk_level: "file-write"
+  tags: "recruiting, hiring, interview-rubric, hr, scorecard"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["recruiting", "hiring", "interview-rubric", "hr", "scorecard"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

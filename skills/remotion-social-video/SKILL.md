@@ -1,29 +1,25 @@
 ---
-name: "remotion-social-video"
+name: remotion-social-video
 description: "Use when launch assets need a Remotion composition. Return a frame-timed shot list, composition and render command."
-display_name: "Remotion Programmatic Social Video"
-slug: "remotion-social-video"
-source_type: "official-vendor"
-upstream_repo: "remotion-dev/skills"
-install_cmd: "npx skills add remotion-dev/skills"
-highlights: "Remotion's official React video skill—generates frame-accurate 9:16 Reels/Shorts, 16:9 launch teasers, animated captions, and product UI demos in code."
-primary_role: "social-media-creator"
-roles: ["social-media-creator", "marketing-executive", "product-marketer", "frontend-engineer", "product-designer"]
-summary: "Build 9:16 Reels, Shorts, TikToks, and 16:9 SaaS launch videos in React with deterministic Remotion spring physics and captions."
-use_cases:
-  - "Turning a product changelog or feature demo into a 45-second 16:9 launch teaser and matching 9:16 vertical Reel/Short"
-  - "Generating data-driven weekly social stats videos or customer milestone cards programmatically from JSON"
-  - "Adding word-synced animated captions, crisp kinetic typography, and smooth UI zoom-ins without manual video editing"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "json", "markdown"]
-risk_level: "shell-exec"
-creator:
-  name: "Remotion"
-  github: "remotion-dev"
-  x: "remotion"
+metadata:
+  display_name: "Remotion Programmatic Social Video"
+  primary_role: "social-media-creator"
+  roles: "social-media-creator, marketing-executive, product-marketer, frontend-engineer, product-designer"
+  summary: "Build 9:16 Reels, Shorts, TikToks, and 16:9 SaaS launch videos in React with deterministic Remotion spring physics and captions."
+  highlights: "Remotion's official React video skill—generates frame-accurate 9:16 Reels/Shorts, 16:9 launch teasers, animated captions, and product UI demos in code."
+  use_cases: "Turning a product changelog or feature demo into a 45-second 16:9 launch teaser and matching 9:16 vertical Reel/Short | Generating data-driven weekly social stats videos or customer milestone cards programmatically from JSON | Adding word-synced animated captions, crisp kinetic typography, and smooth UI zoom-ins without manual video editing"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, json, markdown"
+  risk_level: "shell-exec"
+  tags: "remotion, video-marketing, social-media, reels, motion-graphics"
+  source_type: "official-vendor"
+  upstream_repo: "remotion-dev/skills"
+  install_cmd: "npx skills add remotion-dev/skills"
+  creator_name: "Remotion"
+  creator_github: "remotion-dev"
+  creator_x: "remotion"
   source_url: "https://github.com/remotion-dev/skills"
-tags: ["remotion", "video-marketing", "social-media", "reels", "motion-graphics"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

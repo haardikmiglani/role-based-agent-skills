@@ -1,26 +1,22 @@
 ---
-name: "vendor-procurement-evaluator"
+name: vendor-procurement-evaluator
 description: "Use when vendor quotes need a comparable cost and renewal analysis. Return a normalized three-year cost table with exclusions and renewal deadlines."
-display_name: "SaaS Vendor Evaluation & Renewal Negotiation Brief"
-slug: "vendor-procurement-evaluator"
-source_type: "role-native"
-highlights: "Models 3-year SaaS TCO, exposes auto-renewal uplift and overage traps, and builds a CFO-ready negotiation brief with walk-away levers."
-primary_role: "business-ops"
-roles: ["business-ops", "legal-counsel", "cfo-fpa", "hr-recruiter"]
-summary: "Compare SaaS vendor quotes, 3-year TCO, security posture, and renewal lock-in clauses to build a negotiation brief and matrix."
-use_cases:
-  - "Evaluating 3 competing CRM, HRIS, or observability vendors across 3-year TCO, migration risk, and security"
-  - "Auditing an upcoming SaaS renewal quote with an aggressive 12% uplift and hidden overage traps"
-  - "Building a CFO-ready procurement approval memo with concrete negotiation asks and walk-away alternatives"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "pdf", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "SaaS Vendor Evaluation & Renewal Negotiation Brief"
+  primary_role: "business-ops"
+  roles: "business-ops, legal-counsel, cfo-fpa, hr-recruiter"
+  summary: "Compare SaaS vendor quotes, 3-year TCO, security posture, and renewal lock-in clauses to build a negotiation brief and matrix."
+  highlights: "Models 3-year SaaS TCO, exposes auto-renewal uplift and overage traps, and builds a CFO-ready negotiation brief with walk-away levers."
+  use_cases: "Evaluating 3 competing CRM, HRIS, or observability vendors across 3-year TCO, migration risk, and security | Auditing an upcoming SaaS renewal quote with an aggressive 12% uplift and hidden overage traps | Building a CFO-ready procurement approval memo with concrete negotiation asks and walk-away alternatives"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, pdf, markdown"
+  risk_level: "read-only"
+  tags: "procurement, saas-spend, vendor-management, negotiation, bizops"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["procurement", "saas-spend", "vendor-management", "negotiation", "bizops"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

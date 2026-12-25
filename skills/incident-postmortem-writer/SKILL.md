@@ -1,26 +1,22 @@
 ---
-name: "incident-postmortem-writer"
+name: incident-postmortem-writer
 description: "Use when incident logs need a blameless postmortem. Return a UTC timeline, customer impact and actions with owners."
-display_name: "Blameless Incident Postmortem & Runbook Builder"
-slug: "incident-postmortem-writer"
-source_type: "role-native"
-highlights: "Parses raw war-room logs into UTC timelines, exact TTD/TTM/TTR metrics, systemic root-cause trees, and customer-safe RCA memos."
-primary_role: "devops-sre"
-roles: ["devops-sre", "cto", "backend-engineer", "customer-success"]
-summary: "Compile incident timelines, alert logs, and Slack war-room threads into a blameless postmortem, root-cause tree, and updated SRE runbook."
-use_cases:
-  - "Writing a thorough internal SEV-1/SEV-2 postmortem within 24 hours of recovery from raw war-room logs"
-  - "Generating a transparent, jargon-free customer RCA memo for Enterprise Customer Success to share"
-  - "Extracting durable preventative engineering tickets and alert-tuning updates with clear owners"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "csv", "codebase"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Blameless Incident Postmortem & Runbook Builder"
+  primary_role: "devops-sre"
+  roles: "devops-sre, cto, backend-engineer, customer-success"
+  summary: "Compile incident timelines, alert logs, and Slack war-room threads into a blameless postmortem, root-cause tree, and updated SRE runbook."
+  highlights: "Parses raw war-room logs into UTC timelines, exact TTD/TTM/TTR metrics, systemic root-cause trees, and customer-safe RCA memos."
+  use_cases: "Writing a thorough internal SEV-1/SEV-2 postmortem within 24 hours of recovery from raw war-room logs | Generating a transparent, jargon-free customer RCA memo for Enterprise Customer Success to share | Extracting durable preventative engineering tickets and alert-tuning updates with clear owners"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, codebase"
+  risk_level: "file-write"
+  tags: "sre, incident-response, postmortem, runbook, reliability"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["sre", "incident-response", "postmortem", "runbook", "reliability"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

@@ -181,8 +181,8 @@ test('install <slug...> writes files and update refreshes modified skills', asyn
     const codexFile = path.join(tmpDir, '.agents/skills/graphify/SKILL.md');
     const claudeContent = await fs.readFile(claudeFile, 'utf8');
     const codexContent = await fs.readFile(codexFile, 'utf8');
-    assert.match(claudeContent, /slug:\s*"ponytail"/);
-    assert.match(codexContent, /slug:\s*"graphify"/);
+    assert.match(claudeContent, /^name: "?ponytail"?$/m);
+    assert.match(codexContent, /^name: "?graphify"?$/m);
 
     // Simulate stale local copy and an unrelated custom skill
     await fs.writeFile(claudeFile, '# stale copy\n', 'utf8');
@@ -206,6 +206,8 @@ test('install <slug...> writes files and update refreshes modified skills', asyn
 
     const refreshed = await fs.readFile(claudeFile, 'utf8');
     assert.equal(refreshed, claudeContent);
+    assert.equal(await fs.readFile(`${claudeFile}.bak`, 'utf8'), '# stale copy\n');
+    assert.match(outUpdate.read(), /Your edited copy is in \.claude\/skills\/ponytail\/SKILL\.md\.bak/);
   });
 });
 
@@ -461,4 +463,72 @@ test('all agent installs use the same skill and reject symlinked directories', a
     await fs.symlink(cwd, path.join(nested, '.claude'), 'dir');
     assert.equal(await runCli(args, { ...ctx, cwd: nested }), 1);
   });
+});
+
+async function run(cwd, args, extra = {}) {
+  const out = createBufferStream();
+  const err = createBufferStream();
+  const code = await runCli([...args, '--registry', REPO_ROOT], { cwd, stdout: out.stream, stderr: err.stream, ...extra });
+  assert.equal(err.read(), '');
+  return { code, text: out.read() };
+}
+
+test('an older version that nobody edited is replaced without leaving a copy behind', async () => {
+  await withTempDir(async (tmpDir) => {
+    const file = path.join(tmpDir, '.claude/skills/ponytail/SKILL.md');
+    const latest = await fs.readFile(path.join(REPO_ROOT, 'skills/ponytail/SKILL.md'), 'utf8');
+    await run(tmpDir, ['install', 'ponytail', '--agent', 'claude']);
+
+    // The record says this older text is what was installed.
+    const older = latest.replace('## Purpose', '## Purpose\n\nOlder wording.');
+    const { createHash } = await import('node:crypto');
+    const record = path.join(tmpDir, '.claude/skills/.roles-skills.json');
+    await fs.writeFile(file, older);
+    await fs.writeFile(record, JSON.stringify({ ponytail: createHash('sha256').update(older).digest('hex') }));
+    assert.match((await run(tmpDir, ['update'])).text, /1 updated/);
+    assert.equal(await fs.readFile(file, 'utf8'), latest);
+    await assert.rejects(fs.access(`${file}.bak`));
+
+    // An install from an earlier CLI has no record. New frontmatter over the same instructions is not an edit.
+    await fs.rm(record);
+    await fs.writeFile(file, latest.replace(/^---[\s\S]*?\n---\n/, '---\nname: "ponytail"\nslug: "ponytail"\n---\n'));
+    await run(tmpDir, ['update']);
+    assert.equal(await fs.readFile(file, 'utf8'), latest);
+    await assert.rejects(fs.access(`${file}.bak`));
+
+    await fs.writeFile(file, 'my notes\n');
+    await run(tmpDir, ['install', 'ponytail', '--dry-run']);
+    assert.equal(await fs.readFile(file, 'utf8'), 'my notes\n');
+    await run(tmpDir, ['install', 'ponytail']);
+    assert.equal(await fs.readFile(`${file}.bak`, 'utf8'), 'my notes\n');
+  });
+});
+
+test('--global writes to the home folder and leaves the project alone', async () => {
+  await withTempDir(async (tmpDir) => {
+    const home = path.join(tmpDir, 'home');
+    const project = path.join(tmpDir, 'project');
+    await fs.mkdir(path.join(home, '.codeium/windsurf'), { recursive: true });
+    await fs.mkdir(project);
+    const { text } = await run(project, ['install', 'ponytail', '-g', '--agent', 'claude,windsurf'], { home });
+    assert.match(text, /\.codeium\/windsurf\/skills\/ponytail\/SKILL\.md/);
+    await fs.access(path.join(home, '.claude/skills/ponytail/SKILL.md'));
+    await fs.access(path.join(home, '.codeium/windsurf/skills/ponytail/SKILL.md'));
+    assert.deepEqual(await fs.readdir(project), []);
+    assert.match((await run(project, ['update', '--global'], { home })).text, /2 up to date/);
+    const audit = await run(project, ['audit', '--global', '--json'], { home });
+    assert.equal(audit.code, 0);
+    assert.equal(JSON.parse(audit.text).total_files, 2);
+  });
+});
+
+test('every skill in the catalog passes the audit, and an ordinary skill needs only a name and description', async () => {
+  const report = await runAudit({ dir: path.join(REPO_ROOT, 'skills') });
+  assert.equal(report.error_count, 0);
+  assert.equal(report.total_files, 57);
+  const plain = '---\nname: rows\ndescription: Check rows before import.\n---\nRead the rows.\n';
+  assert.deepEqual(auditSkillContent('rows/SKILL.md', plain).errors, []);
+  assert.deepEqual(auditSkillContent('rows/SKILL.md', plain.replace(/description.*\n/, '')).errors, [
+    'Missing required frontmatter field "description".',
+  ]);
 });

@@ -1,28 +1,24 @@
 ---
-name: "playwright-e2e-automation"
+name: playwright-e2e-automation
 description: "Use when a user journey needs a repeatable Playwright test. Return a runnable spec with isolated state and visible assertions."
-display_name: "Playwright Flake-Free E2E Automation"
-slug: "playwright-e2e-automation"
-source_type: "curated-upstream"
-upstream_repo: "testdino-hq/playwright-skill"
-install_cmd: "npx skills add testdino-hq/playwright-skill"
-highlights: "Teaches agents production Playwright engineering—user-facing role locators, web-first auto-waiting, trace-report debugging, and CI sharding."
-primary_role: "qa-engineer"
-roles: ["qa-engineer", "frontend-engineer", "backend-engineer", "devops-sre"]
-summary: "Write resilient, flake-free Playwright E2E and visual regression suites using role locators, web-first assertions, and trace debugging."
-use_cases:
-  - "Converting a critical checkout, auth, or onboarding user flow into deterministic Playwright E2E specs"
-  - "Debugging and fixing flaky CI Playwright tests caused by brittle CSS selectors or hardcoded waitForTimeout sleeps"
-  - "Setting up authenticated storageState reuse, API network mocking, and parallel CI sharding in playwright.config.ts"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "url", "logs"]
-risk_level: "shell-exec"
-creator:
-  name: "TestDino"
-  github: "testdino-hq"
+metadata:
+  display_name: "Playwright Flake-Free E2E Automation"
+  primary_role: "qa-engineer"
+  roles: "qa-engineer, frontend-engineer, backend-engineer, devops-sre"
+  summary: "Write resilient, flake-free Playwright E2E and visual regression suites using role locators, web-first assertions, and trace debugging."
+  highlights: "Teaches agents production Playwright engineering—user-facing role locators, web-first auto-waiting, trace-report debugging, and CI sharding."
+  use_cases: "Converting a critical checkout, auth, or onboarding user flow into deterministic Playwright E2E specs | Debugging and fixing flaky CI Playwright tests caused by brittle CSS selectors or hardcoded waitForTimeout sleeps | Setting up authenticated storageState reuse, API network mocking, and parallel CI sharding in playwright.config.ts"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, url, logs"
+  risk_level: "shell-exec"
+  tags: "playwright, e2e-testing, qa-automation, flake-prevention, browser-testing"
+  source_type: "curated-upstream"
+  upstream_repo: "testdino-hq/playwright-skill"
+  install_cmd: "npx skills add testdino-hq/playwright-skill"
+  creator_name: "TestDino"
+  creator_github: "testdino-hq"
   source_url: "https://github.com/testdino-hq/playwright-skill"
-tags: ["playwright", "e2e-testing", "qa-automation", "flake-prevention", "browser-testing"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

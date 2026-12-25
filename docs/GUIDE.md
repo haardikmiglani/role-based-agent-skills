@@ -18,7 +18,7 @@ Install the same selection after reviewing the files and destinations:
 npx roles-skills install --role product-manager --agent claude,codex
 ```
 
-Use `--all` for every skill mapped to a role, or name individual skill slugs. `--agent` accepts `claude`, `codex`, `cursor`, `gemini` and `windsurf`; pass a comma-separated selection or `all` as supported by the CLI. `--dry-run` previews writes. Matching skill files can be replaced during install or update, so inspect local changes first.
+Use `--all` for every skill mapped to a role, or name individual skill slugs. `--agent` accepts `claude`, `codex`, `cursor`, `gemini` and `windsurf`; pass a comma-separated selection or `all` as supported by the CLI. `--dry-run` previews writes. If you edited an installed skill, install and update save your copy as `SKILL.md.bak` before replacing it. A small `.roles-skills.json` beside the skills records what was installed, so the CLI can tell your edits from an older version.
 
 ## Installation directories
 
@@ -30,13 +30,15 @@ Use `--all` for every skill mapped to a role, or name individual skill slugs. `-
 | Gemini CLI | `.gemini/skills/` |
 | Windsurf | `.windsurf/skills/` |
 
+Add `--global` to use your personal folders instead of the project. They have the same names inside your home folder, except Windsurf, which uses `~/.codeium/windsurf/skills/`. `update` and `audit` take `--global` too.
+
 ## Check the selected context budget
 
 ```sh
 npx roles-skills audit --max-tokens 4000
 ```
 
-The CLI estimates body tokens per agent and applies the budget to the selected set. Estimates help compare packs; they are not exact model tokenization.
+The audit checks frontmatter, required sections and risk levels for skills from this directory. For any other skill it needs only a name and a description. The CLI estimates body tokens per agent and applies the budget to the selected set. Estimates help compare packs; they are not exact model tokenization.
 
 ## Update the skill registry
 

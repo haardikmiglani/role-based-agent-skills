@@ -1,29 +1,25 @@
 ---
-name: "anthropic-pdf-workflows"
+name: anthropic-pdf-workflows
 description: "Use when PDF tables, forms or packets need extraction or assembly. Return a page manifest and extracted fields with page references."
-display_name: "Anthropic PDF Document Workflows"
-slug: "anthropic-pdf-workflows"
-source_type: "official-vendor"
-upstream_repo: "anthropics/skills"
-install_cmd: "npx skills add anthropics/skills --skill pdf"
-highlights: "Official Anthropic PDF skill for structured table extraction, form filling, packet assembly, and invoice/contract PDF audits."
-primary_role: "accountant"
-roles: ["accountant", "cfo-fpa", "legal-counsel", "executive-assistant", "hr-recruiter", "business-ops"]
-summary: "Extract tables from financial and legal PDFs, assemble executive packets, and audit multi-page document discrepancies."
-use_cases:
-  - "Extract line-item invoice, bank statement, or vendor PDF tables into clean CSV/JSON reconciliation sheets"
-  - "Assemble, paginate, and verify board packets, signed contract bundles, or employee onboarding PDFs"
-  - "Cross-check executed PDF order forms against billing terms and renewal clauses for discrepancies"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["PDF documents", "reconciliation or extraction schema", "packet assembly checklist"]
-risk_level: "file-write"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic PDF Document Workflows"
+  primary_role: "accountant"
+  roles: "accountant, cfo-fpa, legal-counsel, executive-assistant, hr-recruiter, business-ops"
+  summary: "Extract tables from financial and legal PDFs, assemble executive packets, and audit multi-page document discrepancies."
+  highlights: "Official Anthropic PDF skill for structured table extraction, form filling, packet assembly, and invoice/contract PDF audits."
+  use_cases: "Extract line-item invoice, bank statement, or vendor PDF tables into clean CSV/JSON reconciliation sheets | Assemble, paginate, and verify board packets, signed contract bundles, or employee onboarding PDFs | Cross-check executed PDF order forms against billing terms and renewal clauses for discrepancies"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "PDF documents, reconciliation or extraction schema, packet assembly checklist"
+  risk_level: "file-write"
+  tags: "pdf, accounting, legal-ops, documents, official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/skills"
+  install_cmd: "npx skills add anthropics/skills --skill pdf"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/skills"
-tags: ["pdf", "accounting", "legal-ops", "documents", "official"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Anthropic PDF Document Workflows

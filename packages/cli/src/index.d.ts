@@ -6,6 +6,9 @@ export interface AgentConfig {
   label: string;
   rootDir: string;
   skillsDir: string;
+  /** Set when the folder under the home directory differs from the project one. */
+  globalRootDir?: string;
+  globalSkillsDir?: string;
 }
 
 export interface ParsedSkill {
@@ -46,6 +49,7 @@ export interface CliOptions {
   role?: string;
   roles: boolean;
   all: boolean;
+  global: boolean;
   agent?: string;
   dryRun: boolean;
   registry?: string;
@@ -66,6 +70,8 @@ export interface RunCliContext {
   stdout?: { write(chunk: string): unknown };
   stderr?: { write(chunk: string): unknown };
   fetchImpl?: typeof globalThis.fetch;
+  /** The folder that --global installs into. Defaults to the user's home folder. */
+  home?: string;
 }
 
 export declare const CLI_VERSION: string;
@@ -86,12 +92,14 @@ export declare function parseAgentList(agentArg: string): AgentId[];
 export declare function resolveTargetAgents(
   cwd: string,
   agentArg?: string,
+  isGlobal?: boolean,
 ): Promise<{ agents: AgentId[]; autoDetected: boolean; defaulted: boolean }>;
 export declare function findExistingSkillDirs(
   cwd: string,
   agentArg?: string,
+  isGlobal?: boolean,
 ): Promise<Array<{ agent: AgentConfig; dir: string }>>;
-export declare function getSkillInstallPath(cwd: string, agentId: AgentId, slug: string): string;
+export declare function getSkillInstallPath(cwd: string, agentId: AgentId, slug: string, isGlobal?: boolean): string;
 export declare function assertTrustedRegistryUrl(rawUrl: string): URL;
 export declare function loadRegistryAndRoles(options?: {
   registryPath?: string;
@@ -105,6 +113,8 @@ export declare function loadSkillMarkdown(options: {
   fetchImpl?: typeof globalThis.fetch;
 }): Promise<string>;
 export declare function parseSkillMarkdown(rawContent: string): ParsedSkill;
+/** Turns directory details stored as strings under `metadata` back into lists and objects. */
+export declare function expandMetadata(frontmatter: Record<string, unknown>): Record<string, unknown>;
 export declare function computeMetrics(body: string): SkillMetrics;
 export declare function auditSkillContent(filePath: string, rawContent: string): SkillAuditItem;
 export declare function runAudit(options?: {
@@ -112,4 +122,5 @@ export declare function runAudit(options?: {
   cwd?: string;
   maxTokens?: number | null;
   agentArg?: string;
+  isGlobal?: boolean;
 }): Promise<AuditReport>;

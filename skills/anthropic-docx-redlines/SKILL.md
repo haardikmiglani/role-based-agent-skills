@@ -1,29 +1,25 @@
 ---
-name: "anthropic-docx-redlines"
+name: anthropic-docx-redlines
 description: "Use when counsel needs tracked edits in a DOCX agreement. Return a copy with tracked edits and a clause log."
-display_name: "Anthropic DOCX Legal Redlines"
-slug: "anthropic-docx-redlines"
-source_type: "official-vendor"
-upstream_repo: "anthropics/skills"
-install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
-highlights: "Anthropic's official .docx workflow—applies native Word Tracked Changes (<w:ins>/<w:del>) and margin comments via OOXML instead of raw rewrites."
-primary_role: "legal-counsel"
-roles: ["legal-counsel", "sales-ae", "cfo-fpa", "coo", "hr-recruiter"]
-summary: "Edit and redline native .docx MSAs, DPAs, and offer letters using real Word Tracked Changes (<w:ins>/<w:del>) and margin comments."
-use_cases:
-  - "Inserting native Word Tracked Changes and fallback rationale comments into a counterparty MSA or DPA .docx file"
-  - "Generating clean, properly styled .docx vendor agreements, SOWs, or executive employment letters from templates"
-  - "Extracting existing tracked changes and unresolved legal comment threads from a multi-round contract negotiation"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["docx", "markdown", "pdf"]
-risk_level: "shell-exec"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic DOCX Legal Redlines"
+  primary_role: "legal-counsel"
+  roles: "legal-counsel, sales-ae, cfo-fpa, coo, hr-recruiter"
+  summary: "Edit and redline native .docx MSAs, DPAs, and offer letters using real Word Tracked Changes (<w:ins>/<w:del>) and margin comments."
+  highlights: "Anthropic's official .docx workflow—applies native Word Tracked Changes (<w:ins>/<w:del>) and margin comments via OOXML instead of raw rewrites."
+  use_cases: "Inserting native Word Tracked Changes and fallback rationale comments into a counterparty MSA or DPA .docx file | Generating clean, properly styled .docx vendor agreements, SOWs, or executive employment letters from templates | Extracting existing tracked changes and unresolved legal comment threads from a multi-round contract negotiation"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "docx, markdown, pdf"
+  risk_level: "shell-exec"
+  tags: "docx, redlining, tracked-changes, legal, anthropic-official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/skills"
+  install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/skills/tree/main/skills/docx"
-tags: ["docx", "redlining", "tracked-changes", "legal", "anthropic-official"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

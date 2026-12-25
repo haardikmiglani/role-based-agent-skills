@@ -7,10 +7,22 @@ export const AGENT_CONFIGS = [
   { id: 'cursor', label: 'Cursor', rootDir: '.cursor', skillsDir: '.cursor/skills' },
   { id: 'gemini', label: 'Gemini CLI', rootDir: '.gemini', skillsDir: '.gemini/skills' },
   { id: 'codex', label: 'OpenAI Codex', rootDir: '.agents', skillsDir: '.agents/skills' },
-  { id: 'windsurf', label: 'Windsurf', rootDir: '.windsurf', skillsDir: '.windsurf/skills' },
+  {
+    id: 'windsurf',
+    label: 'Windsurf',
+    rootDir: '.windsurf',
+    skillsDir: '.windsurf/skills',
+    globalRootDir: '.codeium/windsurf',
+    globalSkillsDir: '.codeium/windsurf/skills',
+  },
 ];
 
 export const AGENT_MAP = new Map(AGENT_CONFIGS.map((cfg) => [cfg.id, cfg]));
+
+/** The skills folder of an agent, relative to the project or, with --global, to the home folder. */
+export function skillsDirFor(cfg, isGlobal = false) {
+  return (isGlobal && cfg.globalSkillsDir) || cfg.skillsDir;
+}
 
 const AGENT_ALIASES = {
   claude: 'claude',
@@ -75,7 +87,7 @@ export function parseAgentList(agentArg) {
  * Auto-detects existing agent directories in cwd.
  * Defaults to ["claude"] if none exist so installs work zero-config.
  */
-export async function resolveTargetAgents(cwd, agentArg) {
+export async function resolveTargetAgents(cwd, agentArg, isGlobal = false) {
   if (agentArg) {
     return {
       agents: parseAgentList(agentArg),
@@ -86,8 +98,9 @@ export async function resolveTargetAgents(cwd, agentArg) {
 
   const detected = [];
   for (const cfg of AGENT_CONFIGS) {
-    const hasRoot = await pathExists(path.join(cwd, cfg.rootDir));
-    const hasSkills = hasRoot || (await pathExists(path.join(cwd, cfg.skillsDir)));
+    const rootDir = (isGlobal && cfg.globalRootDir) || cfg.rootDir;
+    const hasRoot = await pathExists(path.join(cwd, rootDir));
+    const hasSkills = hasRoot || (await pathExists(path.join(cwd, skillsDirFor(cfg, isGlobal))));
     if (hasSkills) {
       detected.push(cfg.id);
     }
@@ -111,12 +124,12 @@ export async function resolveTargetAgents(cwd, agentArg) {
 /**
  * Returns existing agent skill directories in cwd (for update / audit).
  */
-export async function findExistingSkillDirs(cwd, agentArg) {
+export async function findExistingSkillDirs(cwd, agentArg, isGlobal = false) {
   const candidateIds = agentArg ? parseAgentList(agentArg) : VALID_AGENT_IDS;
   const found = [];
   for (const id of candidateIds) {
     const cfg = AGENT_MAP.get(id);
-    const fullDir = path.join(cwd, cfg.skillsDir);
+    const fullDir = path.join(cwd, skillsDirFor(cfg, isGlobal));
     if (await pathExists(fullDir)) {
       found.push({ agent: cfg, dir: fullDir });
     }
@@ -127,7 +140,7 @@ export async function findExistingSkillDirs(cwd, agentArg) {
 /**
  * Safely computes <cwd>/<skillsDir>/<slug>/SKILL.md while rejecting path traversal.
  */
-export function getSkillInstallPath(cwd, agentId, slug) {
+export function getSkillInstallPath(cwd, agentId, slug, isGlobal = false) {
   if (!SLUG_REGEX.test(slug)) {
     throw new Error(`Invalid skill slug "${slug}". Expected lowercase kebab-case.`);
   }
@@ -135,10 +148,10 @@ export function getSkillInstallPath(cwd, agentId, slug) {
   if (!cfg) {
     throw new Error(`Unknown agent "${agentId}".`);
   }
-  const skillsRoot = path.resolve(cwd, cfg.skillsDir);
+  const skillsRoot = path.resolve(cwd, skillsDirFor(cfg, isGlobal));
   const destPath = path.resolve(skillsRoot, slug, 'SKILL.md');
   if (!destPath.startsWith(`${skillsRoot}${path.sep}`)) {
-    throw new Error(`Blocked path traversal outside ${cfg.skillsDir} for "${slug}".`);
+    throw new Error(`Blocked path traversal outside ${skillsDirFor(cfg, isGlobal)} for "${slug}".`);
   }
   return destPath;
 }

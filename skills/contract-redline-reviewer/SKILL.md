@@ -1,26 +1,22 @@
 ---
-name: "contract-redline-reviewer"
+name: contract-redline-reviewer
 description: "Use when a vendor MSA or DPA needs proposed fallback language. Return a clause-by-clause issue log with exact text, exposure and fallback."
-display_name: "Commercial MSA & DPA Redline Reviewer"
-slug: "contract-redline-reviewer"
-source_type: "role-native"
-highlights: "Scores incoming MSAs and DPAs against 10 high-risk clauses (uncapped liability, AI training rights, auto-renewal) with fallback wording."
-primary_role: "legal-counsel"
-roles: ["legal-counsel", "sales-ae", "cfo-fpa", "coo"]
-summary: "Analyze incoming customer or vendor MSAs and DPAs against your fallback playbook to flag uncapped liability, IP traps, and renewal risks."
-use_cases:
-  - "First-pass redlining of an enterprise customer's 35-page procurement MSA before outside counsel review"
-  - "Comparing vendor Data Processing Addendums (DPAs) against standard GDPR subprocessor and breach-notice SLAs"
-  - "Giving Sales AEs clear fallback clause language for indemnity, liability caps, and termination for convenience"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["pdf", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Commercial MSA & DPA Redline Reviewer"
+  primary_role: "legal-counsel"
+  roles: "legal-counsel, sales-ae, cfo-fpa, coo"
+  summary: "Analyze incoming customer or vendor MSAs and DPAs against your fallback playbook to flag uncapped liability, IP traps, and renewal risks."
+  highlights: "Scores incoming MSAs and DPAs against 10 high-risk clauses (uncapped liability, AI training rights, auto-renewal) with fallback wording."
+  use_cases: "First-pass redlining of an enterprise customer's 35-page procurement MSA before outside counsel review | Comparing vendor Data Processing Addendums (DPAs) against standard GDPR subprocessor and breach-notice SLAs | Giving Sales AEs clear fallback clause language for indemnity, liability caps, and termination for convenience"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "pdf, markdown"
+  risk_level: "read-only"
+  tags: "legal, msa, dpa, contract-review, redlines"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["legal", "msa", "dpa", "contract-review", "redlines"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

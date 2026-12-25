@@ -1,45 +1,22 @@
 ---
-name: "buyer-intent-analyzer"
+name: buyer-intent-analyzer
 description: "Use when account signals need prioritizing for sales outreach. Return ranked accounts with event dates and source links."
-display_name: "Buyer Intent Analyzer & Account Prioritizer"
-slug: "buyer-intent-analyzer"
-source_type: "role-native"
-primary_role: "sdr-bdr"
-roles:
-  - "sdr-bdr"
-  - "sales-ae"
-  - "revops-sales-ops"
-  - "marketing-executive"
-  - "performance-marketer"
-summary: "Synthesize hiring signals, tech stack shifts, funding news, and engagement logs into ranked account intent scores and outreach angles."
-highlights: "Scores target accounts across first-party product usage and third-party trigger events to surface high-intent buyers and exact entry hooks."
-use_cases:
-  - "Ranking 50 target accounts each Monday morning by composite buying intent and trigger freshness"
-  - "Combining PQL product telemetry with job-posting and leadership-change signals to spot expansion timing"
-  - "Generating a specific 'why now' outreach thesis and recommended persona entry point for every Tier-1 account"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "csv"
-  - "json"
-  - "markdown"
-  - "web"
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Buyer Intent Analyzer & Account Prioritizer"
+  primary_role: "sdr-bdr"
+  roles: "sdr-bdr, sales-ae, revops-sales-ops, marketing-executive, performance-marketer"
+  summary: "Synthesize hiring signals, tech stack shifts, funding news, and engagement logs into ranked account intent scores and outreach angles."
+  highlights: "Scores target accounts across first-party product usage and third-party trigger events to surface high-intent buyers and exact entry hooks."
+  use_cases: "Ranking 50 target accounts each Monday morning by composite buying intent and trigger freshness | Combining PQL product telemetry with job-posting and leadership-change signals to spot expansion timing | Generating a specific 'why now' outreach thesis and recommended persona entry point for every Tier-1 account"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, json, markdown, web"
+  risk_level: "read-only"
+  tags: "buyer-intent, account-scoring, abm, outbound, triggers"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "buyer-intent"
-  - "account-scoring"
-  - "abm"
-  - "outbound"
-  - "triggers"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

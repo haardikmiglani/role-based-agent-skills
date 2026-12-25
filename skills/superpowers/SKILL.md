@@ -1,28 +1,24 @@
 ---
-name: "superpowers"
+name: superpowers
 description: "Use when a feature needs a test-first implementation plan. Return an acceptance test, minimal implementation and test result for each behavior."
-display_name: "Superpowers (Spec-Driven TDD)"
-slug: "superpowers"
-source_type: "curated-upstream"
-upstream_repo: "obra/superpowers"
-install_cmd: "npx skills add obra/superpowers"
-highlights: "Battle-tested agent software workflow enforcing brainstorm -> spec -> failing-test-first TDD -> isolated subagent code review."
-primary_role: "backend-engineer"
-roles: ["backend-engineer", "frontend-engineer", "cto", "qa-engineer", "product-manager"]
-summary: "Enforce disciplined brainstorm -> spec -> strict Red-Green-Refactor TDD -> independent review loops across complex engineering tasks."
-use_cases:
-  - "Turning an ambiguous multi-file feature request into an approved technical spec and micro-task checklist before coding"
-  - "Enforcing strict failing-test-first TDD so agents cannot write untested production code or fake green tests"
-  - "Running an isolated spec-compliance and code-quality review pass before opening a pull request"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "markdown", "git-diff"]
-risk_level: "shell-exec"
-creator:
-  name: "Jesse Vincent"
-  github: "obra"
+metadata:
+  display_name: "Superpowers (Spec-Driven TDD)"
+  primary_role: "backend-engineer"
+  roles: "backend-engineer, frontend-engineer, cto, qa-engineer, product-manager"
+  summary: "Enforce disciplined brainstorm -> spec -> strict Red-Green-Refactor TDD -> independent review loops across complex engineering tasks."
+  highlights: "Battle-tested agent software workflow enforcing brainstorm -> spec -> failing-test-first TDD -> isolated subagent code review."
+  use_cases: "Turning an ambiguous multi-file feature request into an approved technical spec and micro-task checklist before coding | Enforcing strict failing-test-first TDD so agents cannot write untested production code or fake green tests | Running an isolated spec-compliance and code-quality review pass before opening a pull request"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, markdown, git-diff"
+  risk_level: "shell-exec"
+  tags: "tdd, spec-driven, workflow, code-review, subagents"
+  source_type: "curated-upstream"
+  upstream_repo: "obra/superpowers"
+  install_cmd: "npx skills add obra/superpowers"
+  creator_name: "Jesse Vincent"
+  creator_github: "obra"
   source_url: "https://github.com/obra/superpowers"
-tags: ["tdd", "spec-driven", "workflow", "code-review", "subagents"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

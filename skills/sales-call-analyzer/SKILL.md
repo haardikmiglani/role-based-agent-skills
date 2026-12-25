@@ -1,45 +1,22 @@
 ---
-name: "sales-call-analyzer"
+name: sales-call-analyzer
 description: "Use when a sales call transcript needs coaching. Return a coaching scorecard with timestamped quotes and follow-ups."
-display_name: "Sales Call Analyzer (MEDDPICC & Coaching)"
-slug: "sales-call-analyzer"
-source_type: "role-native"
-primary_role: "sales-ae"
-roles:
-  - "sales-ae"
-  - "sdr-bdr"
-  - "revops-sales-ops"
-  - "customer-success"
-  - "product-marketer"
-summary: "Score sales discovery and demo transcripts on MEDDPICC, talk ratio, objections, and buying signals with CRM-ready next steps."
-highlights: "Turns raw Gong, Zoom, or Meet transcripts into structured MEDDPICC scorecards, verbatim buyer objections, coaching notes, and follow-up emails."
-use_cases:
-  - "Scoring a 45-minute enterprise discovery call transcript against MEDDPICC gaps before a forecast review"
-  - "Extracting verbatim buyer objections, competitor mentions, and product friction across 10 recent calls"
-  - "Generating a crisp CRM call recap and tailored buyer follow-up email with Mutual Action Plan dates"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "transcript"
-  - "markdown"
-  - "txt"
-  - "json"
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Sales Call Analyzer (MEDDPICC & Coaching)"
+  primary_role: "sales-ae"
+  roles: "sales-ae, sdr-bdr, revops-sales-ops, customer-success, product-marketer"
+  summary: "Score sales discovery and demo transcripts on MEDDPICC, talk ratio, objections, and buying signals with CRM-ready next steps."
+  highlights: "Turns raw Gong, Zoom, or Meet transcripts into structured MEDDPICC scorecards, verbatim buyer objections, coaching notes, and follow-up emails."
+  use_cases: "Scoring a 45-minute enterprise discovery call transcript against MEDDPICC gaps before a forecast review | Extracting verbatim buyer objections, competitor mentions, and product friction across 10 recent calls | Generating a crisp CRM call recap and tailored buyer follow-up email with Mutual Action Plan dates"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "transcript, markdown, txt, json"
+  risk_level: "read-only"
+  tags: "sales-calls, meddpicc, call-coaching, objections, transcripts"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "sales-calls"
-  - "meddpicc"
-  - "call-coaching"
-  - "objections"
-  - "transcripts"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

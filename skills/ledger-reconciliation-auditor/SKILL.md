@@ -1,26 +1,22 @@
 ---
-name: "ledger-reconciliation-auditor"
+name: ledger-reconciliation-auditor
 description: "Use when bank and ledger exports need matching. Return a reconciliation by currency with matched IDs, residual and exceptions."
-display_name: "General Ledger & Bank Reconciliation Auditor"
-slug: "ledger-reconciliation-auditor"
-source_type: "role-native"
-highlights: "Runs a 4-tier cent-level tie-out matching Stripe/Mercury/Brex payouts, processing fees, duplicates, and timing variances against GL exports."
-primary_role: "accountant"
-roles: ["accountant", "cfo-fpa", "business-ops"]
-summary: "Cross-check bank statement exports against general ledger CSVs to isolate timing differences, duplicate entries, and uncoded transactions."
-use_cases:
-  - "Reconciling monthly Stripe, Mercury, or Brex CSV exports against QuickBooks/NetSuite ledger lines"
-  - "Detecting duplicate vendor bills, missing invoice attachments, and misclassified SaaS spend"
-  - "Generating an audit-ready reconciliation workpaper with exact cent-level tie-outs"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "pdf"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "General Ledger & Bank Reconciliation Auditor"
+  primary_role: "accountant"
+  roles: "accountant, cfo-fpa, business-ops"
+  summary: "Cross-check bank statement exports against general ledger CSVs to isolate timing differences, duplicate entries, and uncoded transactions."
+  highlights: "Runs a 4-tier cent-level tie-out matching Stripe/Mercury/Brex payouts, processing fees, duplicates, and timing variances against GL exports."
+  use_cases: "Reconciling monthly Stripe, Mercury, or Brex CSV exports against QuickBooks/NetSuite ledger lines | Detecting duplicate vendor bills, missing invoice attachments, and misclassified SaaS spend | Generating an audit-ready reconciliation workpaper with exact cent-level tie-outs"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, pdf"
+  risk_level: "read-only"
+  tags: "accounting, reconciliation, general-ledger, audit, bookkeeping"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["accounting", "reconciliation", "general-ledger", "audit", "bookkeeping"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

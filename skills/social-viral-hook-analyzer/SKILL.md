@@ -1,26 +1,22 @@
 ---
-name: "social-viral-hook-analyzer"
+name: social-viral-hook-analyzer
 description: "Use when post analytics need a hook retention comparison. Return a ranked table of opening lines, sample size and retention window."
-display_name: "Social Viral Hook & Analytics Auditor"
-slug: "social-viral-hook-analyzer"
-source_type: "role-native"
-highlights: "Audits X, LinkedIn, and Reels/Shorts analytics CSVs to isolate winning hook archetypes, 3-second hold-rate drop-offs, and dead content formats."
-primary_role: "social-media-creator"
-roles: ["social-media-creator", "marketing-executive", "performance-marketer"]
-summary: "Audit social post analytics exports to reverse-engineer high-retention hooks, save/share multipliers, and dead formats to cut."
-use_cases:
-  - "Analyzing 90 days of LinkedIn, X, or Instagram Reels CSV exports to pinpoint which topics and hooks drive actual profile visits"
-  - "Diagnosing why short-form videos lose viewers in the first 3 seconds vs. mid-video drop-off"
-  - "Building a data-backed next-month content mix (Double Down / Iterate / Kill) with exact hook templates"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["csv", "xlsx", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Social Viral Hook & Analytics Auditor"
+  primary_role: "social-media-creator"
+  roles: "social-media-creator, marketing-executive, performance-marketer"
+  summary: "Audit social post analytics exports to reverse-engineer high-retention hooks, save/share multipliers, and dead formats to cut."
+  highlights: "Audits X, LinkedIn, and Reels/Shorts analytics CSVs to isolate winning hook archetypes, 3-second hold-rate drop-offs, and dead content formats."
+  use_cases: "Analyzing 90 days of LinkedIn, X, or Instagram Reels CSV exports to pinpoint which topics and hooks drive actual profile visits | Diagnosing why short-form videos lose viewers in the first 3 seconds vs. mid-video drop-off | Building a data-backed next-month content mix (Double Down / Iterate / Kill) with exact hook templates"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, markdown"
+  risk_level: "read-only"
+  tags: "social-analytics, viral-hooks, retention, content-strategy, creator-ops"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["social-analytics", "viral-hooks", "retention", "content-strategy", "creator-ops"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

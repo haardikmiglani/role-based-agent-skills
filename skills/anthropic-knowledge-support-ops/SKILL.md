@@ -1,29 +1,25 @@
 ---
-name: "anthropic-knowledge-support-ops"
+name: anthropic-knowledge-support-ops
 description: "Use when a support case needs an engineering handoff or KB draft. Return reproduction steps, expected and observed behavior and a redacted reply."
-display_name: "Anthropic Support & People Ops"
-slug: "anthropic-knowledge-support-ops"
-source_type: "official-vendor"
-upstream_repo: "anthropics/knowledge-work-plugins"
-install_cmd: "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install customer-support@knowledge-work-plugins"
-highlights: "Official 37k+ star Anthropic knowledge-work plugin for support triage, escalation packaging, people-ops guides, and KB drafting."
-primary_role: "customer-success"
-roles: ["customer-success", "hr-recruiter", "executive-assistant", "business-ops", "sdr-bdr"]
-summary: "Triage customer and internal ops tickets, package engineering escalations, and convert resolutions into KB articles."
-use_cases:
-  - "Package recurring customer escalations with reproduction steps, account ARR impact, and SLA urgency"
-  - "Turn solved support or HR policy threads into clean, searchable Help Center or handbook articles"
-  - "Draft empathetic, policy-accurate responses for complex customer or employee inquiries"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["support or HR ticket threads", "internal KB or handbook docs", "account context"]
-risk_level: "read-only"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic Support & People Ops"
+  primary_role: "customer-success"
+  roles: "customer-success, hr-recruiter, executive-assistant, business-ops, sdr-bdr"
+  summary: "Triage customer and internal ops tickets, package engineering escalations, and convert resolutions into KB articles."
+  highlights: "Official 37k+ star Anthropic knowledge-work plugin for support triage, escalation packaging, people-ops guides, and KB drafting."
+  use_cases: "Package recurring customer escalations with reproduction steps, account ARR impact, and SLA urgency | Turn solved support or HR policy threads into clean, searchable Help Center or handbook articles | Draft empathetic, policy-accurate responses for complex customer or employee inquiries"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "support or HR ticket threads, internal KB or handbook docs, account context"
+  risk_level: "read-only"
+  tags: "customer-support, knowledge-base, people-ops, escalations, official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/knowledge-work-plugins"
+  install_cmd: "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install customer-support@knowledge-work-plugins"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/knowledge-work-plugins"
-tags: ["customer-support", "knowledge-base", "people-ops", "escalations", "official"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Anthropic Support & People Ops

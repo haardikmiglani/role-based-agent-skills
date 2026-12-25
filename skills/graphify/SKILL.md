@@ -1,28 +1,24 @@
 ---
-name: "graphify"
+name: graphify
 description: "Use when a code change needs dependency impact traced across files. Return a path from each changed symbol to affected callers and tests."
-display_name: "Graphify (AST Knowledge Graph)"
-slug: "graphify"
-source_type: "curated-upstream"
-upstream_repo: "Graphify-Labs/graphify"
-install_cmd: "uv tool install graphifyy && graphify install"
-highlights: "Builds a local tree-sitter AST & doc knowledge graph in graphify-out/ so agents query exact call paths instead of burning tokens grepping raw files."
-primary_role: "cto"
-roles: ["cto", "backend-engineer", "frontend-engineer", "devops-sre", "data-analyst"]
-summary: "Turn any codebase, SQL repo, or docs folder into a local tree-sitter AST knowledge graph to cut token waste and trace cross-file impact."
-use_cases:
-  - "Mapping an unfamiliar monorepo into graphify-out/GRAPH_REPORT.md and interactive graph.html before planning a migration"
-  - "Tracing exact shortest paths between a frontend component, API handler, and SQL schema table without full-repo grep scans"
-  - "Auditing god-nodes, tight coupling clusters, and orphaned modules across engineering and analytics repositories"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "sql", "markdown", "pdf"]
-risk_level: "shell-exec"
-creator:
-  name: "Graphify Labs"
-  github: "Graphify-Labs"
+metadata:
+  display_name: "Graphify (AST Knowledge Graph)"
+  primary_role: "cto"
+  roles: "cto, backend-engineer, frontend-engineer, devops-sre, data-analyst"
+  summary: "Turn any codebase, SQL repo, or docs folder into a local tree-sitter AST knowledge graph to cut token waste and trace cross-file impact."
+  highlights: "Builds a local tree-sitter AST & doc knowledge graph in graphify-out/ so agents query exact call paths instead of burning tokens grepping raw files."
+  use_cases: "Mapping an unfamiliar monorepo into graphify-out/GRAPH_REPORT.md and interactive graph.html before planning a migration | Tracing exact shortest paths between a frontend component, API handler, and SQL schema table without full-repo grep scans | Auditing god-nodes, tight coupling clusters, and orphaned modules across engineering and analytics repositories"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, sql, markdown, pdf"
+  risk_level: "shell-exec"
+  tags: "knowledge-graph, tree-sitter, ast, codebase-mapping, token-efficiency"
+  source_type: "curated-upstream"
+  upstream_repo: "Graphify-Labs/graphify"
+  install_cmd: "uv tool install graphifyy && graphify install"
+  creator_name: "Graphify Labs"
+  creator_github: "Graphify-Labs"
   source_url: "https://github.com/Graphify-Labs/graphify"
-tags: ["knowledge-graph", "tree-sitter", "ast", "codebase-mapping", "token-efficiency"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

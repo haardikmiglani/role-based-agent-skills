@@ -1,29 +1,25 @@
 ---
-name: "anthropic-xlsx-finance"
+name: anthropic-xlsx-finance
 description: "Use when a financial workbook needs formula edits or reconciliation. Return a workbook copy and changed-cell log."
-display_name: "Anthropic XLSX Financial Modeler"
-slug: "anthropic-xlsx-finance"
-source_type: "official-vendor"
-upstream_repo: "anthropics/skills"
-install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
-highlights: "Anthropic's official spreadsheet skill—builds dynamic formula-driven .xlsx models, recalculates via LibreOffice, and verifies zero formula errors."
-primary_role: "cfo-fpa"
-roles: ["cfo-fpa", "accountant", "ceo", "data-analyst", "business-ops"]
-summary: "Build, edit, and audit native .xlsx financial models with dynamic Excel formulas, institutional formatting, and zero formula errors."
-use_cases:
-  - "Constructing a 3-statement or SaaS ARR/runway .xlsx workbook with separated Inputs, Calculations, and Summary tabs"
-  - "Auditing an inherited Excel budget model for hardcoded overrides, broken #REF!/#VALUE! formulas, and circular references"
-  - "Converting messy CSV/ERP exports into board-ready formatted Excel workbooks verified via LibreOffice recalculation"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["xlsx", "csv", "markdown"]
-risk_level: "shell-exec"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic XLSX Financial Modeler"
+  primary_role: "cfo-fpa"
+  roles: "cfo-fpa, accountant, ceo, data-analyst, business-ops"
+  summary: "Build, edit, and audit native .xlsx financial models with dynamic Excel formulas, institutional formatting, and zero formula errors."
+  highlights: "Anthropic's official spreadsheet skill—builds dynamic formula-driven .xlsx models, recalculates via LibreOffice, and verifies zero formula errors."
+  use_cases: "Constructing a 3-statement or SaaS ARR/runway .xlsx workbook with separated Inputs, Calculations, and Summary tabs | Auditing an inherited Excel budget model for hardcoded overrides, broken #REF!/#VALUE! formulas, and circular references | Converting messy CSV/ERP exports into board-ready formatted Excel workbooks verified via LibreOffice recalculation"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "xlsx, csv, markdown"
+  risk_level: "shell-exec"
+  tags: "excel, xlsx, financial-modeling, fpa, anthropic-official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/skills"
+  install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/skills/tree/main/skills/xlsx"
-tags: ["excel", "xlsx", "financial-modeling", "fpa", "anthropic-official"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

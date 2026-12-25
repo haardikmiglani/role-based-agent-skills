@@ -1,28 +1,24 @@
 ---
-name: "agency-agents-org"
+name: agency-agents-org
 description: "Use when a project needs work split across business teams. Return a handoff table with one accountable role, input and acceptance check per deliverable."
-display_name: "Agency Agents (Org Personas)"
-slug: "agency-agents-org"
-source_type: "curated-upstream"
-upstream_repo: "msitarzewski/agency-agents"
-install_cmd: "git clone https://github.com/msitarzewski/agency-agents"
-highlights: "174k+ star library of specialized cross-functional AI agent personas covering Executive, Marketing, Sales, Product, and Ops."
-primary_role: "coo"
-roles: ["coo", "ceo", "marketing-executive", "social-media-creator", "product-marketer", "sales-ae"]
-summary: "Deploy specialized department agent personas with clear deliverables, handoff contracts, and domain review checklists."
-use_cases:
-  - "Coordinate a cross-functional product launch across PMM, Social, Sales Enablement, and Ops"
-  - "Run structured red-team reviews of GTM campaigns from distinct functional viewpoints"
-  - "Standardize department handoff artifacts between Marketing, Sales, and Operations"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["campaign or launch brief", "target audience ICP", "team org goals"]
-risk_level: "read-only"
-creator:
-  name: "Michael Sitarzewski"
-  github: "msitarzewski"
+metadata:
+  display_name: "Agency Agents (Org Personas)"
+  primary_role: "coo"
+  roles: "coo, ceo, marketing-executive, social-media-creator, product-marketer, sales-ae"
+  summary: "Deploy specialized department agent personas with clear deliverables, handoff contracts, and domain review checklists."
+  highlights: "174k+ star library of specialized cross-functional AI agent personas covering Executive, Marketing, Sales, Product, and Ops."
+  use_cases: "Coordinate a cross-functional product launch across PMM, Social, Sales Enablement, and Ops | Run structured red-team reviews of GTM campaigns from distinct functional viewpoints | Standardize department handoff artifacts between Marketing, Sales, and Operations"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "campaign or launch brief, target audience ICP, team org goals"
+  risk_level: "read-only"
+  tags: "org-personas, cross-functional, gtm, operations, marketing"
+  source_type: "curated-upstream"
+  upstream_repo: "msitarzewski/agency-agents"
+  install_cmd: "git clone https://github.com/msitarzewski/agency-agents"
+  creator_name: "Michael Sitarzewski"
+  creator_github: "msitarzewski"
   source_url: "https://github.com/msitarzewski/agency-agents"
-tags: ["org-personas", "cross-functional", "gtm", "operations", "marketing"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Agency Agents (Org Personas)

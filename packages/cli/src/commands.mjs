@@ -1,6 +1,8 @@
+import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { CLI_VERSION } from './meta.mjs';
@@ -10,26 +12,29 @@ import {
   findExistingSkillDirs,
   getSkillInstallPath,
   resolveTargetAgents,
+  skillsDirFor,
 } from './agents.mjs';
 import { runAudit } from './audit.mjs';
 import { loadRegistryAndRoles, loadSkillMarkdown } from './registry.mjs';
+import { parseSkillMarkdown } from './skill-parser.mjs';
 
 export { CLI_VERSION };
 
 export const HELP_TEXT = `roles-skills v${CLI_VERSION} — Role-Based AI Agent Skills CLI
 
 Usage:
-  roles-skills install --role <role-slug> [--all] [--agent <list>] [--dry-run] [--registry <dir>]
-  roles-skills install <skill-slug...> [--agent <list>] [--dry-run] [--registry <dir>]
+  roles-skills install --role <role-slug> [--all] [--agent <list>] [--global] [--dry-run] [--registry <dir>]
+  roles-skills install <skill-slug...> [--agent <list>] [--global] [--dry-run] [--registry <dir>]
   roles-skills list [--role <role-slug>] [--roles] [--json] [--registry <dir>]
-  roles-skills update [--agent <list>] [--dry-run] [--registry <dir>]
-  roles-skills audit [dir] [--max-tokens <n>] [--agent <list>] [--json]
+  roles-skills update [--agent <list>] [--global] [--dry-run] [--registry <dir>]
+  roles-skills audit [dir] [--max-tokens <n>] [--agent <list>] [--global] [--json]
 
 Options:
   --role <slug>        Target role slug (e.g., cto, sales-ae, accountant)
   --roles              List all available business roles
   --all                Install all skills mapped to --role (default installs starter_pack)
   --agent <list>       Comma-separated targets: claude,cursor,gemini,codex,windsurf,all
+  -g, --global         Use your personal skill folders, so the skills work in every project
   --dry-run            Preview planned file writes and token totals without modifying disk
   --registry <dir>     Load registry.json, roles.json & skills/ from a local directory
   --max-tokens <n>     Fail audit (exit 1) when total context tokens exceed <n>
@@ -43,6 +48,9 @@ Agent Directory Mapping:
   gemini    -> .gemini/skills/<slug>/SKILL.md
   codex     -> .agents/skills/<slug>/SKILL.md
   windsurf  -> .windsurf/skills/<slug>/SKILL.md
+  With --global these are in your home folder. Windsurf uses .codeium/windsurf/skills there.
+
+If you edited an installed skill, install and update save your copy as SKILL.md.bak first.
 `;
 
 /**
@@ -58,6 +66,7 @@ export function parseCliArgs(argv) {
       roles: { type: 'boolean', default: false },
       all: { type: 'boolean', default: false },
       agent: { type: 'string' },
+      global: { type: 'boolean', short: 'g', default: false },
       'dry-run': { type: 'boolean', default: false },
       registry: { type: 'string' },
       'max-tokens': { type: 'string' },
@@ -85,6 +94,7 @@ export function parseCliArgs(argv) {
       roles: values.roles,
       all: values.all,
       agent: values.agent,
+      global: values.global,
       dryRun: values['dry-run'],
       registry: values.registry ?? (existsSync(new URL('../registry.json', import.meta.url))
         ? fileURLToPath(new URL('..', import.meta.url))
@@ -108,7 +118,7 @@ function padLeft(str, width) {
 }
 
 // Lexical containment alone cannot protect an install through a symlinked agent directory.
-async function writeSkill(cwd, file, content) {
+async function writeFileInside(cwd, file, content) {
   const parts = path.relative(cwd, file).split(path.sep)
   let dir = cwd
   for (const part of parts.slice(0, -1)) {
@@ -120,15 +130,66 @@ async function writeSkill(cwd, file, content) {
       if (!(await fs.lstat(dir)).isDirectory()) throw new Error('Expected a local directory at ' + dir)
     }
   }
-  // Rename a complete file into place so a link at SKILL.md cannot redirect the write.
+  // Rename a complete file into place so a link at that name cannot redirect the write.
   const stage = await fs.mkdtemp(path.join(dir, '.install-'))
   try {
-    const staged = path.join(stage, 'SKILL.md')
+    const staged = path.join(stage, path.basename(file))
     await fs.writeFile(staged, content, 'utf8')
     await fs.rename(staged, file)
   } finally {
     await fs.rm(stage, { recursive: true, force: true })
   }
+}
+
+const RECORD = '.roles-skills.json';
+const digest = (text) => createHash('sha256').update(text).digest('hex');
+
+async function readOptional(file) {
+  try {
+    return await fs.readFile(file, 'utf8');
+  } catch {
+    return null;
+  }
+}
+
+/** The checksum of each file as it was installed, kept beside the skills to tell an edit from an old version. */
+async function readRecord(skillsDir) {
+  try {
+    const record = JSON.parse(await fs.readFile(path.join(skillsDir, RECORD), 'utf8'));
+    return record && typeof record === 'object' && !Array.isArray(record) ? record : {};
+  } catch {
+    return {};
+  }
+}
+
+function bodyOf(markdown) {
+  try {
+    return parseSkillMarkdown(markdown).body;
+  } catch {
+    return markdown;
+  }
+}
+
+/** True when replacing `current` would lose something the user wrote. */
+function wasEdited(current, latest, recorded) {
+  if (current === null || current === latest) return false;
+  return recorded ? digest(current) !== recorded : bodyOf(current) !== bodyOf(latest);
+}
+
+/** Installs one skill and saves an edited copy first. Returns the path of that copy, if any. */
+async function replaceSkill(cwd, file, latest) {
+  const slug = path.basename(path.dirname(file));
+  const skillsDir = path.dirname(path.dirname(file));
+  const current = await readOptional(file);
+  const record = await readRecord(skillsDir);
+  const edited = wasEdited(current, latest, record[slug]);
+  if (edited) await writeFileInside(cwd, `${file}.bak`, current);
+  if (current !== latest) await writeFileInside(cwd, file, latest);
+  if (record[slug] !== digest(latest)) {
+    record[slug] = digest(latest);
+    await writeFileInside(cwd, path.join(skillsDir, RECORD), `${JSON.stringify(record, null, 2)}\n`);
+  }
+  return edited ? `${file}.bak` : null;
 }
 
 async function handleInstall(args, options, ctx) {
@@ -186,7 +247,7 @@ async function handleInstall(args, options, ctx) {
     return 1;
   }
 
-  const { agents, autoDetected, defaulted } = await resolveTargetAgents(cwd, options.agent);
+  const { agents, autoDetected, defaulted } = await resolveTargetAgents(cwd, options.agent, options.global);
   const selectedSkills = targetSlugs.map((slug) => skillBySlug.get(slug));
   const totalTokens = selectedSkills.reduce((sum, s) => sum + (s.token_count || 0), 0);
 
@@ -197,7 +258,7 @@ async function handleInstall(args, options, ctx) {
     );
   } else if (autoDetected) {
     writeOut(
-      `Detected agent folder(s): ${agents.map((id) => AGENT_MAP.get(id).skillsDir).join(', ')}\n\n`,
+      `Detected agent folder(s): ${agents.map((id) => skillsDirFor(AGENT_MAP.get(id), options.global)).join(', ')}\n\n`,
     );
   }
 
@@ -221,15 +282,14 @@ async function handleInstall(args, options, ctx) {
         });
 
     for (const agentId of agents) {
-      const destPath = getSkillInstallPath(cwd, agentId, skill.slug);
+      const destPath = getSkillInstallPath(cwd, agentId, skill.slug, options.global);
       const relPath = path.relative(cwd, destPath);
-      if (!options.dryRun) {
-        await writeSkill(cwd, destPath, markdown);
-      }
+      const saved = options.dryRun ? null : await replaceSkill(cwd, destPath, markdown);
       filesWritten += 1;
       writeOut(
         `  ${options.dryRun ? '~' : '+'} ${relPath}  (${skill.token_count} tokens · ${skill.risk_level})\n`,
       );
+      if (saved) writeOut(`    Your edited copy is in ${path.relative(cwd, saved)}\n`);
     }
   }
 
@@ -328,7 +388,7 @@ async function handleList(options, ctx) {
 
 async function handleUpdate(options, ctx) {
   const { cwd, writeOut, fetchImpl } = ctx;
-  const skillDirs = await findExistingSkillDirs(cwd, options.agent);
+  const skillDirs = await findExistingSkillDirs(cwd, options.agent, options.global);
 
   if (skillDirs.length === 0) {
     writeOut(
@@ -386,13 +446,12 @@ async function handleUpdate(options, ctx) {
         unchangedCount += 1;
         writeOut(`  = ${relPath} (up to date)\n`);
       } else {
-        if (!options.dryRun) {
-          await writeSkill(cwd, skillFile, latestContent);
-        }
+        const saved = options.dryRun ? null : await replaceSkill(cwd, skillFile, latestContent);
         updatedCount += 1;
         writeOut(
           `  ${options.dryRun ? '~' : '↑'} ${relPath} (${options.dryRun ? 'would update' : 'updated'} · ${agent.id})\n`,
         );
+        if (saved) writeOut(`    Your edited copy is in ${path.relative(cwd, saved)}\n`);
       }
     }
   }
@@ -412,6 +471,7 @@ async function handleAudit(args, options, ctx) {
     cwd,
     maxTokens: options.maxTokens,
     agentArg: options.agent,
+    isGlobal: options.global,
   });
 
   if (options.json) {
@@ -477,6 +537,7 @@ export async function runCli(
     stdout = process.stdout,
     stderr = process.stderr,
     fetchImpl = globalThis.fetch,
+    home = os.homedir(),
   } = {},
 ) {
   const writeOut = (text) => stdout.write(text);
@@ -492,6 +553,12 @@ export async function runCli(
   }
 
   const { command, args, options } = parsed;
+  if (options.global) {
+    // A --registry path is still relative to where the command was typed.
+    if (options.registry) options.registry = path.resolve(cwd, options.registry);
+    if (args[0] && command === 'audit') args[0] = path.resolve(cwd, args[0]);
+    ctx.cwd = home;
+  }
 
   if (options.version) {
     writeOut(`${CLI_VERSION}\n`);

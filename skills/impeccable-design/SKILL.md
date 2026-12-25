@@ -1,29 +1,25 @@
 ---
-name: "impeccable-design"
+name: impeccable-design
 description: "Use when a rendered UI needs visual hierarchy and interaction polish. Return a prioritized screen critique with a specific change and visual check per issue."
-display_name: "Impeccable (Anti-AI-Slop Design)"
-slug: "impeccable-design"
-source_type: "curated-upstream"
-upstream_repo: "pbakaus/impeccable"
-install_cmd: "npx skills add pbakaus/impeccable"
-highlights: "Paul Bakaus's senior design-director toolkit (/critique, /polish, /bolder, /quieter, /audit) that systematically eliminates generic AI-slop UIs."
-primary_role: "product-designer"
-roles: ["product-designer", "frontend-engineer", "marketing-executive"]
-summary: "Eradicate generic AI-slop interfaces using senior design-director commands for typography, spacing rhythm, WCAG contrast, and polish."
-use_cases:
-  - "Running a ruthless /critique and /audit on an AI-generated SaaS dashboard or landing page before launch"
-  - "Executing /polish and /quieter passes to strip nested card clutter, badge spam, and jarring gradients"
-  - "Establishing a crisp typographic hierarchy, color-token system, and responsive rhythm across React/Tailwind UIs"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "url", "markdown"]
-risk_level: "file-write"
-creator:
-  name: "Paul Bakaus"
-  github: "pbakaus"
-  x: "pbakaus"
+metadata:
+  display_name: "Impeccable (Anti-AI-Slop Design)"
+  primary_role: "product-designer"
+  roles: "product-designer, frontend-engineer, marketing-executive"
+  summary: "Eradicate generic AI-slop interfaces using senior design-director commands for typography, spacing rhythm, WCAG contrast, and polish."
+  highlights: "Paul Bakaus's senior design-director toolkit (/critique, /polish, /bolder, /quieter, /audit) that systematically eliminates generic AI-slop UIs."
+  use_cases: "Running a ruthless /critique and /audit on an AI-generated SaaS dashboard or landing page before launch | Executing /polish and /quieter passes to strip nested card clutter, badge spam, and jarring gradients | Establishing a crisp typographic hierarchy, color-token system, and responsive rhythm across React/Tailwind UIs"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, url, markdown"
+  risk_level: "file-write"
+  tags: "ui-design, design-systems, anti-slop, wcag, frontend-polish"
+  source_type: "curated-upstream"
+  upstream_repo: "pbakaus/impeccable"
+  install_cmd: "npx skills add pbakaus/impeccable"
+  creator_name: "Paul Bakaus"
+  creator_github: "pbakaus"
+  creator_x: "pbakaus"
   source_url: "https://github.com/pbakaus/impeccable"
-tags: ["ui-design", "design-systems", "anti-slop", "wcag", "frontend-polish"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

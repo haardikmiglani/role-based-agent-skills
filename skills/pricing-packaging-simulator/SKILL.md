@@ -1,44 +1,22 @@
 ---
-name: "pricing-packaging-simulator"
+name: pricing-packaging-simulator
 description: "Use when a SaaS pricing change needs margin and customer impact modeling. Return a cohort table of current bill, proposed bill and gross margin."
-display_name: "SaaS Pricing & Packaging Simulator"
-slug: "pricing-packaging-simulator"
-source_type: "role-native"
-primary_role: "product-manager"
-roles:
-  - "product-manager"
-  - "product-marketer"
-  - "cfo-fpa"
-  - "ceo"
-  - "revops-sales-ops"
-summary: "Model SaaS pricing tiers, seat vs. usage hybrid packaging, margin sensitivity, and customer migration impact from cohort data."
-highlights: "Simulates ARPU lift, expansion revenue, and downgrade risk across Good-Better-Best tiers before rolling out pricing changes."
-use_cases:
-  - "Modeling a move from flat per-seat pricing to a base platform fee plus usage-based AI credit tiers"
-  - "Stress-testing a 15% price increase across existing customer cohorts for net revenue retention and churn risk"
-  - "Designing a Good-Better-Best packaging fence matrix with clear upgrade triggers and gross-margin guardrails"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "csv"
-  - "xlsx"
-  - "markdown"
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "SaaS Pricing & Packaging Simulator"
+  primary_role: "product-manager"
+  roles: "product-manager, product-marketer, cfo-fpa, ceo, revops-sales-ops"
+  summary: "Model SaaS pricing tiers, seat vs. usage hybrid packaging, margin sensitivity, and customer migration impact from cohort data."
+  highlights: "Simulates ARPU lift, expansion revenue, and downgrade risk across Good-Better-Best tiers before rolling out pricing changes."
+  use_cases: "Modeling a move from flat per-seat pricing to a base platform fee plus usage-based AI credit tiers | Stress-testing a 15% price increase across existing customer cohorts for net revenue retention and churn risk | Designing a Good-Better-Best packaging fence matrix with clear upgrade triggers and gross-margin guardrails"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "csv, xlsx, markdown"
+  risk_level: "file-write"
+  tags: "pricing, packaging, saas-monetization, arpu, financial-modeling"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "pricing"
-  - "packaging"
-  - "saas-monetization"
-  - "arpu"
-  - "financial-modeling"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

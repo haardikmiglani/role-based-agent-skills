@@ -1,29 +1,25 @@
 ---
-name: "vercel-react-best-practices"
+name: vercel-react-best-practices
 description: "Use when a React or Next.js screen needs a performance review. Return a ranked list of waterfalls and bundle costs with file references."
-display_name: "Vercel React & Next.js Best Practices"
-slug: "vercel-react-best-practices"
-source_type: "official-vendor"
-upstream_repo: "vercel-labs/agent-skills"
-install_cmd: "npx skills add vercel-labs/agent-skills"
-highlights: "Vercel Engineering's official performance & architecture skill—eliminates async waterfalls, cuts bundle bloat, and tunes Core Web Vitals."
-primary_role: "frontend-engineer"
-roles: ["frontend-engineer", "cto", "product-designer", "qa-engineer"]
-summary: "Audit React and Next.js apps for async request waterfalls, client bundle bloat, unnecessary re-renders, and Core Web Vitals regressions."
-use_cases:
-  - "Eliminating sequential fetch waterfalls and bloated client-side barrel imports slowing down SaaS dashboards"
-  - "Auditing React 19 / Next.js Server vs. Client component boundaries to shrink hydrated JavaScript payloads"
-  - "Diagnosing LCP, INP, and CLS regressions before a high-traffic marketing launch or enterprise rollout"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "git-diff", "markdown"]
-risk_level: "file-write"
-creator:
-  name: "Vercel Labs"
-  github: "vercel-labs"
-  x: "vercel"
+metadata:
+  display_name: "Vercel React & Next.js Best Practices"
+  primary_role: "frontend-engineer"
+  roles: "frontend-engineer, cto, product-designer, qa-engineer"
+  summary: "Audit React and Next.js apps for async request waterfalls, client bundle bloat, unnecessary re-renders, and Core Web Vitals regressions."
+  highlights: "Vercel Engineering's official performance & architecture skill—eliminates async waterfalls, cuts bundle bloat, and tunes Core Web Vitals."
+  use_cases: "Eliminating sequential fetch waterfalls and bloated client-side barrel imports slowing down SaaS dashboards | Auditing React 19 / Next.js Server vs. Client component boundaries to shrink hydrated JavaScript payloads | Diagnosing LCP, INP, and CLS regressions before a high-traffic marketing launch or enterprise rollout"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, git-diff, markdown"
+  risk_level: "file-write"
+  tags: "react, nextjs, web-performance, core-web-vitals, vercel-official"
+  source_type: "official-vendor"
+  upstream_repo: "vercel-labs/agent-skills"
+  install_cmd: "npx skills add vercel-labs/agent-skills"
+  creator_name: "Vercel Labs"
+  creator_github: "vercel-labs"
+  creator_x: "vercel"
   source_url: "https://github.com/vercel-labs/agent-skills"
-tags: ["react", "nextjs", "web-performance", "core-web-vitals", "vercel-official"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

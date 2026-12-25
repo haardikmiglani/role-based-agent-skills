@@ -1,29 +1,25 @@
 ---
-name: "anthropic-pptx-boardroom"
+name: anthropic-pptx-boardroom
 description: "Use when a briefing needs an editable PowerPoint deck. Return a slide outline keyed to decisions and a PPTX when supported."
-display_name: "Anthropic PPTX Boardroom Decks"
-slug: "anthropic-pptx-boardroom"
-source_type: "official-vendor"
-upstream_repo: "anthropics/skills"
-install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
-highlights: "Anthropic's official .pptx presentation skill—generates and edits native PowerPoint decks with OOXML validation and rendered slide visual QA."
-primary_role: "ceo"
-roles: ["ceo", "coo", "cfo-fpa", "executive-assistant", "customer-success", "marketing-executive", "sales-ae"]
-summary: "Create and edit native .pptx board decks, QBRs, and pitches with clean visual hierarchy, OOXML integrity, and rendered slide QA."
-use_cases:
-  - "Turning quarterly KPI exports and financial summaries into a clean 10-slide native .pptx board deck"
-  - "Updating an existing branded PowerPoint QBR template with fresh customer usage metrics while preserving master slides"
-  - "Converting a dense strategy memo into an executive visual presentation inspected slide-by-slide as rendered images"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["pptx", "csv", "xlsx", "markdown"]
-risk_level: "shell-exec"
-creator:
-  name: "Anthropic"
-  github: "anthropics"
-  x: "AnthropicAI"
+metadata:
+  display_name: "Anthropic PPTX Boardroom Decks"
+  primary_role: "ceo"
+  roles: "ceo, coo, cfo-fpa, executive-assistant, customer-success, marketing-executive, sales-ae"
+  summary: "Create and edit native .pptx board decks, QBRs, and pitches with clean visual hierarchy, OOXML integrity, and rendered slide QA."
+  highlights: "Anthropic's official .pptx presentation skill—generates and edits native PowerPoint decks with OOXML validation and rendered slide visual QA."
+  use_cases: "Turning quarterly KPI exports and financial summaries into a clean 10-slide native .pptx board deck | Updating an existing branded PowerPoint QBR template with fresh customer usage metrics while preserving master slides | Converting a dense strategy memo into an executive visual presentation inspected slide-by-slide as rendered images"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "pptx, csv, xlsx, markdown"
+  risk_level: "shell-exec"
+  tags: "powerpoint, pptx, board-deck, qbr, anthropic-official"
+  source_type: "official-vendor"
+  upstream_repo: "anthropics/skills"
+  install_cmd: "/plugin marketplace add anthropics/skills && /plugin install document-skills@anthropic-agent-skills"
+  creator_name: "Anthropic"
+  creator_github: "anthropics"
+  creator_x: "AnthropicAI"
   source_url: "https://github.com/anthropics/skills/tree/main/skills/pptx"
-tags: ["powerpoint", "pptx", "board-deck", "qbr", "anthropic-official"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

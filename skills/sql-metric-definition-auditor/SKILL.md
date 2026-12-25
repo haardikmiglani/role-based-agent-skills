@@ -1,26 +1,22 @@
 ---
-name: "sql-metric-definition-auditor"
+name: sql-metric-definition-auditor
 description: "Use when a SQL metric disagrees across reports. Return a metric contract with grain, filters, timezone and a tie-out query."
-display_name: "SQL Metric Logic & Funnel Query Auditor"
-slug: "sql-metric-definition-auditor"
-source_type: "role-native"
-highlights: "Catches many-to-many join fan-outs, UTC timezone drift, survivorship bias, and denominator leaks across dbt and BI SQL models."
-primary_role: "data-analyst"
-roles: ["data-analyst", "cfo-fpa", "performance-marketer", "business-ops"]
-summary: "Audit warehouse SQL and dbt models to catch join fan-outs, timezone mismatches, survivorship bias, and inconsistent KPI definitions."
-use_cases:
-  - "Debugging why Looker/Metabase revenue totals diverge from Stripe or Finance's P&L"
-  - "Reviewing dbt model PRs for accidental many-to-many join duplication and broken null handling"
-  - "Standardizing conversion funnel and retention cohort SQL across Product and Marketing dashboards"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "csv", "markdown"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "SQL Metric Logic & Funnel Query Auditor"
+  primary_role: "data-analyst"
+  roles: "data-analyst, cfo-fpa, performance-marketer, business-ops"
+  summary: "Audit warehouse SQL and dbt models to catch join fan-outs, timezone mismatches, survivorship bias, and inconsistent KPI definitions."
+  highlights: "Catches many-to-many join fan-outs, UTC timezone drift, survivorship bias, and denominator leaks across dbt and BI SQL models."
+  use_cases: "Debugging why Looker/Metabase revenue totals diverge from Stripe or Finance's P&L | Reviewing dbt model PRs for accidental many-to-many join duplication and broken null handling | Standardizing conversion funnel and retention cohort SQL across Product and Marketing dashboards"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, csv, markdown"
+  risk_level: "read-only"
+  tags: "sql, dbt, analytics, data-quality, metrics"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["sql", "dbt", "analytics", "data-quality", "metrics"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

@@ -1,26 +1,22 @@
 ---
-name: "user-interview-synthesizer"
+name: user-interview-synthesizer
 description: "Use when research transcripts need a theme and evidence matrix. Return themes with anonymized quotes, participant counts and counterexamples."
-display_name: "User Interview & Usability Insight Synthesizer"
-slug: "user-interview-synthesizer"
-source_type: "role-native"
-highlights: "Separates observed user friction from polite hypothetical feature wishes across discovery transcripts with verbatim quote provenance."
-primary_role: "product-designer"
-roles: ["product-designer", "product-manager", "customer-success", "marketing-executive"]
-summary: "Synthesize user interview transcripts and usability notes into themed friction clusters, verbatim quotes, and prioritized UX fixes."
-use_cases:
-  - "Analyzing 8–15 customer discovery transcripts to isolate recurring workflow pain points"
-  - "Turning moderated usability test notes into severity-ranked UX fixes before engineering build"
-  - "Extracting exact customer vocabulary for landing page headlines and sales objection handling"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "csv", "pdf"]
-risk_level: "read-only"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "User Interview & Usability Insight Synthesizer"
+  primary_role: "product-designer"
+  roles: "product-designer, product-manager, customer-success, marketing-executive"
+  summary: "Synthesize user interview transcripts and usability notes into themed friction clusters, verbatim quotes, and prioritized UX fixes."
+  highlights: "Separates observed user friction from polite hypothetical feature wishes across discovery transcripts with verbatim quote provenance."
+  use_cases: "Analyzing 8–15 customer discovery transcripts to isolate recurring workflow pain points | Turning moderated usability test notes into severity-ranked UX fixes before engineering build | Extracting exact customer vocabulary for landing page headlines and sales objection handling"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, pdf"
+  risk_level: "read-only"
+  tags: "ux-research, user-interviews, usability, product-discovery, synthesis"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["ux-research", "user-interviews", "usability", "product-discovery", "synthesis"]
-updated_at: "2026-12-10"
+  updated_at: "2026-12-10"
 ---
 
 ## Purpose

@@ -6,6 +6,7 @@ import {
   buildRegistryPayload,
   buildSitemapPayload,
   injectReadmeRoleIndex,
+  misplacedFields,
   parseSkillMarkdown,
   renderReadmeRoleIndex,
   renderSkillsPage,
@@ -47,6 +48,10 @@ function loadSkills(skillsRoot) {
     try {
       const content = fs.readFileSync(skillFile, 'utf8');
       const { frontmatter, body } = parseSkillMarkdown(content);
+      const misplaced = misplacedFields(content);
+      if (misplaced.length > 0) {
+        parseErrors.push(`skills/${folder}/SKILL.md: move ${misplaced.join(', ')} under metadata, as quoted strings.`);
+      }
       parsedSkills.push({ folder, frontmatter, body });
     } catch (err) {
       parseErrors.push(`skills/${folder}/SKILL.md: ${err.message}`);

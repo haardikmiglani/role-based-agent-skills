@@ -1,29 +1,25 @@
 ---
-name: "supabase-postgres-skills"
+name: supabase-postgres-skills
 description: "Use when a Supabase schema or RLS change needs review. Return a migration plan with allowed and denied cases per role."
-display_name: "Supabase Postgres & RLS Skills"
-slug: "supabase-postgres-skills"
-source_type: "official-vendor"
-upstream_repo: "supabase/agent-skills"
-install_cmd: "npx skills add supabase/agent-skills"
-highlights: "Official Supabase agent skills for Postgres schema modeling, Row-Level Security (RLS) policies, safe migrations, and SSR auth."
-primary_role: "backend-engineer"
-roles: ["backend-engineer", "data-analyst", "devops-sre", "frontend-engineer"]
-summary: "Design production Postgres schemas, ironclad Row-Level Security policies, safe SQL migrations, and SSR auth."
-use_cases:
-  - "Audit Postgres tables for missing Row-Level Security (RLS) policies, unsafe service-role exposure, and missing indexes"
-  - "Author zero-downtime SQL migrations and verify query plans before deploying schema changes"
-  - "Implement clean `@supabase/ssr` authentication and Edge Function patterns across web apps"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["SQL migrations", "Postgres schema", "RLS policies & app auth code"]
-risk_level: "file-write"
-creator:
-  name: "Supabase"
-  github: "supabase"
-  x: "supabase"
+metadata:
+  display_name: "Supabase Postgres & RLS Skills"
+  primary_role: "backend-engineer"
+  roles: "backend-engineer, data-analyst, devops-sre, frontend-engineer"
+  summary: "Design production Postgres schemas, ironclad Row-Level Security policies, safe SQL migrations, and SSR auth."
+  highlights: "Official Supabase agent skills for Postgres schema modeling, Row-Level Security (RLS) policies, safe migrations, and SSR auth."
+  use_cases: "Audit Postgres tables for missing Row-Level Security (RLS) policies, unsafe service-role exposure, and missing indexes | Author zero-downtime SQL migrations and verify query plans before deploying schema changes | Implement clean `@supabase/ssr` authentication and Edge Function patterns across web apps"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "SQL migrations, Postgres schema, RLS policies & app auth code"
+  risk_level: "file-write"
+  tags: "supabase, postgres, rls-security, sql-migrations, official"
+  source_type: "official-vendor"
+  upstream_repo: "supabase/agent-skills"
+  install_cmd: "npx skills add supabase/agent-skills"
+  creator_name: "Supabase"
+  creator_github: "supabase"
+  creator_x: "supabase"
   source_url: "https://github.com/supabase/agent-skills"
-tags: ["supabase", "postgres", "rls-security", "sql-migrations", "official"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # Supabase Postgres & RLS Skills

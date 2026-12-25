@@ -35,7 +35,10 @@ npx roles-skills list --role sales-ae --json
 # 6. Update previously installed registry skills in place
 npx roles-skills update
 
-# 7. Audit local SKILL.md files (frontmatter, sections, risk mismatches & token budget)
+# 7. Install into your personal folders, for use in every project
+npx roles-skills install grill-me --global
+
+# 8. Audit local SKILL.md files (frontmatter, sections, risk mismatches & token budget)
 npx roles-skills audit --max-tokens 4000
 ```
 
@@ -45,11 +48,11 @@ npx roles-skills audit --max-tokens 4000
 
 | Command | Description | Key Flags |
 | :--- | :--- | :--- |
-| `roles-skills install --role <slug>` | Installs the 3–4 skill `starter_pack` for a role (or all mapped skills with `--all`). | `--all`, `--agent`, `--dry-run`, `--registry` |
-| `roles-skills install <slug...>` | Installs one or more specific skills by slug from `registry.json`. | `--agent`, `--dry-run`, `--registry` |
+| `roles-skills install --role <slug>` | Installs the 3–4 skill `starter_pack` for a role (or all mapped skills with `--all`). | `--all`, `--agent`, `--global`, `--dry-run`, `--registry` |
+| `roles-skills install <slug...>` | Installs one or more specific skills by slug from `registry.json`. | `--agent`, `--global`, `--dry-run`, `--registry` |
 | `roles-skills list` | Lists all 57 skills (or all 25 roles with `--roles`) with token cost & risk level. | `--roles`, `--role`, `--json`, `--registry` |
-| `roles-skills update` | Scans detected agent folders and refreshes installed skills matching the registry. | `--agent`, `--dry-run`, `--registry` |
-| `roles-skills audit [dir]` | Validates frontmatter, required sections, risk-tier mismatches, and token budgets. | `--max-tokens <n>`, `--agent`, `--json` |
+| `roles-skills update` | Scans detected agent folders and refreshes installed skills matching the registry. | `--agent`, `--global`, `--dry-run`, `--registry` |
+| `roles-skills audit [dir]` | Validates frontmatter, required sections, risk-tier mismatches, and token budgets. Skills from elsewhere need only a name and description. | `--max-tokens <n>`, `--agent`, `--global`, `--json` |
 
 ### Exit Codes
 
@@ -73,6 +76,12 @@ When `--agent` is omitted, `roles-skills` auto-detects existing agent directorie
 | `windsurf` | `windsurf` | `.windsurf/skills/<slug>/SKILL.md` |
 
 Pass `--agent all` to install or update across all five agent directories at once.
+
+Add `--global` (`-g`) to `install`, `update` or `audit` to use the same folders inside your home directory. Windsurf keeps its personal skills in `~/.codeium/windsurf/skills/`.
+
+### Your edits are kept
+
+When `install` or `update` replaces a skill you changed, your copy is saved beside it as `SKILL.md.bak`. A `.roles-skills.json` file in the skills folder records what was installed, so an older version you never touched is replaced without a copy.
 
 ---
 

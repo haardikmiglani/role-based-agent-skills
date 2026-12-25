@@ -1,28 +1,24 @@
 ---
-name: "ui-ux-pro-max"
+name: ui-ux-pro-max
 description: "Use when a product screen needs accessible component and layout specifications. Return a responsive spec covering focus, error and empty states."
-display_name: "UI/UX Pro Max Design System"
-slug: "ui-ux-pro-max"
-source_type: "curated-upstream"
-upstream_repo: "nextlevelbuilder/ui-ux-pro-max-skill"
-install_cmd: "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
-highlights: "158k+ star UI/UX design intelligence system with curated typography pairings, color systems, layout grids, and accessibility audits."
-primary_role: "product-designer"
-roles: ["product-designer", "frontend-engineer", "product-manager", "marketing-executive"]
-summary: "Architect distinctive, WCAG-accessible interfaces with vetted typography pairings, color tokens, and layout hierarchy."
-use_cases:
-  - "Design a high-conversion SaaS landing page or dashboard without generic template aesthetics"
-  - "Audit existing product flows for contrast ratios, responsive breakpoints, and visual hierarchy"
-  - "Translate product PRDs into cohesive component specs and design tokens for frontend handoff"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["product brief or PRD", "brand guidelines", "UI component source files"]
-risk_level: "file-write"
-creator:
-  name: "Next Level Builder"
-  github: "nextlevelbuilder"
+metadata:
+  display_name: "UI/UX Pro Max Design System"
+  primary_role: "product-designer"
+  roles: "product-designer, frontend-engineer, product-manager, marketing-executive"
+  summary: "Architect distinctive, WCAG-accessible interfaces with vetted typography pairings, color tokens, and layout hierarchy."
+  highlights: "158k+ star UI/UX design intelligence system with curated typography pairings, color systems, layout grids, and accessibility audits."
+  use_cases: "Design a high-conversion SaaS landing page or dashboard without generic template aesthetics | Audit existing product flows for contrast ratios, responsive breakpoints, and visual hierarchy | Translate product PRDs into cohesive component specs and design tokens for frontend handoff"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "product brief or PRD, brand guidelines, UI component source files"
+  risk_level: "file-write"
+  tags: "ui-ux, design-system, accessibility, frontend, product-design"
+  source_type: "curated-upstream"
+  upstream_repo: "nextlevelbuilder/ui-ux-pro-max-skill"
+  install_cmd: "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
+  creator_name: "Next Level Builder"
+  creator_github: "nextlevelbuilder"
   source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-tags: ["ui-ux", "design-system", "accessibility", "frontend", "product-design"]
-updated_at: "2026-12-13"
+  updated_at: "2026-12-13"
 ---
 
 # UI/UX Pro Max Design System

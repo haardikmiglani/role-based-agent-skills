@@ -1,29 +1,25 @@
 ---
-name: "firecrawl-web-intel"
+name: firecrawl-web-intel
 description: "Use when public company pages need structured research with Firecrawl. Return dated facts with canonical URLs and supporting excerpts."
-display_name: "Firecrawl Live Web & Prospect Intel"
-slug: "firecrawl-web-intel"
-source_type: "official-vendor"
-upstream_repo: "firecrawl/skills"
-install_cmd: "npx skills add firecrawl/skills"
-highlights: "Firecrawl's official web-scraping & extraction skill—turns live pricing pages, careers boards, and prospect sites into clean structured Markdown/JSON."
-primary_role: "sdr-bdr"
-roles: ["sdr-bdr", "sales-ae", "product-marketer", "seo-content-marketer", "business-ops"]
-summary: "Crawl, scrape, and extract structured prospect news, competitor pricing, hiring spikes, and docs into clean Markdown or JSON via Firecrawl."
-use_cases:
-  - "Scraping a prospect's careers page, changelog, and press room to extract live outbound personalization triggers"
-  - "Mapping and extracting competitor pricing tiers, feature matrices, and docs into a structured JSON comparison feed"
-  - "Auditing live landing pages and competitor blog hubs for SERP structure, H2 hierarchy, and positioning gaps"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["url", "json", "csv", "markdown"]
-risk_level: "external-api"
-creator:
-  name: "Firecrawl"
-  github: "firecrawl"
-  x: "firecrawl_dev"
+metadata:
+  display_name: "Firecrawl Live Web & Prospect Intel"
+  primary_role: "sdr-bdr"
+  roles: "sdr-bdr, sales-ae, product-marketer, seo-content-marketer, business-ops"
+  summary: "Crawl, scrape, and extract structured prospect news, competitor pricing, hiring spikes, and docs into clean Markdown or JSON via Firecrawl."
+  highlights: "Firecrawl's official web-scraping & extraction skill—turns live pricing pages, careers boards, and prospect sites into clean structured Markdown/JSON."
+  use_cases: "Scraping a prospect's careers page, changelog, and press room to extract live outbound personalization triggers | Mapping and extracting competitor pricing tiers, feature matrices, and docs into a structured JSON comparison feed | Auditing live landing pages and competitor blog hubs for SERP structure, H2 hierarchy, and positioning gaps"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "url, json, csv, markdown"
+  risk_level: "external-api"
+  tags: "firecrawl, web-scraping, prospect-research, competitive-intel, lead-enrichment"
+  source_type: "official-vendor"
+  upstream_repo: "firecrawl/skills"
+  install_cmd: "npx skills add firecrawl/skills"
+  creator_name: "Firecrawl"
+  creator_github: "firecrawl"
+  creator_x: "firecrawl_dev"
   source_url: "https://github.com/firecrawl/skills"
-tags: ["firecrawl", "web-scraping", "prospect-research", "competitive-intel", "lead-enrichment"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose
@@ -61,5 +57,5 @@ Return dated facts with canonical URLs and supporting excerpts. Mark inaccessibl
 ## Example Prompt
 
 ```text
-Use firecrawl-web-intel to map and scrape https://example-prospect.com (/pricing, /careers, /changelog). Extract open engineering/GTM roles, recent product launches, and stated enterprise compliance claims into a structured JSON brief with source URLs so our AE can prepare tomorrow's discovery call.
+Use firecrawl-web-intel to map and scrape https://prospect.example.com (/pricing, /careers, /changelog). Extract open engineering/GTM roles, recent product launches, and stated enterprise compliance claims into a structured JSON brief with source URLs so our AE can prepare tomorrow's discovery call.
 ```

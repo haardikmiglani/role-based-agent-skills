@@ -1,26 +1,22 @@
 ---
-name: "social-media-content-engine"
+name: social-media-content-engine
 description: "Use when a launch brief needs platform-specific posts. Return drafts by channel with an audience, proof point and CTA."
-display_name: "Social Media Content Creator Engine"
-slug: "social-media-content-engine"
-source_type: "role-native"
-highlights: "Turns launches, customer wins, or founder memos into platform-native X threads, LinkedIn carousels, and Reels/Shorts scripts with hook scoring."
-primary_role: "social-media-creator"
-roles: ["social-media-creator", "marketing-executive", "seo-content-marketer", "ceo", "product-marketer"]
-summary: "Turn product updates, transcripts, or memos into platform-native X threads, LinkedIn posts, and 60s Reels/Shorts scripts with hook scores."
-use_cases:
-  - "Turning a single product launch changelog or blog post into a 7-day multi-platform campaign across X, LinkedIn, and Shorts"
-  - "Converting a 40-minute founder podcast or webinar transcript into 5 high-retention short-form video scripts and carousel outlines"
-  - "Building a founder-led LinkedIn & X content calendar grounded in real shipping proof rather than generic motivational fluff"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["markdown", "url", "csv", "pdf"]
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Social Media Content Creator Engine"
+  primary_role: "social-media-creator"
+  roles: "social-media-creator, marketing-executive, seo-content-marketer, ceo, product-marketer"
+  summary: "Turn product updates, transcripts, or memos into platform-native X threads, LinkedIn posts, and 60s Reels/Shorts scripts with hook scores."
+  highlights: "Turns launches, customer wins, or founder memos into platform-native X threads, LinkedIn carousels, and Reels/Shorts scripts with hook scoring."
+  use_cases: "Turning a single product launch changelog or blog post into a 7-day multi-platform campaign across X, LinkedIn, and Shorts | Converting a 40-minute founder podcast or webinar transcript into 5 high-retention short-form video scripts and carousel outlines | Building a founder-led LinkedIn & X content calendar grounded in real shipping proof rather than generic motivational fluff"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, url, csv, pdf"
+  risk_level: "file-write"
+  tags: "social-media, content-creator, linkedin, twitter-x, short-form-video"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags: ["social-media", "content-creator", "linkedin", "twitter-x", "short-form-video"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

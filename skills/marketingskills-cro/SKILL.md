@@ -1,29 +1,25 @@
 ---
-name: "marketingskills-cro"
+name: marketingskills-cro
 description: "Use when a landing page or funnel needs a conversion experiment. Return one hypothesis per friction point with audience, metric and stop rule."
-display_name: "MarketingSkills (SaaS CRO & Growth)"
-slug: "marketingskills-cro"
-source_type: "curated-upstream"
-upstream_repo: "coreyhaines31/marketingskills"
-install_cmd: "npx skills add coreyhaines31/marketingskills"
-highlights: "Corey Haines's production SaaS growth playbook covering landing-page CRO, pricing psychology, programmatic SEO, onboarding activation, and lifecycle copy."
-primary_role: "marketing-executive"
-roles: ["marketing-executive", "product-marketer", "seo-content-marketer", "performance-marketer", "product-manager", "sales-ae"]
-summary: "Audit landing-page conversion, pricing tiers, programmatic SEO architecture, and signup funnels using proven SaaS CRO frameworks."
-use_cases:
-  - "Running a conversion rate optimization (CRO) teardown on a SaaS homepage, pricing page, or signup flow"
-  - "Designing a programmatic SEO template matrix (comparison pages, integration hubs, role directories) without thin-content penalties"
-  - "Auditing trial-to-paid onboarding email sequences and pricing-tier anchoring to lift self-serve expansion"
-agents: ["claude-code", "cursor", "gemini-cli", "codex", "windsurf"]
-inputs: ["codebase", "url", "markdown", "csv"]
-risk_level: "read-only"
-creator:
-  name: "Corey Haines"
-  github: "coreyhaines31"
-  x: "coreyhainesco"
+metadata:
+  display_name: "MarketingSkills (SaaS CRO & Growth)"
+  primary_role: "marketing-executive"
+  roles: "marketing-executive, product-marketer, seo-content-marketer, performance-marketer, product-manager, sales-ae"
+  summary: "Audit landing-page conversion, pricing tiers, programmatic SEO architecture, and signup funnels using proven SaaS CRO frameworks."
+  highlights: "Corey Haines's production SaaS growth playbook covering landing-page CRO, pricing psychology, programmatic SEO, onboarding activation, and lifecycle copy."
+  use_cases: "Running a conversion rate optimization (CRO) teardown on a SaaS homepage, pricing page, or signup flow | Designing a programmatic SEO template matrix (comparison pages, integration hubs, role directories) without thin-content penalties | Auditing trial-to-paid onboarding email sequences and pricing-tier anchoring to lift self-serve expansion"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "codebase, url, markdown, csv"
+  risk_level: "read-only"
+  tags: "cro, saas-marketing, pricing, programmatic-seo, copywriting"
+  source_type: "curated-upstream"
+  upstream_repo: "coreyhaines31/marketingskills"
+  install_cmd: "npx skills add coreyhaines31/marketingskills"
+  creator_name: "Corey Haines"
+  creator_github: "coreyhaines31"
+  creator_x: "coreyhainesco"
   source_url: "https://github.com/coreyhaines31/marketingskills"
-tags: ["cro", "saas-marketing", "pricing", "programmatic-seo", "copywriting"]
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose

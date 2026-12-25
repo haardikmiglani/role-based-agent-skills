@@ -1,45 +1,22 @@
 ---
-name: "competitive-battlecard-builder"
+name: competitive-battlecard-builder
 description: "Use when sales needs a competitor-specific objection guide. Return a claim, dated source, discovery question and response per objection."
-display_name: "Competitive Battlecard Builder"
-slug: "competitive-battlecard-builder"
-source_type: "role-native"
-primary_role: "product-marketer"
-roles:
-  - "product-marketer"
-  - "sales-ae"
-  - "sdr-bdr"
-  - "marketing-executive"
-  - "product-manager"
-summary: "Build evidence-backed sales battlecards with objection landmines, pricing traps, feature matrices, and win-loss talk tracks."
-highlights: "Converts competitor teardowns, G2 reviews, and win-loss transcripts into crisp 1-page rep battlecards and trap-setting discovery questions."
-use_cases:
-  - "Turning G2 negative reviews, competitor pricing pages, and 15 closed-won/lost notes into a 1-page battlecard"
-  - "Drafting ethical landmine questions that expose a rival's hidden implementation fees or scaling limits"
-  - "Updating an existing battlecard after a competitor launches a major new feature or pricing change"
-agents:
-  - "claude-code"
-  - "cursor"
-  - "gemini-cli"
-  - "codex"
-  - "windsurf"
-inputs:
-  - "markdown"
-  - "csv"
-  - "web"
-  - "transcript"
-risk_level: "file-write"
-creator:
-  name: "Haardik"
-  github: "haardikmiglani"
+metadata:
+  display_name: "Competitive Battlecard Builder"
+  primary_role: "product-marketer"
+  roles: "product-marketer, sales-ae, sdr-bdr, marketing-executive, product-manager"
+  summary: "Build evidence-backed sales battlecards with objection landmines, pricing traps, feature matrices, and win-loss talk tracks."
+  highlights: "Converts competitor teardowns, G2 reviews, and win-loss transcripts into crisp 1-page rep battlecards and trap-setting discovery questions."
+  use_cases: "Turning G2 negative reviews, competitor pricing pages, and 15 closed-won/lost notes into a 1-page battlecard | Drafting ethical landmine questions that expose a rival's hidden implementation fees or scaling limits | Updating an existing battlecard after a competitor launches a major new feature or pricing change"
+  agents: "claude-code, cursor, gemini-cli, codex, windsurf"
+  inputs: "markdown, csv, web, transcript"
+  risk_level: "file-write"
+  tags: "battlecards, competitive-intel, product-marketing, sales-enablement, win-loss"
+  source_type: "role-native"
+  creator_name: "Haardik"
+  creator_github: "haardikmiglani"
   source_url: "https://github.com/haardikmiglani/role-based-agent-skills"
-tags:
-  - "battlecards"
-  - "competitive-intel"
-  - "product-marketing"
-  - "sales-enablement"
-  - "win-loss"
-updated_at: "2026-12-12"
+  updated_at: "2026-12-12"
 ---
 
 ## Purpose
